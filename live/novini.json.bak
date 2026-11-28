@@ -1,37 +1,44 @@
 {
- "kogato": "2026-11-28T23:20:39Z",
- "sekundi": 0.74,
+ "kogato": "2026-11-28T23:36:26Z",
+ "sekundi": 9.47,
  "broi": 200,
- "novi_tozi_pyt": 4,
+ "novi_tozi_pyt": 0,
  "iztochnici_ok": [
-  "Fed речи",
-  "Investing",
-  "Fed всички",
-  "Google злато",
-  "Fed политика",
   "MarketWatch",
-  "Yahoo долар",
+  "Fed всички",
+  "Fed речи",
+  "Fed политика",
+  "Investing",
   "Yahoo злато",
-  "FT пазари",
+  "Yahoo долар",
   "CNBC",
-  "Google Fed",
+  "FT пазари",
   "Mining.com"
  ],
- "iztochnici_padnali": [],
+ "iztochnici_padnali": [
+  {
+   "ime": "Google злато",
+   "greshka": "HTTPError: HTTP Error 503: Service Unavailable"
+  },
+  {
+   "ime": "Google Fed",
+   "greshka": "HTTPError: HTTP Error 503: Service Unavailable"
+  }
+ ],
  "belezhki": [
-  "новини · CNBC · 30 бр. за 0.4с",
-  "новини · FT пазари · 25 бр. за 0.28с",
-  "новини · Fed всички · 12 бр. за 0.07с",
-  "новини · Fed политика · 15 бр. за 0.07с",
-  "новини · Fed речи · 15 бр. за 0.05с",
-  "новини · Google Fed · 40 бр. за 0.37с",
-  "новини · Google злато · 40 бр. за 0.06с",
-  "новини · Investing · 10 бр. за 0.05с",
-  "новини · MarketWatch · 10 бр. за 0.1с",
-  "новини · Mining.com · 36 бр. за 0.67с",
-  "новини · Yahoo долар · 16 бр. за 0.13с",
-  "новини · Yahoo злато · 16 бр. за 0.13с",
-  "новини · български ред: 117 от 200 · махнати по език: 2"
+  "новини · CNBC · 30 бр. за 0.13с",
+  "новини · FT пазари · 25 бр. за 0.19с",
+  "новини · Fed всички · 12 бр. за 0.03с",
+  "новини · Fed политика · 15 бр. за 0.04с",
+  "новини · Fed речи · 15 бр. за 0.03с",
+  "новини · Google Fed · ПАДНА: HTTPError: HTTP Error 503: Service Unavailable",
+  "новини · Google злато · ПАДНА: HTTPError: HTTP Error 503: Service Unavailable",
+  "новини · Investing · 10 бр. за 0.06с",
+  "новини · MarketWatch · 10 бр. за 0.02с",
+  "новини · Mining.com · 36 бр. за 0.62с",
+  "новини · Yahoo долар · 16 бр. за 0.1с",
+  "новини · Yahoo злато · 16 бр. за 0.1с",
+  "новини · български ред: 117 от 200 · махнати по език: 0"
  ],
  "novini": [
   {
@@ -465,12 +472,12 @@
   },
   {
    "zaglavie": "Kinross Gold (TSX:K) Stock Looks Undervalued Even After A 312% Run",
-   "vryzka": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPbFhVTVJ1eUJrUFZXay1jcHlZN0tqcmJWV1FjX0d2N003NklnRzdHRXhxTElCS3g3amtQNmVlWnZrZEVld3pGQ1JzaHFpNVB2WWRMNmFqelZYTjBQSG8zTkItZmVOMFBWZGh3ZlNCZUkyS3lacjRGT0t2MEI5ckZTLUZLN1V3LXFtZUVaYUZDWTd1X1k?oc=5",
+   "vryzka": "https://finance.yahoo.com/markets/stocks/articles/kinross-gold-tsx-k-stock-180739252.html?.tsrc=rss",
    "izvor": "Yahoo Finance",
    "chas": "2026-11-28T18:07:39Z",
    "vazhnost": 2,
    "za": "злато",
-   "emisiya": "Google злато",
+   "emisiya": "Yahoo злато",
    "chas_ot_iztochnika": true,
    "duma": "gold",
    "zashto": "Пряко за златото.",
@@ -1042,7 +1049,7 @@
    "chas": "2026-11-28T11:39:00Z",
    "vazhnost": 2,
    "za": "злато",
-   "emisiya": "Yahoo долар",
+   "emisiya": "Yahoo злато",
    "chas_ot_iztochnika": true,
    "duma": "dollar",
    "zashto": "Златото се мери в долари: по-силен долар обикновено значи по-евтино злато.",
@@ -2636,5 +2643,5 @@
   }
  ],
  "s_bg_red": 117,
- "mahnati_ezik": 2
+ "mahnati_ezik": 0
 }
