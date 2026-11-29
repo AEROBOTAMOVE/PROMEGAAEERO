@@ -1,36 +1,40 @@
 {
- "kogato": "2026-11-29T18:26:01Z",
- "sekundi": 1.19,
+ "kogato": "2026-11-29T18:42:40Z",
+ "sekundi": 0.8,
  "broi": 200,
  "novi_tozi_pyt": 1,
  "iztochnici_ok": [
-  "Fed политика",
-  "Fed всички",
-  "Fed речи",
   "MarketWatch",
+  "Fed политика",
+  "Fed речи",
   "Investing",
-  "Yahoo долар",
   "Yahoo злато",
+  "Yahoo долар",
   "CNBC",
+  "FT пазари",
   "Google Fed",
   "Google злато",
-  "FT пазари",
   "Mining.com"
  ],
- "iztochnici_padnali": [],
+ "iztochnici_padnali": [
+  {
+   "ime": "Fed всички",
+   "greshka": "HTTPError: HTTP Error 404: Not Found"
+  }
+ ],
  "belezhki": [
-  "новини · CNBC · 30 бр. за 0.24с",
-  "новини · FT пазари · 25 бр. за 0.58с",
-  "новини · Fed всички · 12 бр. за 0.08с",
-  "новини · Fed политика · 15 бр. за 0.07с",
-  "новини · Fed речи · 15 бр. за 0.09с",
-  "новини · Google Fed · 40 бр. за 0.36с",
-  "новини · Google злато · 40 бр. за 0.49с",
-  "новини · Investing · 10 бр. за 0.11с",
-  "новини · MarketWatch · 10 бр. за 0.09с",
-  "новини · Mining.com · 36 бр. за 1.14с",
+  "новини · CNBC · 30 бр. за 0.32с",
+  "новини · FT пазари · 25 бр. за 0.32с",
+  "новини · Fed всички · ПАДНА: HTTPError: HTTP Error 404: Not Found",
+  "новини · Fed политика · 15 бр. за 0.06с",
+  "новини · Fed речи · 15 бр. за 0.05с",
+  "новини · Google Fed · 40 бр. за 0.31с",
+  "новини · Google злато · 40 бр. за 0.38с",
+  "новини · Investing · 10 бр. за 0.1с",
+  "новини · MarketWatch · 10 бр. за 0.03с",
+  "новини · Mining.com · 36 бр. за 0.75с",
   "новини · Yahoo долар · 15 бр. за 0.14с",
-  "новини · Yahoo злато · 17 бр. за 0.17с",
+  "новини · Yahoo злато · 17 бр. за 0.11с",
   "новини · български ред: 141 от 200 · махнати по език: 2"
  ],
  "novini": [
@@ -113,19 +117,6 @@
    "bg": "Цената на златото днес"
   },
   {
-   "zaglavie": "Gold Rate Today in Jaipur, 29 Nov 2026 - Live 18K, 22K & 24K Gold Prices",
-   "vryzka": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1TTHFyeU9FRjUtckFJLWlWbi1QTG9YYUVEQVNIaUZvUDNmZUx5TXVVMTk1eUxtdFRuRkdubkVhSVBKem95TThhSzlPS2tzQXo0VjZKbGZET3pBcjdvdFRkQk9jMFdkeFQzdG9rMURadw?oc=5",
-   "izvor": "Kotak Neo",
-   "chas": "2026-11-29T17:08:23Z",
-   "vazhnost": 3,
-   "za": "злато",
-   "emisiya": "Google злато",
-   "chas_ot_iztochnika": true,
-   "duma": "rate",
-   "zashto": "Лихвите са прекият съперник на златото: то не носи доход и поевтинява, когато другаде плащат повече.",
-   "bg": "Цената на златото днес"
-  },
-  {
    "zaglavie": "Gold Price Surge Fuels Deadly Disease Outbreaks",
    "vryzka": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAxV3VZdnFrVFVuM29xUlUxQ3NOXzFqRDRFbGR4dGVobW5LcTJQVjVvUlRfNFIwVW5ueks2T3FPUU1YMFdlVURhUFhPS21jcGhjUlBKQ2oyQ1BRS3hnRnl0U2IxY000Zw?oc=5",
    "izvor": "Demokratis.co.id",
@@ -137,6 +128,19 @@
    "duma": "gold",
    "zashto": "Пряко за златото.",
    "bg": "Златото поскъпва"
+  },
+  {
+   "zaglavie": "Gold Rate Today in Pune (29 Nov 2026)",
+   "vryzka": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8tblBfQ3RUWmtvUjZBdmNMY1hfenJaeEVXYUFWOE96Z1FVTTZfNXhibFUwYUVkYnRZR013NzhNNEp0bWo4R1B1YkNuVVBSVGZBQWNUdUtwOWtqVVdPbHZvRC1tNlBzeHBMNERuTg?oc=5",
+   "izvor": "Kotak Neo",
+   "chas": "2026-11-29T17:03:30Z",
+   "vazhnost": 3,
+   "za": "злато",
+   "emisiya": "Google злато",
+   "chas_ot_iztochnika": true,
+   "duma": "rate",
+   "zashto": "Лихвите са прекият съперник на златото: то не носи доход и поевтинява, когато другаде плащат повече.",
+   "bg": "Цената на златото днес"
   },
   {
    "zaglavie": "Gold Price Under Pressure as GLD ETF Outflows Climb Despite Improving Catalysts",
@@ -215,6 +219,19 @@
    "duma": "gold",
    "zashto": "Пряко за златото.",
    "bg": "Златото и среброто поевтиняват"
+  },
+  {
+   "zaglavie": "Gold Rate Today in Bangalore, 29 Nov 2026 - Live 18K, 22K & 24K Gold Prices",
+   "vryzka": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBIS3F4MDVZR0tIVWlxMVltN080VkdVODBxWk9NTnp2Z2t6ODdyZ2ktSWNjM2RFSWIwWGU5UmZONnVZR1A3MUE5MG55aW5PNkpTRlJyTmVJZlItcmxaUlN4MFFYMVo4X3lFb0lrOWVMdUtnaWs?oc=5",
+   "izvor": "Kotak Neo",
+   "chas": "2026-11-29T16:37:07Z",
+   "vazhnost": 3,
+   "za": "злато",
+   "emisiya": "Google злато",
+   "chas_ot_iztochnika": true,
+   "duma": "rate",
+   "zashto": "Лихвите са прекият съперник на златото: то не носи доход и поевтинява, когато другаде плащат повече.",
+   "bg": "Цената на златото днес"
   },
   {
    "zaglavie": "Gold Rate Today in India, 29 Nov 2026 - Live 18K, 22K & 24K Gold Prices",
@@ -490,19 +507,6 @@
    "bg": "Цената на златото днес"
   },
   {
-   "zaglavie": "Gold Rate Today in Pune (29 Nov 2026)",
-   "vryzka": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8tblBfQ3RUWmtvUjZBdmNMY1hfenJaeEVXYUFWOE96Z1FVTTZfNXhibFUwYUVkYnRZR013NzhNNEp0bWo4R1B1YkNuVVBSVGZBQWNUdUtwOWtqVVdPbHZvRC1tNlBzeHBMNERuTg?oc=5",
-   "izvor": "Kotak Neo",
-   "chas": "2026-11-29T14:29:08Z",
-   "vazhnost": 3,
-   "za": "злато",
-   "emisiya": "Google злато",
-   "chas_ot_iztochnika": true,
-   "duma": "rate",
-   "zashto": "Лихвите са прекият съперник на златото: то не носи доход и поевтинява, когато другаде плащат повече.",
-   "bg": "Цената на златото днес"
-  },
-  {
    "zaglavie": "Gold rebounded from a 15-month low! How will the Central Bank's decision affect prices, and what is expected in 2027?",
    "vryzka": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNdEFJYkhTU0VIeFVEQ2hWb0RFVFJzNDVNQzNtSjkwVGlucUxHekZacF9IVk0xeW5Nd1pPZmFyMmZDekU3WThQSmE2cWxkNHJZTU45eUJHWlRHLThVVmtwaDZfZlFkSk5OT0FPSEZqUTQ4TE9aOHhySy0wb29aZUZtZ2ZnWmdIU0E?oc=5",
    "izvor": "Haberler.com",
@@ -579,19 +583,6 @@
    "duma": null,
    "zashto": null,
    "bg": null
-  },
-  {
-   "zaglavie": "Gold Rate Today in Bangalore, 29 Nov 2026 - Live 18K, 22K & 24K Gold Prices",
-   "vryzka": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBIS3F4MDVZR0tIVWlxMVltN080VkdVODBxWk9NTnp2Z2t6ODdyZ2ktSWNjM2RFSWIwWGU5UmZONnVZR1A3MUE5MG55aW5PNkpTRlJyTmVJZlItcmxaUlN4MFFYMVo4X3lFb0lrOWVMdUtnaWs?oc=5",
-   "izvor": "Kotak Neo",
-   "chas": "2026-11-29T13:30:35Z",
-   "vazhnost": 3,
-   "za": "злато",
-   "emisiya": "Google злато",
-   "chas_ot_iztochnika": true,
-   "duma": "rate",
-   "zashto": "Лихвите са прекият съперник на златото: то не носи доход и поевтинява, когато другаде плащат повече.",
-   "bg": "Цената на златото днес"
   },
   {
    "zaglavie": "Gold Rate Today in Patna, 29 Nov 2026 - Live 18K, 22K & 24K Gold Prices",
@@ -776,6 +767,19 @@
    "bg": null
   },
   {
+   "zaglavie": "Gold Rate Today, Nov 29: 24K Gold at ₹1.27 Lakh, Silver at ₹1.56 Lakh per Kg; Check City-Wise Prices?",
+   "vryzka": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQaWt6OUxfczZ1TkVGUGczdkVHWmV5SUR5T1I4OGtNVXpOTjdQcDNoM1BvWndyRlhUYWNTdlR1NHpFdzZZOHVVZTh6QUdhU0czamxhenU3czNOZTNDc0RvaldCcUNkRXppanRkM1RiZnVXYk5lRjluSlJUWnV1UE9YWWNNZ2RUcnZtTkU0NjRlZ1NXQQ?oc=5",
+   "izvor": "APAC Media",
+   "chas": "2026-11-29T12:31:21Z",
+   "vazhnost": 3,
+   "za": "злато",
+   "emisiya": "Google злато",
+   "chas_ot_iztochnika": true,
+   "duma": "rate",
+   "zashto": "Лихвите са прекият съперник на златото: то не носи доход и поевтинява, когато другаде плащат повече.",
+   "bg": "Цената на златото днес"
+  },
+  {
    "zaglavie": "Cathie Wood bought Nvidia at $227 and sold as it hit $125 — right before its best day since 2003. Avoid the same mistake",
    "vryzka": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-bought-nvidia-227-123000771.html?.tsrc=rss",
    "izvor": "Yahoo Finance",
@@ -826,19 +830,6 @@
    "duma": null,
    "zashto": null,
    "bg": null
-  },
-  {
-   "zaglavie": "Gold Rate Today, Nov 29: 24K Gold at ₹1.27 Lakh, Silver at ₹1.56 Lakh per Kg; Check City-Wise Prices?",
-   "vryzka": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQaWt6OUxfczZ1TkVGUGczdkVHWmV5SUR5T1I4OGtNVXpOTjdQcDNoM1BvWndyRlhUYWNTdlR1NHpFdzZZOHVVZTh6QUdhU0czamxhenU3czNOZTNDc0RvaldCcUNkRXppanRkM1RiZnVXYk5lRjluSlJUWnV1UE9YWWNNZ2RUcnZtTkU0NjRlZ1NXQQ?oc=5",
-   "izvor": "APAC Media",
-   "chas": "2026-11-29T12:24:31Z",
-   "vazhnost": 3,
-   "za": "злато",
-   "emisiya": "Google злато",
-   "chas_ot_iztochnika": true,
-   "duma": "rate",
-   "zashto": "Лихвите са прекият съперник на златото: то не носи доход и поевтинява, когато другаде плащат повече.",
-   "bg": "Цената на златото днес"
   },
   {
    "zaglavie": "Gold Rate Today in Gwalior, 29 Nov 2026 - Live 18K, 22K & 24K Gold Prices",
@@ -933,7 +924,7 @@
   },
   {
    "zaglavie": "Global central banks pushed back into rate hikes amid energy crisis | Daily Sabah",
-   "vryzka": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNM2JGc3ZGSGxleGZoZEJFYUZPUDJ3aHBpUlM3bmQ5VGdYYmhyQkJuVEZDbGdKUG1CTzVza1g5dHF4cHpCZDZfVGpDZ1UzUkZpWlF1cXJOVy1sSHNpQUVEcU40c2RZZ2I0NmFhTXNvYVlpU0l5d1BRcnNuVmpkSGc0NnhoekxCdFFOSW9DM1BFcE1mZzBEcVpwY2E5clZMY1BFUERZTDRHX0djbjNRdVBFNVZabm4wd9IBtgFBVV95cUxNM2JGc3ZGSGxleGZoZEJFYUZPUDJ3aHBpUlM3bmQ5VGdYYmhyQkJuVEZDbGdKUG1CTzVza1g5dHF4cHpCZDZfVGpDZ1UzUkZpWlF1cXJOVy1sSHNpQUVEcU40c2RZZ2I0NmFhTXNvYVlpU0l5d1BRcnNuVmpkSGc0NnhoekxCdFFOSW9DM1BFcE1mZzBEcVpwY2E5clZMY1BFUERZTDRHX0djbjNRdVBFNVZabm4wdw?oc=5",
+   "vryzka": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeEprZm9TQm9Vc3dneFhkaWtXeHZ1MVRDcEtUN1JMeU1EMG8wNlB0T1owVG5fZllObTRfTmRFTW5HS2VJWDdxV3FCemxKRjM5SUM0QXFzSTV0UWdoT2lMRmUyUlF0aThtSUdENDhablVHM2NONFhPSHVibVh6bjJnOHctYzJza2hEakM0NTQ3dmRkQjFxVENTTHRTZjQ5eW0wMEQwTm1VcUJtMXdqMUdGSdIBtgFBVV95cUxNM2JGc3ZGSGxleGZoZEJFYUZPUDJ3aHBpUlM3bmQ5VGdYYmhyQkJuVEZDbGdKUG1CTzVza1g5dHF4cHpCZDZfVGpDZ1UzUkZpWlF1cXJOVy1sSHNpQUVEcU40c2RZZ2I0NmFhTXNvYVlpU0l5d1BRcnNuVmpkSGc0NnhoekxCdFFOSW9DM1BFcE1mZzBEcVpwY2E5clZMY1BFUERZTDRHX0djbjNRdVBFNVZabm4wdw?oc=5",
    "izvor": "Daily Sabah",
    "chas": "2026-11-29T11:32:56Z",
    "vazhnost": 3,
@@ -1144,6 +1135,19 @@
    "vryzka": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOc1FKRkNaM1hWN1UyWUpHQkdXZTdrRjhwRnlYN1FSWXFwN2pmVjBHUGEtZmNKb01BN2pEZkVzaDdUUm5tNnJ4SV9udkpjNER1YnZURmprT1FEV2RLLUdkbER2WHZQZDRzQlBQTlFCRjdYcW1SV0o2eTJuSDlMeGhIeFlDTDVvV2RSU3lsX25ZMWllN211anhkWVFZMGRuQnVGTHpjUEVQQnBDOFFjNFlqbE5IM090bjE3cnFPWlp3THUtZw?oc=5",
    "izvor": "The Standard (HK)",
    "chas": "2026-11-29T10:11:39Z",
+   "vazhnost": 1,
+   "za": "лихви",
+   "emisiya": "Google Fed",
+   "chas_ot_iztochnika": true,
+   "duma": null,
+   "zashto": null,
+   "bg": "Данни за заетостта в САЩ"
+  },
+  {
+   "zaglavie": "Hire Power: The US Jobs Report And The Investing Week Ahead",
+   "vryzka": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPYWRNTjJSUHRRMzFDRWhxNmp4NkkyRnVaUkZzT2NvMjM5UXRIVEYwQ29zejI3bUFOYlc3MjZ3N2RzdFZPX1JvYm1paDdjVXVWUndNRVVGbnN6M3pLZTNJUTFwNW42anBrTy1wcHFiaHdqaERLbXoyOFV5Mm43NHdUT1BkcFloVmhRaEk3SUJsZ2s?oc=5",
+   "izvor": "Finimize",
+   "chas": "2026-11-29T10:08:26Z",
    "vazhnost": 1,
    "za": "лихви",
    "emisiya": "Google Fed",
@@ -1549,7 +1553,7 @@
    "chas": "2026-11-29T07:47:49Z",
    "vazhnost": 2,
    "za": "злато",
-   "emisiya": "Google злато",
+   "emisiya": "Google Fed",
    "chas_ot_iztochnika": true,
    "duma": "gold",
    "zashto": "Пряко за златото.",
@@ -1788,6 +1792,19 @@
    "duma": "rate",
    "zashto": "Лихвите са прекият съперник на златото: то не носи доход и поевтинява, когато другаде плащат повече.",
    "bg": "Цената на златото днес"
+  },
+  {
+   "zaglavie": "EUR/USD Recovers as Markets Fully Price in Fed Hike",
+   "vryzka": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPOEtvN3dqQzF1d1pCejlzYnFza25LQW9LUzlxNVJfRlBaRFI4Z3NwRk8xdk9ZeEZCamY4a0xCOVRUNzRFX3puTG1WdWllSUdDYWVQSzdLaTg0ME1NaW55bm1mZ3dwZHYySzk3TjVNSVJOQk9IbHB1UC1IZnkzU1lDM0t0MGxjcGVFS3BKbG42UTR6Z1dsY2I0aTMtTQ?oc=5",
+   "izvor": "FOREX.com",
+   "chas": "2026-11-29T06:13:52Z",
+   "vazhnost": 3,
+   "za": "долар",
+   "emisiya": "Google Fed",
+   "chas_ot_iztochnika": true,
+   "duma": "fed",
+   "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
+   "bg": "Очаквания за по-висока лихва от Фед"
   },
   {
    "zaglavie": "Gold price forecast after strong weekly recovery.",
@@ -2193,19 +2210,6 @@
    "bg": null
   },
   {
-   "zaglavie": "EUR/USD Recovers as Markets Fully Price in Fed Hike",
-   "vryzka": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQaGlFbzJHWFNTQ0VaUlZadU5jd2xSbmR0RXJlSTRVbkdXMUVOM2F6TkpxM19lV1llRldHdUxsYnlMaU5ILUZ4M3cwRVlDcDRXcFJHZEE5R2x0MFo1TERqNUVJVDNwRHVyak56R3YzTUl3QTZaLVZQUVlURWpOOHFfdlNybFg5cFd3eDJOMFdjbU5SZ0Z0ZHNHRlpaT0tZanM?oc=5",
-   "izvor": "FOREX.com",
-   "chas": "2026-11-29T04:05:23Z",
-   "vazhnost": 3,
-   "za": "долар",
-   "emisiya": "Google Fed",
-   "chas_ot_iztochnika": true,
-   "duma": "fed",
-   "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
-   "bg": "Очаквания за по-висока лихва от Фед"
-  },
-  {
    "zaglavie": "Will the Fed and BOJ raise rates in December?",
    "vryzka": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMTVRbkprbWJZcU9zTEpkRHl4RmswZFJGQjFKdy05bFdTOXZCRlVkM01QREJLRjRCdXNWRVNhdkljLU1NWmhXX2d0ZHpxcS11N2ZUaDdmSGlQbzNnU016YXRqWWlUXzgxS2NvM0xjeGdBaGpJcFNDRGZmMnA1YmpiWGFLNA?oc=5",
    "izvor": "The Japan Times",
@@ -2375,6 +2379,19 @@
    "bg": "Цената на златото днес"
   },
   {
+   "zaglavie": "Gold Rate Today in Jaipur, 29 Nov 2026 - Live 18K, 22K & 24K Gold Prices",
+   "vryzka": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1TTHFyeU9FRjUtckFJLWlWbi1QTG9YYUVEQVNIaUZvUDNmZUx5TXVVMTk1eUxtdFRuRkdubkVhSVBKem95TThhSzlPS2tzQXo0VjZKbGZET3pBcjdvdFRkQk9jMFdkeFQzdG9rMURadw?oc=5",
+   "izvor": "Kotak Neo",
+   "chas": "2026-11-29T02:52:45Z",
+   "vazhnost": 3,
+   "za": "злато",
+   "emisiya": "Google злато",
+   "chas_ot_iztochnika": true,
+   "duma": "rate",
+   "zashto": "Лихвите са прекият съперник на златото: то не носи доход и поевтинява, когато другаде плащат повече.",
+   "bg": "Цената на златото днес"
+  },
+  {
    "zaglavie": "“AI Rally Hit by Midterm Election Shock and Nvidia Setback” Fed Warns of Risks From Debt-Linked Investments",
    "vryzka": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5ZS3hoMlMwUU14U05tZ25sYU5wb0Q0VlpNU04tajNXSXFiSGhhY1JUM0ZVU3pPY29OOHNpeTlBY1k1UzFKYkl4Yk1FU3dESDUtdEczNlZoOA?oc=5",
    "izvor": "https://economy.ac/",
@@ -2457,19 +2474,6 @@
    "vryzka": "https://news.google.com/rss/articles/CBMickFVX3lxTE9odWlyMnY2UWRFNFBQM1k0VHZsSDRKNDQyanlEWXFZSk9HU1hTc3pMZU5BVmV0d2llV2VnRWItM3lxOUhtQnRkQnkzNHNhRGJzZjVjX0l6Wk9iSFdlN0RzS1ctYnZBNmFGaHJjVFhQYzVhZw?oc=5",
    "izvor": "Kotak Neo",
    "chas": "2026-11-29T02:05:05Z",
-   "vazhnost": 3,
-   "za": "злато",
-   "emisiya": "Google злато",
-   "chas_ot_iztochnika": true,
-   "duma": "rate",
-   "zashto": "Лихвите са прекият съперник на златото: то не носи доход и поевтинява, когато другаде плащат повече.",
-   "bg": "Цената на златото днес"
-  },
-  {
-   "zaglavie": "Gold Rate Today in Dhanbad (28 Nov 2026)",
-   "vryzka": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBoTnptM1dpU3diV1hiUXF1dXJHeXlsZGdhLUpoMlFHYjN5Ty04ZU1LVkdrd2tpcm85SExtMHNkbm56U1dobXUxYjA4ZDFiaU44UnVwbWdkVXQyYllQaTlhT2x5cGxvOWFyY00tMzNOTTU?oc=5",
-   "izvor": "Kotak Neo",
-   "chas": "2026-11-29T02:00:47Z",
    "vazhnost": 3,
    "za": "злато",
    "emisiya": "Google злато",
