@@ -1,37 +1,41 @@
 {
- "kogato": "2026-11-30T04:15:33Z",
- "sekundi": 0.77,
+ "kogato": "2026-11-30T04:26:21Z",
+ "sekundi": 0.9,
  "broi": 200,
- "novi_tozi_pyt": 3,
+ "novi_tozi_pyt": 1,
  "iztochnici_ok": [
   "MarketWatch",
-  "Fed политика",
   "Fed речи",
   "Fed всички",
-  "Yahoo долар",
+  "Fed политика",
   "Investing",
+  "Yahoo долар",
   "Yahoo злато",
   "CNBC",
-  "Google злато",
   "FT пазари",
-  "Google Fed",
+  "Google злато",
   "Mining.com"
  ],
- "iztochnici_padnali": [],
+ "iztochnici_padnali": [
+  {
+   "ime": "Google Fed",
+   "greshka": "HTTPError: HTTP Error 429: Too Many Requests"
+  }
+ ],
  "belezhki": [
-  "новини · CNBC · 30 бр. за 0.32с",
-  "новини · FT пазари · 25 бр. за 0.55с",
-  "новини · Fed всички · 12 бр. за 0.05с",
-  "новини · Fed политика · 15 бр. за 0.04с",
-  "новини · Fed речи · 15 бр. за 0.04с",
-  "новини · Google Fed · 40 бр. за 0.68с",
-  "новини · Google злато · 40 бр. за 0.39с",
-  "новини · Investing · 10 бр. за 0.09с",
-  "новини · MarketWatch · 10 бр. за 0.03с",
-  "новини · Mining.com · 36 бр. за 0.72с",
-  "новини · Yahoo долар · 12 бр. за 0.09с",
-  "новини · Yahoo злато · 17 бр. за 0.1с",
-  "новини · български ред: 146 от 200 · махнати по език: 2"
+  "новини · CNBC · 30 бр. за 0.17с",
+  "новини · FT пазари · 25 бр. за 0.23с",
+  "новини · Fed всички · 12 бр. за 0.07с",
+  "новини · Fed политика · 15 бр. за 0.07с",
+  "новини · Fed речи · 15 бр. за 0.07с",
+  "новини · Google Fed · ПАДНА: HTTPError: HTTP Error 429: Too Many Requests",
+  "новини · Google злато · 40 бр. за 0.46с",
+  "новини · Investing · 10 бр. за 0.08с",
+  "новини · MarketWatch · 10 бр. за 0.07с",
+  "новини · Mining.com · 36 бр. за 0.84с",
+  "новини · Yahoo долар · 12 бр. за 0.14с",
+  "новини · Yahoo злато · 17 бр. за 0.17с",
+  "новини · български ред: 146 от 200 · махнати по език: 1"
  ],
  "novini": [
   {
@@ -62,7 +66,7 @@
   },
   {
    "zaglavie": "Gold, silver prices today, 30 November: Check retail rates of 24K, 22K gold, 999 silver in Delhi, Mumbai and Kolkata",
-   "vryzka": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNelozRTFvaFpmVWh1cEl1eGdZRkE5OFJiTkMxUE5lVk1TTVVEVE9MX0dXRS1ZT1FGaVAtOFpnVnAxQWs1aUJCNV90bHp5T0dDd3ZhQXM4SUpKd1hLb1MxOURMdHBYUFM5OW5MVk5ldjhOOWo2OXRZZFg3TDMxbHdLSGtYdm5jVTFpdDA0RUkwRGV4MDdMYWxWdHl2OXo5andFQWVGV3NPQ3lrZ2VuZThWS2N0VWl0enZfXzU1cXlyck1jRldaUmVIX3pPNV84TUt3b1JvNDN3R0k2UnVXY3hhZXZxVlpxMFQ2TEhnNXJpQmhaT1VwYW1QRmxldnNqVEhjbEl2S3Zkc1AwZw?oc=5",
+   "vryzka": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNelozRTFvaFpmVWh1cEl1eGdZRkE5OFJiTkMxUE5lVk1TTVVEVE9MX0dXRS1ZT1FGaVAtOFpnVnAxQWs1aUJCNV90bHp5T0dDd3ZhQXM4SUpKd1hLb1MxOURMdHBYUFM5OW5MVk5ldjhOOWo2OXRZZFg3TDMxbHdLSGtYdm5jVTFpdDA0RUkwRGV4MDdMYWxWdHl2OXo5andFQWVGV3NPQ3lrZ2VuZThWS2N0VWl0enZfXzU1cXlyck1jRldaUmVIX3pPNV84TUt3b1JvNDN3R0k2UnVXY3hhZXZxVlpxMFQ2TEhnNXJpQmhaT1VwYW1QRmxldnNqVEhjbEl2S3Zkc1AwZ9IBjwJBVV95cUxQZXk1R3NRRVYtbE84Vm5Bd0dZNWVMUWRQazY0cVU4VXA3Mk8tbklHYVVOdHZsX2NfcVRmNFZ2MDludWxlcUllRHZQWUJyVFVSN1RRbVJ6MGpBaEtYcmFid2U0Z1dFczZWbUxoVXp0bkxsUmhpdUhjM0dMaWVNQ0g0eEtJODdTZlpvc1dRSmE3ckxCaTB",
    "izvor": "Livemint",
    "chas": "2026-11-30T03:52:35Z",
    "vazhnost": 3,
@@ -633,6 +637,19 @@
    "bg": "Британската лира и очакванията за по-висока лихва от Фед"
   },
   {
+   "zaglavie": "Gold Trading Alert: Gold prices rebounded by over $200, reaching a high not seen in more than a week; this week will face the test of U.S. non-farm payrolls data.",
+   "vryzka": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQXzBoZVFkZUNTOHpkUGdoSDhtNWhHSElIUkxzVWFTeE1oeUU0alR6OFVhdV9zTFlSUDkwOWNEZVZmZVR0OXBBRnJPUmlMYWQyRTBxQ2dzaHE1R21ia2FfdGxlck5zWUdfN0lSaUxQTkNmTXZXRE9Za1dPMllGSkgwWTNzR205Q2lYWWxnWlRyZ2l3NzVWU3BNUlBuNFZFVFIycFlTSGhqUXM?oc=5",
+   "izvor": "Moomoo",
+   "chas": "2026-11-30T01:05:36Z",
+   "vazhnost": 3,
+   "za": "злато",
+   "emisiya": "Google злато",
+   "chas_ot_iztochnika": true,
+   "duma": "payrolls",
+   "zashto": "Заетостта в САЩ решава дали Fed ще пипне лихвата — оттам стига до златото.",
+   "bg": "Златото се връща нагоре на фона на данните за работните места в САЩ (NFP)"
+  },
+  {
    "zaglavie": "Gold Rate Today in India, 30 Nov 2026 - Live 18K, 22K & 24K Gold Prices",
    "vryzka": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9oS1doakpSUWg2blRCZGtNeWp5UXFadUo5cVZtTzd5bzBsdHNnUHlsTG9KVEN5UGVMaENmNVNDSGxrVmVLaHgtYWRPeEE?oc=5",
    "izvor": "Kotak Neo",
@@ -644,19 +661,6 @@
    "duma": "rate",
    "zashto": "Лихвите са прекият съперник на златото: то не носи доход и поевтинява, когато другаде плащат повече.",
    "bg": "Цената на златото днес"
-  },
-  {
-   "zaglavie": "Gold advances as risk appetite recovers ahead of US jobs data",
-   "vryzka": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRFltcjlsNjhGT1JCLXY5ZjV4bmEwcWljdXBJbjl2bmxweFF2Y295ZWNqVC1yX3I5Z29UTVBDSm5nSjZaYUxVODJEQnRqUTN2YWl6ZDcwa29Rd255RGFBX1huOUx1dnEtTWNPM05OOTNYRm13MWVxR2hJX2FQRnFyT2ZfVzZwXzg0NkhHeXBLNDg3d0FKNmRKcFk5em8zVmVrbVFRd2dZcWQ5YUR1N1hDR3d6UGVmUDVpeTVVZnRISXF1NUE?oc=5",
-   "izvor": "The Business Times",
-   "chas": "2026-11-30T00:58:00Z",
-   "vazhnost": 2,
-   "za": "злато",
-   "emisiya": "Google злато",
-   "chas_ot_iztochnika": true,
-   "duma": "gold",
-   "zashto": "Пряко за златото.",
-   "bg": "Златото поскъпва преди данните за заетостта в САЩ"
   },
   {
    "zaglavie": "Gold price correction sparks renewed buying interest among Malaysians",
@@ -787,6 +791,19 @@
    "duma": "rate",
    "zashto": "Лихвите са прекият съперник на златото: то не носи доход и поевтинява, когато другаде плащат повече.",
    "bg": "Цената на златото днес"
+  },
+  {
+   "zaglavie": "Gold Advances as Risk Appetite Recovers Ahead of US Jobs Data",
+   "vryzka": "https://finance.yahoo.com/markets/commodities/articles/gold-advances-risk-appetite-recovers-235825933.html?.tsrc=rss",
+   "izvor": "Yahoo Finance",
+   "chas": "2026-11-29T23:58:25Z",
+   "vazhnost": 3,
+   "za": "злато",
+   "emisiya": "Yahoo злато",
+   "chas_ot_iztochnika": true,
+   "duma": "rate",
+   "zashto": "Лихвите са прекият съперник на златото: то не носи доход и поевтинява, когато другаде плащат повече.",
+   "bg": "Златото поскъпва преди данните за заетостта в САЩ"
   },
   {
    "zaglavie": "Gold Rate Today in Patna, 29 Nov 2026 - Live 18K, 22K & 24K Gold Prices",
@@ -2466,19 +2483,6 @@
    "bg": "Очаквания за по-висока лихва от Фед"
   },
   {
-   "zaglavie": "Fed Rate Hike Odds at 95% as Bitcoin Price Nears $58,560",
-   "vryzka": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPb0tfa1lUaE9ScG5FZHo1NUlfQl9wMTRjdkE3a1V2eEV4dHZBMXFfRDAwdWNKZnk3X3hpM1FTbzJaTzRudmpmb2NWUGlXYnBON2ZPT0tEamthVzg4bDYtT1RrZmhZaFMzYlZGb21uamh2OFlnYUhPVGxtZWRPMjVaNnRVellqMXd4YjkwdTU4T0VXQQ?oc=5",
-   "izvor": "KuCoin",
-   "chas": "2026-11-29T10:43:20Z",
-   "vazhnost": 3,
-   "za": "лихви",
-   "emisiya": "Google Fed",
-   "chas_ot_iztochnika": true,
-   "duma": "fed",
-   "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
-   "bg": "Очаквания за по-висока лихва от Фед"
-  },
-  {
    "zaglavie": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
    "vryzka": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
    "izvor": "Fed",
@@ -2524,10 +2528,10 @@
    "chas": "2026-11-24T19:00:00Z",
    "vazhnost": 3,
    "za": "лихви",
-   "emisiya": "Fed политика",
+   "emisiya": "Fed всички",
    "chas_ot_iztochnika": true,
    "duma": "rate",
-   "zashto": "Решение или изявление на Фед за паричната политика — най-силният лост върху златото.",
+   "zashto": "Съобщение на Фед — лихвите и парите в САЩ стигат до златото.",
    "bg": "Протокол на Фед за сконтовия процент (лихвата по заемите за банките)"
   },
   {
@@ -2602,10 +2606,10 @@
    "chas": "2026-11-18T19:00:00Z",
    "vazhnost": 3,
    "za": "лихви",
-   "emisiya": "Fed политика",
+   "emisiya": "Fed всички",
    "chas_ot_iztochnika": true,
    "duma": "fed",
-   "zashto": "Решение или изявление на Фед за паричната политика — най-силният лост върху златото.",
+   "zashto": "Съобщение на Фед — лихвите и парите в САЩ стигат до златото.",
    "bg": "Протоколът от заседанието на Фед за лихвата (FOMC)"
   },
   {
@@ -2636,5 +2640,5 @@
   }
  ],
  "s_bg_red": 146,
- "mahnati_ezik": 2
+ "mahnati_ezik": 1
 }
