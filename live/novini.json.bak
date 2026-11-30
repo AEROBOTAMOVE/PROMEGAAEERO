@@ -1,37 +1,41 @@
 {
- "kogato": "2026-11-30T12:39:35Z",
- "sekundi": 0.91,
+ "kogato": "2026-11-30T12:50:38Z",
+ "sekundi": 12.2,
  "broi": 200,
- "novi_tozi_pyt": 8,
+ "novi_tozi_pyt": 3,
  "iztochnici_ok": [
-  "Google злато",
+  "Fed всички",
   "Fed речи",
   "Fed политика",
-  "Fed всички",
-  "Investing",
   "MarketWatch",
-  "Yahoo долар",
-  "Yahoo злато",
-  "FT пазари",
-  "Google Fed",
+  "Investing",
   "CNBC",
-  "Mining.com"
+  "Yahoo злато",
+  "Yahoo долар",
+  "FT пазари",
+  "Google злато",
+  "Google Fed"
  ],
- "iztochnici_padnali": [],
+ "iztochnici_padnali": [
+  {
+   "ime": "Mining.com",
+   "greshka": "TimeoutError: The read operation timed out"
+  }
+ ],
  "belezhki": [
-  "новини · CNBC · 30 бр. за 0.49с",
-  "новини · FT пазари · 25 бр. за 0.28с",
-  "новини · Fed всички · 12 бр. за 0.07с",
+  "новини · CNBC · 30 бр. за 0.11с",
+  "новини · FT пазари · 25 бр. за 0.25с",
+  "новини · Fed всички · 12 бр. за 0.05с",
   "новини · Fed политика · 15 бр. за 0.06с",
   "новини · Fed речи · 15 бр. за 0.05с",
-  "новини · Google Fed · 40 бр. за 0.35с",
-  "новини · Google злато · 40 бр. за 0.03с",
-  "новини · Investing · 10 бр. за 0.06с",
-  "новини · MarketWatch · 10 бр. за 0.07с",
-  "новини · Mining.com · 36 бр. за 0.83с",
-  "новини · Yahoo долар · 15 бр. за 0.14с",
+  "новини · Google Fed · 40 бр. за 0.46с",
+  "новини · Google злато · 40 бр. за 0.37с",
+  "новини · Investing · 10 бр. за 0.09с",
+  "новини · MarketWatch · 10 бр. за 0.06с",
+  "новини · Mining.com · ПАДНА: TimeoutError: The read operation timed out",
+  "новини · Yahoo долар · 15 бр. за 0.16с",
   "новини · Yahoo злато · 20 бр. за 0.15с",
-  "новини · български ред: 112 от 200 · махнати по език: 1"
+  "новини · български ред: 111 от 200 · махнати по език: 1"
  ],
  "novini": [
   {
@@ -113,6 +117,32 @@
    "bg": null
   },
   {
+   "zaglavie": "Newmont Stock Is Falling Less Than Gold This Time",
+   "vryzka": "https://www.trefis.com/stock/nem/articles/629727/newmont-stock-is-falling-less-than-gold-this-time/2026-11-30?.tsrc=rss",
+   "izvor": "Yahoo Finance",
+   "chas": "2026-11-30T12:25:19Z",
+   "vazhnost": 2,
+   "za": "злато",
+   "emisiya": "Yahoo злато",
+   "chas_ot_iztochnika": true,
+   "duma": "gold",
+   "zashto": "Пряко за златото.",
+   "bg": null
+  },
+  {
+   "zaglavie": "Should You Buy The Dip In BTG Stock?",
+   "vryzka": "https://www.trefis.com/stock/btg/articles/629714/should-you-buy-the-dip-in-btg-stock/2026-11-30?.tsrc=rss",
+   "izvor": "Yahoo Finance",
+   "chas": "2026-11-30T12:25:19Z",
+   "vazhnost": 1,
+   "za": "злато",
+   "emisiya": "Yahoo злато",
+   "chas_ot_iztochnika": true,
+   "duma": null,
+   "zashto": null,
+   "bg": null
+  },
+  {
    "zaglavie": "ATERRA Commences Phase II Exploration Program at its Totora Cu-Au Project, Dos Amigos Mining District, Chile",
    "vryzka": "https://finance.yahoo.com/markets/commodities/articles/aterra-commences-phase-ii-exploration-122500714.html?.tsrc=rss",
    "izvor": "Yahoo Finance",
@@ -140,12 +170,12 @@
   },
   {
    "zaglavie": "Gold prices today, Monday, November 30, 2026: Gold prices finally post weekly gain despite expected Fed plans",
-   "vryzka": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOQXN3Uk9yYWRiNDJFcHRyM1pORVdINzJVLUZRczk5MDZEN0xJWFpxV3Q0ZV9LNEJCUmtMMElnNFRFYnlweC1rbHNRYlRaRHpnRXk0TWJ2RU4xTTdONFFvNmVsekwxQlExbzctcko1cnhIem9rV3Y2cmFHeTlrNVFkeGR5c2lUeUFHUFhfWEYtNkRQUUNjazd4eVBhY2VndHcyWEpkVkVUNEVSR09WSWJ6US1FRjJTRTNfZkFVTWxnT01XT3NPMFRncVhtOGFxZmlLT3FiTUdHZlkzclRzMTBHbndoNWhsWWU5eldLeUJDNUowcTFrMG5NU2Ntcm9ieUQ4eGZWeEs0ajZKNHU4SlE?oc=5",
+   "vryzka": "https://finance.yahoo.com/personal-finance/investing/article/gold-prices-today-monday-november-30-2026-gold-prices-finally-post-weekly-gain-despite-expected-fed-plans-122231936.html?.tsrc=rss",
    "izvor": "Yahoo Finance",
    "chas": "2026-11-30T12:22:31Z",
    "vazhnost": 3,
    "za": "злато",
-   "emisiya": "Google злато",
+   "emisiya": "Yahoo злато",
    "chas_ot_iztochnika": true,
    "duma": "fed",
    "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
@@ -217,19 +247,6 @@
    "bg": null
   },
   {
-   "zaglavie": "BOS Reports Financial Results for the Third Quarter and First Nine Months of 2026",
-   "vryzka": "https://finance.yahoo.com/markets/stocks/articles/bos-reports-financial-results-third-120000691.html?.tsrc=rss",
-   "izvor": "Yahoo Finance",
-   "chas": "2026-11-30T12:00:00Z",
-   "vazhnost": 1,
-   "za": "долар",
-   "emisiya": "Yahoo долар",
-   "chas_ot_iztochnika": true,
-   "duma": null,
-   "zashto": null,
-   "bg": null
-  },
-  {
    "zaglavie": "Amex Gold Mining and Abitibiwinni First Nation Advance Impact Benefit Agreement Negotiations for the Perron Gold Project",
    "vryzka": "https://finance.yahoo.com/markets/commodities/articles/amex-gold-mining-abitibiwinni-first-120000606.html?.tsrc=rss",
    "izvor": "Yahoo Finance",
@@ -241,6 +258,19 @@
    "duma": "gold",
    "zashto": "Пряко за златото.",
    "bg": "Новина от минния бранш (злато)"
+  },
+  {
+   "zaglavie": "First Mining Expands Miroir Gold Discovery to 250 m Along Strike at the Duparquet Gold Project, Intersecting 2.21 g/t Au over 29.25 m and 2.72 g/t Au over 19.50 m",
+   "vryzka": "https://finance.yahoo.com/news/first-mining-expands-miroir-gold-120000065.html?.tsrc=rss",
+   "izvor": "Yahoo Finance",
+   "chas": "2026-11-30T12:00:00Z",
+   "vazhnost": 2,
+   "za": "злато",
+   "emisiya": "Yahoo злато",
+   "chas_ot_iztochnika": true,
+   "duma": "gold",
+   "zashto": "Пряко за златото.",
+   "bg": "Минна компания съобщава резултати от сондажи за злато"
   },
   {
    "zaglavie": "Riverside Resources Receives US$1.5 Million From Fresnillo plc for Buyback of Tajitos Gold Project 1% Net Smelter Royalty and Retains 1% NSR",
@@ -289,6 +319,19 @@
    "vazhnost": 1,
    "za": "злато",
    "emisiya": "Yahoo злато",
+   "chas_ot_iztochnika": true,
+   "duma": null,
+   "zashto": null,
+   "bg": null
+  },
+  {
+   "zaglavie": "BOS Reports Financial Results for the Third Quarter and First Nine Months of 2026",
+   "vryzka": "https://finance.yahoo.com/markets/stocks/articles/bos-reports-financial-results-third-120000691.html?.tsrc=rss",
+   "izvor": "Yahoo Finance",
+   "chas": "2026-11-30T12:00:00Z",
+   "vazhnost": 1,
+   "za": "долар",
+   "emisiya": "Yahoo долар",
    "chas_ot_iztochnika": true,
    "duma": null,
    "zashto": null,
@@ -608,12 +651,12 @@
   },
   {
    "zaglavie": "Gold Prices Rise to $3,655 but Remain on Track for Third Consecutive Monthly Loss Ahead of US Jobs Data",
-   "vryzka": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZGJzZ1FvMDg1dEF1cXFnNEdxV2xhUkpYUnpUck02bWxtWkd0MW5yQTFiSjNuZVlIcXZiakFzWWRwYnhELW1aQzdPTTZVUjVBZm5tek5MMW13WXBpVk41eU1NbVpSdklnaGNxU3BNVVNqMkhWcmpiS0ZOR3RSc3Q5NlR0VWhHMy0tM3pDTWpGS1BHR1dyN0Nj?oc=5",
+   "vryzka": "https://investorshub.advfn.com/market-news/article/40842/gold-prices-rise-to-3655-but-remain-on-track-for-third-consecutive-monthly-loss-ahead-of-us-jobs-data?.tsrc=rss",
    "izvor": "Yahoo Finance",
    "chas": "2026-11-30T10:31:44Z",
    "vazhnost": 2,
    "za": "злато",
-   "emisiya": "Google злато",
+   "emisiya": "Yahoo долар",
    "chas_ot_iztochnika": true,
    "duma": "gold",
    "zashto": "Пряко за златото.",
@@ -2440,45 +2483,6 @@
    "bg": null
   },
   {
-   "zaglavie": "Gold Rate Today in Pune (30 Nov 2026)",
-   "vryzka": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8tblBfQ3RUWmtvUjZBdmNMY1hfenJaeEVXYUFWOE96Z1FVTTZfNXhibFUwYUVkYnRZR013NzhNNEp0bWo4R1B1YkNuVVBSVGZBQWNUdUtwOWtqVVdPbHZvRC1tNlBzeHBMNERuTg?oc=5",
-   "izvor": "Kotak Neo",
-   "chas": "2026-11-30T02:23:45Z",
-   "vazhnost": 3,
-   "za": "злато",
-   "emisiya": "Google злато",
-   "chas_ot_iztochnika": true,
-   "duma": "rate",
-   "zashto": "Лихвите са прекият съперник на златото: то не носи доход и поевтинява, когато другаде плащат повече.",
-   "bg": "Цената на златото днес"
-  },
-  {
-   "zaglavie": "Gold prices today, November 30th: World gold prices surged at the start of the week, at times exceeding $3,700 per ounce.",
-   "vryzka": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMHRHNVBia3lsN2E3amNpOGRyeUtlSmhDaWc0VTJVWW5DODJ5R3BhdUoxQkJFREozZ3NsRXRabHd2QVpUSFhsa1FuaEJydU5Jc1RkQ1dvekYwaFlZUXRYbF9PWXJJRFFJNXg4TlRUSF9FelNUODllU25nRnRwNmhaeGFmLUNYY1g2WDNvVFZSdFA4OS1vcHV5dG56NENmd1pqd2ZtR0JqNUJuQWd0cWc?oc=5",
-   "izvor": "Vietnam.vn",
-   "chas": "2026-11-30T02:18:20Z",
-   "vazhnost": 2,
-   "za": "злато",
-   "emisiya": "Google злато",
-   "chas_ot_iztochnika": true,
-   "duma": "gold",
-   "zashto": "Пряко за златото.",
-   "bg": "Цената на златото днес"
-  },
-  {
-   "zaglavie": "Tech stocks climb as South Korea prepares $15bn backstop fund",
-   "vryzka": "https://www.ft.com/content/b6501c1e-5296-4214-925a-55032304816a?syn-25a6b1a6=1",
-   "izvor": "Financial Times",
-   "chas": "2026-11-30T02:18:09Z",
-   "vazhnost": 1,
-   "za": "общо",
-   "emisiya": "FT пазари",
-   "chas_ot_iztochnika": true,
-   "duma": null,
-   "zashto": null,
-   "bg": null
-  },
-  {
    "zaglavie": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
    "vryzka": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
    "izvor": "Fed",
@@ -2524,10 +2528,10 @@
    "chas": "2026-11-24T19:00:00Z",
    "vazhnost": 3,
    "za": "лихви",
-   "emisiya": "Fed политика",
+   "emisiya": "Fed всички",
    "chas_ot_iztochnika": true,
    "duma": "rate",
-   "zashto": "Решение или изявление на Фед за паричната политика — най-силният лост върху златото.",
+   "zashto": "Съобщение на Фед — лихвите и парите в САЩ стигат до златото.",
    "bg": "Протокол на Фед за сконтовия процент (лихвата по заемите за банките)"
   },
   {
@@ -2602,10 +2606,10 @@
    "chas": "2026-11-18T19:00:00Z",
    "vazhnost": 3,
    "za": "лихви",
-   "emisiya": "Fed политика",
+   "emisiya": "Fed всички",
    "chas_ot_iztochnika": true,
    "duma": "fed",
-   "zashto": "Решение или изявление на Фед за паричната политика — най-силният лост върху златото.",
+   "zashto": "Съобщение на Фед — лихвите и парите в САЩ стигат до златото.",
    "bg": "Протоколът от заседанието на Фед за лихвата (FOMC)"
   },
   {
@@ -2635,6 +2639,6 @@
    "bg": "Реч на член на Фед (Waller) за плащанията"
   }
  ],
- "s_bg_red": 112,
+ "s_bg_red": 111,
  "mahnati_ezik": 1
 }
