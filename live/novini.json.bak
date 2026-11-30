@@ -1,39 +1,56 @@
 {
- "kogato": "2026-11-30T20:30:21Z",
- "sekundi": 1.87,
+ "kogato": "2026-11-30T20:41:08Z",
+ "sekundi": 0.86,
  "broi": 200,
- "novi_tozi_pyt": 4,
+ "novi_tozi_pyt": 1,
  "iztochnici_ok": [
-  "MarketWatch",
-  "Yahoo долар",
-  "Yahoo злато",
-  "Fed всички",
-  "Investing",
   "Fed речи",
   "Fed политика",
-  "CNBC",
+  "Fed всички",
+  "Investing",
+  "Yahoo долар",
+  "Yahoo злато",
   "FT пазари",
-  "Google Fed",
+  "MarketWatch",
+  "CNBC",
   "Google злато",
   "Mining.com"
  ],
- "iztochnici_padnali": [],
+ "iztochnici_padnali": [
+  {
+   "ime": "Google Fed",
+   "greshka": "HTTPError: HTTP Error 429: Too Many Requests"
+  }
+ ],
  "belezhki": [
-  "новини · CNBC · 30 бр. за 0.29с",
-  "новини · FT пазари · 25 бр. за 0.32с",
-  "новини · Fed всички · 12 бр. за 0.1с",
-  "новини · Fed политика · 15 бр. за 0.19с",
-  "новини · Fed речи · 15 бр. за 0.16с",
-  "новини · Google Fed · 40 бр. за 0.48с",
-  "новини · Google злато · 40 бр. за 0.57с",
-  "новини · Investing · 10 бр. за 0.14с",
-  "новини · MarketWatch · 10 бр. за 0.03с",
-  "новини · Mining.com · 36 бр. за 1.83с",
-  "новини · Yahoo долар · 17 бр. за 0.09с",
-  "новини · Yahoo злато · 17 бр. за 0.09с",
+  "новини · CNBC · 30 бр. за 0.33с",
+  "новини · FT пазари · 25 бр. за 0.25с",
+  "новини · Fed всички · 12 бр. за 0.06с",
+  "новини · Fed политика · 15 бр. за 0.06с",
+  "новини · Fed речи · 15 бр. за 0.05с",
+  "новини · Google Fed · ПАДНА: HTTPError: HTTP Error 429: Too Many Requests",
+  "новини · Google злато · 40 бр. за 0.52с",
+  "новини · Investing · 10 бр. за 0.11с",
+  "новини · MarketWatch · 10 бр. за 0.3с",
+  "новини · Mining.com · 36 бр. за 0.78с",
+  "новини · Yahoo долар · 17 бр. за 0.17с",
+  "новини · Yahoo злато · 17 бр. за 0.21с",
   "новини · български ред: 90 от 200 · махнати по език: 0"
  ],
  "novini": [
+  {
+   "zaglavie": "Eni to build world’s largest floating LNG project in race to diversify supplies",
+   "vryzka": "https://www.ft.com/content/637689ab-bce8-4f9f-ad26-bc004561f77a?syn-25a6b1a6=1",
+   "izvor": "Financial Times",
+   "chas": "2026-11-30T20:37:12Z",
+   "vazhnost": 1,
+   "za": "общо",
+   "emisiya": "FT пазари",
+   "chas_ot_iztochnika": true,
+   "duma": null,
+   "zashto": null,
+   "bg": null
+  },
   {
    "zaglavie": "The Anthropic IPO Isn’t Why Bitcoin Is Falling: Abra CEO",
    "vryzka": "https://www.coinage.media/2026/the-anthropic-ipo-isnt-why-bitcoin-is-falling-abra-ceo?.tsrc=rss",
@@ -58,6 +75,19 @@
    "chas_ot_iztochnika": true,
    "duma": "fed",
    "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
+   "bg": null
+  },
+  {
+   "zaglavie": "Moving your 401(k) into a gold IRA: What to know in December 2026",
+   "vryzka": "https://nypost.com/business/401k-to-gold-ira-rollover-guide/?.tsrc=rss",
+   "izvor": "Yahoo Finance",
+   "chas": "2026-11-30T20:13:53Z",
+   "vazhnost": 2,
+   "za": "злато",
+   "emisiya": "Yahoo злато",
+   "chas_ot_iztochnika": true,
+   "duma": "gold",
+   "zashto": "Пряко за златото.",
    "bg": null
   },
   {
@@ -288,7 +318,7 @@
    "chas": "2026-11-30T18:42:03Z",
    "vazhnost": 3,
    "za": "злато",
-   "emisiya": "Google Fed",
+   "emisiya": "Google злато",
    "chas_ot_iztochnika": true,
    "duma": "fed",
    "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
@@ -306,6 +336,19 @@
    "duma": "gold",
    "zashto": "Пряко за златото.",
    "bg": "Златото и напрежението в Близкия изток"
+  },
+  {
+   "zaglavie": "Gold Rate Prediction in India for 2026, 2027 and Next 5 Years (XAU/INR)",
+   "vryzka": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONGk0cTF4RlY4U3dDbVZkT0VfcElNbTU4UTVOWUFIdnFzRWlWUl9kbVlQRV9nRkJsckg5aC0wT2sybjI4QVZ1a0ZRYmNqZnExSzlrdS05ZlFRWGllSHpnTW5tLVRodTF3S1J3aFhtMVBQR1RRS1hZYXo5SmFyOGFHSnJzcGZ6N25SMk1ueVFaUWZodw?oc=5",
+   "izvor": "LiteFinance",
+   "chas": "2026-11-30T18:38:34Z",
+   "vazhnost": 3,
+   "za": "злато",
+   "emisiya": "Google злато",
+   "chas_ot_iztochnika": true,
+   "duma": "rate",
+   "zashto": "Лихвите са прекият съперник на златото: то не носи доход и поевтинява, когато другаде плащат повече.",
+   "bg": null
   },
   {
    "zaglavie": "Fed Rate Hike Expected December 9 As Inflation Stays High",
@@ -539,19 +582,6 @@
    "chas_ot_iztochnika": true,
    "duma": null,
    "zashto": null,
-   "bg": null
-  },
-  {
-   "zaglavie": "Gold Rate Prediction in India for 2026, 2027 and Next 5 Years (XAU/INR)",
-   "vryzka": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONGk0cTF4RlY4U3dDbVZkT0VfcElNbTU4UTVOWUFIdnFzRWlWUl9kbVlQRV9nRkJsckg5aC0wT2sybjI4QVZ1a0ZRYmNqZnExSzlrdS05ZlFRWGllSHpnTW5tLVRodTF3S1J3aFhtMVBQR1RRS1hZYXo5SmFyOGFHSnJzcGZ6N25SMk1ueVFaUWZodw?oc=5",
-   "izvor": "LiteFinance",
-   "chas": "2026-11-30T17:26:24Z",
-   "vazhnost": 3,
-   "za": "злато",
-   "emisiya": "Google злато",
-   "chas_ot_iztochnika": true,
-   "duma": "rate",
-   "zashto": "Лихвите са прекият съперник на златото: то не носи доход и поевтинява, когато другаде плащат повече.",
    "bg": null
   },
   {
@@ -1016,7 +1046,7 @@
    "chas": "2026-11-30T15:13:57Z",
    "vazhnost": 3,
    "za": "злато",
-   "emisiya": "Google Fed",
+   "emisiya": "Google злато",
    "chas_ot_iztochnika": true,
    "duma": "fed",
    "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
@@ -1424,19 +1454,6 @@
    "duma": "gold",
    "zashto": "Пряко за златото.",
    "bg": "Новина от минния бранш (злато)"
-  },
-  {
-   "zaglavie": "Eni to build world’s largest floating LNG project in race to diversify supplies",
-   "vryzka": "https://www.ft.com/content/637689ab-bce8-4f9f-ad26-bc004561f77a?syn-25a6b1a6=1",
-   "izvor": "Financial Times",
-   "chas": "2026-11-30T14:06:07Z",
-   "vazhnost": 1,
-   "za": "общо",
-   "emisiya": "FT пазари",
-   "chas_ot_iztochnika": true,
-   "duma": null,
-   "zashto": null,
-   "bg": null
   },
   {
    "zaglavie": "Caravel study puts copper project’s cost at $1.8 billion",
@@ -2310,19 +2327,6 @@
    "bg": null
   },
   {
-   "zaglavie": "Gold's Tough Run in 2026: 4 Stocks With Long-Term Promise",
-   "vryzka": "https://finance.yahoo.com/markets/commodities/articles/golds-tough-run-2026-4-115900100.html?.tsrc=rss",
-   "izvor": "Yahoo Finance",
-   "chas": "2026-11-30T11:59:00Z",
-   "vazhnost": 2,
-   "za": "злато",
-   "emisiya": "Yahoo долар",
-   "chas_ot_iztochnika": true,
-   "duma": "gold",
-   "zashto": "Пряко за златото.",
-   "bg": null
-  },
-  {
    "zaglavie": "Gold Options After a 4.4% Weekly Gain: What the CME Map Shows",
    "vryzka": "https://www.investing.com/analysis/gold-options-after-a-44-weekly-gain-what-the-cme-map-shows-200692543",
    "izvor": "Investing.com",
@@ -2330,6 +2334,19 @@
    "vazhnost": 2,
    "za": "злато",
    "emisiya": "Investing",
+   "chas_ot_iztochnika": true,
+   "duma": "gold",
+   "zashto": "Пряко за златото.",
+   "bg": null
+  },
+  {
+   "zaglavie": "Gold's Tough Run in 2026: 4 Stocks With Long-Term Promise",
+   "vryzka": "https://finance.yahoo.com/markets/commodities/articles/golds-tough-run-2026-4-115900100.html?.tsrc=rss",
+   "izvor": "Yahoo Finance",
+   "chas": "2026-11-30T11:59:00Z",
+   "vazhnost": 2,
+   "za": "злато",
+   "emisiya": "Yahoo долар",
    "chas_ot_iztochnika": true,
    "duma": "gold",
    "zashto": "Пряко за златото.",
@@ -2466,19 +2483,6 @@
    "bg": null
   },
   {
-   "zaglavie": "Morgan Stanley has urged investors to buy stocks without focusing on the Fed. Which stocks should you buy?",
-   "vryzka": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOY19NaFZWVEpWMDVXazVndnloc3BzeGliNWVIUnNBalVsU0NoMkVIMTZIdkp2akc1Qi1pYnRpZEU5bmRBSGlIZTlWUGZ5eXBwODFlNFkzd2FfQUhqU0E2X003OGp5Vk83ZTJjUXNMYWtkM0pRNEVKMmtkUEZTekRjbHFCeS15Mm1reXBZVllOZmhEZFJqUWxnQ3FKOHVLMkIyYmU1eGk0Wi1ObHpPeGppeGRlRDhmMU13TlRKZjFXdDhta0IyVkNNTGJBX04zVlM2UFE?oc=5",
-   "izvor": "Oninvest",
-   "chas": "2026-11-30T11:29:50Z",
-   "vazhnost": 3,
-   "za": "лихви",
-   "emisiya": "Google Fed",
-   "chas_ot_iztochnika": true,
-   "duma": "fed",
-   "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
-   "bg": null
-  },
-  {
    "zaglavie": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
    "vryzka": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
    "izvor": "Fed",
@@ -2524,10 +2528,10 @@
    "chas": "2026-11-24T19:00:00Z",
    "vazhnost": 3,
    "za": "лихви",
-   "emisiya": "Fed всички",
+   "emisiya": "Fed политика",
    "chas_ot_iztochnika": true,
    "duma": "rate",
-   "zashto": "Съобщение на Фед — лихвите и парите в САЩ стигат до златото.",
+   "zashto": "Решение или изявление на Фед за паричната политика — най-силният лост върху златото.",
    "bg": "Протокол на Фед за сконтовия процент (лихвата по заемите за банките)"
   },
   {
@@ -2602,10 +2606,10 @@
    "chas": "2026-11-18T19:00:00Z",
    "vazhnost": 3,
    "za": "лихви",
-   "emisiya": "Fed всички",
+   "emisiya": "Fed политика",
    "chas_ot_iztochnika": true,
    "duma": "fed",
-   "zashto": "Съобщение на Фед — лихвите и парите в САЩ стигат до златото.",
+   "zashto": "Решение или изявление на Фед за паричната политика — най-силният лост върху златото.",
    "bg": "Протоколът от заседанието на Фед за лихвата (FOMC)"
   },
   {
