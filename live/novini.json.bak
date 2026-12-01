@@ -1,46 +1,52 @@
 {
- "kogato": "2026-12-01T23:01:23Z",
- "sekundi": 0.8,
+ "kogato": "2026-12-01T23:12:18Z",
+ "sekundi": 0.9,
  "broi": 200,
- "novi_tozi_pyt": 2,
+ "novi_tozi_pyt": 3,
  "iztochnici_ok": [
-  "MarketWatch",
   "Fed всички",
+  "MarketWatch",
+  "Fed речи",
   "Fed политика",
   "Investing",
-  "Fed речи",
-  "CNBC",
   "Yahoo долар",
   "Yahoo злато",
+  "CNBC",
   "FT пазари",
+  "Google злато",
+  "Google Fed",
   "Mining.com"
  ],
- "iztochnici_padnali": [
-  {
-   "ime": "Google Fed",
-   "greshka": "HTTPError: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "ime": "Google злато",
-   "greshka": "HTTPError: HTTP Error 429: Too Many Requests"
-  }
- ],
+ "iztochnici_padnali": [],
  "belezhki": [
-  "новини · CNBC · 30 бр. за 0.23с",
-  "новини · FT пазари · 25 бр. за 0.36с",
-  "новини · Fed всички · 12 бр. за 0.09с",
-  "новини · Fed политика · 15 бр. за 0.1с",
-  "новини · Fed речи · 15 бр. за 0.17с",
-  "новини · Google Fed · ПАДНА: HTTPError: HTTP Error 429: Too Many Requests",
-  "новини · Google злато · ПАДНА: HTTPError: HTTP Error 429: Too Many Requests",
+  "новини · CNBC · 30 бр. за 0.24с",
+  "новини · FT пазари · 25 бр. за 0.32с",
+  "новини · Fed всички · 12 бр. за 0.07с",
+  "новини · Fed политика · 15 бр. за 0.14с",
+  "новини · Fed речи · 15 бр. за 0.13с",
+  "новини · Google Fed · 40 бр. за 0.37с",
+  "новини · Google злато · 40 бр. за 0.41с",
   "новини · Investing · 10 бр. за 0.14с",
-  "новини · MarketWatch · 10 бр. за 0.04с",
-  "новини · Mining.com · 36 бр. за 0.73с",
-  "новини · Yahoo долар · 14 бр. за 0.25с",
-  "новини · Yahoo злато · 17 бр. за 0.26с",
+  "новини · MarketWatch · 10 бр. за 0.1с",
+  "новини · Mining.com · 36 бр. за 0.84с",
+  "новини · Yahoo долар · 14 бр. за 0.19с",
+  "новини · Yahoo злато · 17 бр. за 0.2с",
   "новини · български ред: 94 от 200 · махнати по език: 0"
  ],
  "novini": [
+  {
+   "zaglavie": "Rates Spark: US 10yr back above 5%, and more to come",
+   "vryzka": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNY3pzaGNqMXd3NjM5dHlJaWJZNU45bUFhNjRJX295UVFvc2ozUnZVU1JkNVI2Rm11SmRQOTkxcGh5cHAwY013b2JLb1hBbG45akdOQXFiNE5HVzBEVGo3dk52eURWZ0F3LXUycm1FYjk3NjFHdDZMR09hXzNsS0V2bXh5RE9UbEtlb05acFpYTQ?oc=5",
+   "izvor": "ing think",
+   "chas": "2026-12-01T22:59:54Z",
+   "vazhnost": 3,
+   "za": "лихви",
+   "emisiya": "Google Fed",
+   "chas_ot_iztochnika": true,
+   "duma": "rates",
+   "zashto": "Лихвите са прекият съперник на златото: то не носи доход и поевтинява, когато другаде плащат повече.",
+   "bg": null
+  },
   {
    "zaglavie": "All I want for Christmas is cash. How can I ask for money without sounding greedy?",
    "vryzka": "https://www.marketwatch.com/story/all-i-want-for-christmas-is-cash-how-can-i-ask-for-money-without-sounding-greedy-95b0ec8e?mod=mw_rss_topstories",
@@ -53,6 +59,19 @@
    "duma": null,
    "zashto": null,
    "bg": null
+  },
+  {
+   "zaglavie": "Gold retreats toward $3,600 as yields rise, silver holds gains amid Wall Street rally - Kitco PM Report",
+   "vryzka": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNWdlOU5jR2ZfcjB4NHQyYjh2eHNqdXNDWVJaclRUZXlSQmE1V2REb1dqc21QbURiQ2pqZXhMXzhJQUFyeC1EUzZfY3A5UnFBZjh1MWZRMWZ0cTRCZGQtYXpzdE1rcFptUHRSNnYtMUxvNzBQUlBWY3ZaVzh6TW5WZ3VJc0FwN284Sm9XMkJWV3N4ZnlWUlkyOUdQN1BXdlJLWHlnenV1N3cxZmxVd3ZlVmJYTTZNLU9yMEtr?oc=5",
+   "izvor": "Kitco",
+   "chas": "2026-12-01T22:46:58Z",
+   "vazhnost": 2,
+   "za": "злато",
+   "emisiya": "Google злато",
+   "chas_ot_iztochnika": true,
+   "duma": "gold",
+   "zashto": "Пряко за златото.",
+   "bg": "Златото поевтинява на фона на доходността на облигациите"
   },
   {
    "zaglavie": "What the USD Index’s Invalidated Breakout Means for Gold",
@@ -250,6 +269,19 @@
    "bg": null
   },
   {
+   "zaglavie": "Gold: First Bullish Signals",
+   "vryzka": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5MU1dENENoUHQzcHBvMTB6aXJKRVJBLWZid1NOTFVKaUVrVXRhNG5rdnhaOUhhSGVIRS1XNWl5M1VtQ094Zlo3WDlVOE5GQlV4VzhBTUxrV3lYSUZfUU5zdGU1RVJ6clo1Z3R0N2tpU25MTWRFeWgzSFJvQQ?oc=5",
+   "izvor": "Investing.com",
+   "chas": "2026-12-01T21:50:58Z",
+   "vazhnost": 2,
+   "za": "злато",
+   "emisiya": "Google злато",
+   "chas_ot_iztochnika": true,
+   "duma": "gold",
+   "zashto": "Пряко за златото.",
+   "bg": null
+  },
+  {
    "zaglavie": "Marvell’s stock falls as pending Lumentum deal clouds over upbeat earnings",
    "vryzka": "https://www.marketwatch.com/story/marvells-stock-falls-as-pending-lumentum-deal-clouds-over-upbeat-earnings-88fb1948?mod=mw_rss_topstories",
    "izvor": "MarketWatch",
@@ -367,6 +399,19 @@
    "bg": null
   },
   {
+   "zaglavie": "Banyan puts $2.3 billion value on Yukon gold project",
+   "vryzka": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNeU5NOHAyeEVBNjNHcFhSNWtIQV95ci1EQ3h2Z2NLZ3kzaEVrdFpEVU1URzR3UXhkcTNWRGlVeFVNYkw3a0RvaThOQVBtdFRmdzBPVkpyZU94cmxKYnF3MHRITlRpeDl6aU9rd2VXbDJwSnY1cDhjaGJTVWN1ZzJiSQ?oc=5",
+   "izvor": "Mining.com",
+   "chas": "2026-12-01T21:24:29Z",
+   "vazhnost": 2,
+   "za": "злато",
+   "emisiya": "Google злато",
+   "chas_ot_iztochnika": true,
+   "duma": "gold",
+   "zashto": "Пряко за златото.",
+   "bg": null
+  },
+  {
    "zaglavie": "Amazon turns to a dot-com-era financing move to fund its AI push",
    "vryzka": "https://www.marketwatch.com/story/amazon-turns-to-a-dot-com-era-financing-move-to-fund-its-ai-push-7597dc02?mod=mw_rss_topstories",
    "izvor": "MarketWatch",
@@ -419,19 +464,6 @@
    "bg": "За вдигане на лихвата от Фед"
   },
   {
-   "zaglavie": "A permitting-reform bill for energy projects is poised to become law — and generate higher costs for AI data centers",
-   "vryzka": "https://www.marketwatch.com/story/a-permitting-reform-bill-for-energy-projects-is-poised-to-become-law-and-generate-higher-costs-for-ai-data-centers-f290246e?mod=mw_rss_topstories",
-   "izvor": "MarketWatch",
-   "chas": "2026-12-01T21:13:00Z",
-   "vazhnost": 1,
-   "za": "общо",
-   "emisiya": "MarketWatch",
-   "chas_ot_iztochnika": true,
-   "duma": null,
-   "zashto": null,
-   "bg": null
-  },
-  {
    "zaglavie": "Federal Reserve's Return To Rate Hikes Pushes High-Yield Savings Yields Back Toward 4.4% APY",
    "vryzka": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOMXFlai1rWDV4VHNIWHlhMUxINURPNmFRMi1xdW9pakhoaC1WdkRpbThRc3FXNFNaT0NQakJodDRFZ21QdC0weVlYc1lBbDUxdnVrM1VVNHB2RnBObVp5Q0U4V1VSWHRFbmVlQl9KQzVyQ2xydDNDdW1CWnR0VG9zbF9MZ0NuYWtpNV9kQmM0NmtpNENUdTV2SmZ0bnlxTjJHTGxXQld5R2hEYUNuaEZ0ZlFUbjNNbFJkWGM0cnN6UDhZSEdHcEY2RWVWU1MzZ1p5U3pSX1FB?oc=5",
    "izvor": "Foreign Policy Journal",
@@ -443,6 +475,19 @@
    "duma": "rate",
    "zashto": "Лихвите са прекият съперник на златото: то не носи доход и поевтинява, когато другаде плащат повече.",
    "bg": "За вдигане на лихвата от Фед"
+  },
+  {
+   "zaglavie": "A permitting-reform bill for energy projects is poised to become law — and generate higher costs for AI data centers",
+   "vryzka": "https://www.marketwatch.com/story/a-permitting-reform-bill-for-energy-projects-is-poised-to-become-law-and-generate-higher-costs-for-ai-data-centers-f290246e?mod=mw_rss_topstories",
+   "izvor": "MarketWatch",
+   "chas": "2026-12-01T21:13:00Z",
+   "vazhnost": 1,
+   "za": "общо",
+   "emisiya": "MarketWatch",
+   "chas_ot_iztochnika": true,
+   "duma": null,
+   "zashto": null,
+   "bg": null
   },
   {
    "zaglavie": "California accuses Berkshire truck stop unit of inflating petrol prices",
@@ -495,6 +540,19 @@
    "duma": "rates",
    "zashto": "Лихвите са прекият съперник на златото: то не носи доход и поевтинява, когато другаде плащат повече.",
    "bg": null
+  },
+  {
+   "zaglavie": "Gold price rebound faces a test of investor faith",
+   "vryzka": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1uRzNUZFZFenh1X21JSlI5cHNIdnVrcnN5V1YyR2xINFV2dEFldGhfWXc2WGNNTXA3eExLbmp2VndRRV9xcUl0MHZXZkl5cS1xWnBNdFNZVzNCMFJ6UjJhVGdWcWtSTEZVOFpQSV9sYWNJaXFUYUs3VmVpdkVQZw?oc=5",
+   "izvor": "Mining.com",
+   "chas": "2026-12-01T21:02:05Z",
+   "vazhnost": 2,
+   "za": "злато",
+   "emisiya": "Google злато",
+   "chas_ot_iztochnika": true,
+   "duma": "gold",
+   "zashto": "Пряко за златото.",
+   "bg": "Златото се връща нагоре"
   },
   {
    "zaglavie": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
@@ -822,23 +880,23 @@
    "bg": "Американските акции се качват"
   },
   {
-   "zaglavie": "Banyan puts $2.3 billion value on Yukon gold project",
-   "vryzka": "https://www.mining.com/banyan-puts-2-3-billion-value-on-yukon-gold-project/",
-   "izvor": "Mining.com",
-   "chas": "2026-12-01T19:20:00Z",
-   "vazhnost": 2,
-   "za": "злато",
-   "emisiya": "Mining.com",
-   "chas_ot_iztochnika": true,
-   "duma": "gold",
-   "zashto": "Пряко за златото.",
-   "bg": null
-  },
-  {
    "zaglavie": "Gold Rate Today in Bangalore, 01 Dec 2026 - Live 18K, 22K & 24K Gold Prices",
    "vryzka": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBIS3F4MDVZR0tIVWlxMVltN080VkdVODBxWk9NTnp2Z2t6ODdyZ2ktSWNjM2RFSWIwWGU5UmZONnVZR1A3MUE5MG55aW5PNkpTRlJyTmVJZlItcmxaUlN4MFFYMVo4X3lFb0lrOWVMdUtnaWs?oc=5",
    "izvor": "Kotak Neo",
    "chas": "2026-12-01T19:18:08Z",
+   "vazhnost": 3,
+   "za": "злато",
+   "emisiya": "Google злато",
+   "chas_ot_iztochnika": true,
+   "duma": "rate",
+   "zashto": "Лихвите са прекият съперник на златото: то не носи доход и поевтинява, когато другаде плащат повече.",
+   "bg": "Цената на златото днес"
+  },
+  {
+   "zaglavie": "Gold Rate Today in Delhi, 01 Dec 2026 - Live 18K, 22K & 24K Gold Prices",
+   "vryzka": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5tdVRSUW1ETVdwUmFXdEtjN29rY2JDUG53RmRWbGhJY2swLXpUYUVnZlpINFFKMWhjMlE2cWtxcm9KMDVGRGxtVDF4NFNuQUlUNDBrZWdXZ09NUEp4SGNUZDB6QTdCTnFVU3lLaTN3?oc=5",
+   "izvor": "Kotak Neo",
+   "chas": "2026-12-01T19:17:28Z",
    "vazhnost": 3,
    "za": "злато",
    "emisiya": "Google злато",
@@ -885,19 +943,6 @@
    "duma": "fed",
    "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
    "bg": "Доходността на американските облигации расте на фона на очакванията за по-висока лихва от Фед"
-  },
-  {
-   "zaglavie": "Gold price rebound faces a test of investor faith",
-   "vryzka": "https://www.mining.com/gold-price-rebound-faces-a-test-of-investor-faith/",
-   "izvor": "Mining.com",
-   "chas": "2026-12-01T19:00:00Z",
-   "vazhnost": 2,
-   "za": "злато",
-   "emisiya": "Mining.com",
-   "chas_ot_iztochnika": true,
-   "duma": "gold",
-   "zashto": "Пряко за златото.",
-   "bg": "Златото се връща нагоре"
   },
   {
    "zaglavie": "I used air miles to purchase flights for my partner and me. He insists that’s free money. Who’s right?",
@@ -1635,19 +1680,6 @@
    "vazhnost": 2,
    "za": "злато",
    "emisiya": "Google злато",
-   "chas_ot_iztochnika": true,
-   "duma": "gold",
-   "zashto": "Пряко за златото.",
-   "bg": null
-  },
-  {
-   "zaglavie": "Gold: First Bullish Signals",
-   "vryzka": "https://www.investing.com/analysis/gold-first-bullish-signals-200692634",
-   "izvor": "Investing.com",
-   "chas": "2026-12-01T15:49:00Z",
-   "vazhnost": 2,
-   "za": "злато",
-   "emisiya": "Investing",
    "chas_ot_iztochnika": true,
    "duma": "gold",
    "zashto": "Пряко за златото.",
@@ -2451,45 +2483,6 @@
    "vryzka": "https://www.proactiveinvestors.com/companies/news/1102738/pinnacle-silver-and-gold-raises-up-to-c-1-3m-for-ontario-and-mexico-projects-1102738.html?.tsrc=rss",
    "izvor": "Yahoo Finance",
    "chas": "2026-12-01T14:10:00Z",
-   "vazhnost": 2,
-   "za": "злато",
-   "emisiya": "Yahoo злато",
-   "chas_ot_iztochnika": true,
-   "duma": "gold",
-   "zashto": "Пряко за златото.",
-   "bg": null
-  },
-  {
-   "zaglavie": "Gold and Silver Rebound Sharply, but Rising Treasury Yields Threaten the Rally",
-   "vryzka": "https://www.investing.com/analysis/gold-and-silver-rebound-sharply-but-rising-treasury-yields-threaten-the-rally-200692607",
-   "izvor": "Investing.com",
-   "chas": "2026-12-01T14:07:00Z",
-   "vazhnost": 2,
-   "za": "злато",
-   "emisiya": "Investing",
-   "chas_ot_iztochnika": true,
-   "duma": "gold",
-   "zashto": "Пряко за златото.",
-   "bg": "Златото и среброто се връщат нагоре на фона на доходността на облигациите"
-  },
-  {
-   "zaglavie": "Current price of gold as of December 1, 2026",
-   "vryzka": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1XZVVxUlRGbzFHUzRLZWpyY0NXcERXNDRKbGlPeGs0a2xxYXpzSGpPNkZCRWk2NHRsSG43ZXBCWkt6YWxYV2FXdF84M1hqVG5WdzBaai1heEVqdlJ5ZVdnbV8tdUlDWEhWYjZiQVJ3?oc=5",
-   "izvor": "Fortune",
-   "chas": "2026-12-01T14:05:00Z",
-   "vazhnost": 2,
-   "za": "злато",
-   "emisiya": "Google злато",
-   "chas_ot_iztochnika": true,
-   "duma": "gold",
-   "zashto": "Пряко за златото.",
-   "bg": "Цената на златото днес"
-  },
-  {
-   "zaglavie": "NOVAGOLD Completes Acquisition of Donlin Gold, Consolidating 100% Ownership of an Asset Projected to be America’s Largest Single Gold Mine¹",
-   "vryzka": "https://finance.yahoo.com/markets/commodities/articles/novagold-completes-acquisition-donlin-gold-140000777.html?.tsrc=rss",
-   "izvor": "Yahoo Finance",
-   "chas": "2026-12-01T14:00:00Z",
    "vazhnost": 2,
    "za": "злато",
    "emisiya": "Yahoo злато",
