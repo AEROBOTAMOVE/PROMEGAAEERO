@@ -1,36 +1,43 @@
 {
- "kogato": "2026-12-01T02:16:00Z",
- "sekundi": 0.82,
+ "kogato": "2026-12-01T02:27:05Z",
+ "sekundi": 9.75,
  "broi": 200,
- "novi_tozi_pyt": 4,
+ "novi_tozi_pyt": 0,
  "iztochnici_ok": [
-  "Google злато",
+  "MarketWatch",
   "Fed всички",
   "Fed политика",
-  "Fed речи",
-  "MarketWatch",
-  "Investing",
   "Yahoo долар",
   "Yahoo злато",
-  "CNBC",
+  "Fed речи",
+  "Investing",
   "FT пазари",
-  "Google Fed",
+  "CNBC",
   "Mining.com"
  ],
- "iztochnici_padnali": [],
+ "iztochnici_padnali": [
+  {
+   "ime": "Google злато",
+   "greshka": "HTTPError: HTTP Error 503: Service Unavailable"
+  },
+  {
+   "ime": "Google Fed",
+   "greshka": "HTTPError: HTTP Error 503: Service Unavailable"
+  }
+ ],
  "belezhki": [
-  "новини · CNBC · 30 бр. за 0.21с",
-  "новини · FT пазари · 25 бр. за 0.3с",
-  "новини · Fed всички · 12 бр. за 0.07с",
-  "новини · Fed политика · 15 бр. за 0.07с",
-  "новини · Fed речи · 15 бр. за 0.07с",
-  "новини · Google Fed · 40 бр. за 0.43с",
-  "новини · Google злато · 40 бр. за 0.04с",
-  "новини · Investing · 10 бр. за 0.1с",
-  "новини · MarketWatch · 10 бр. за 0.08с",
-  "новини · Mining.com · 36 бр. за 0.76с",
-  "новини · Yahoo долар · 13 бр. за 0.17с",
-  "новини · Yahoo злато · 17 бр. за 0.22с",
+  "новини · CNBC · 30 бр. за 0.28с",
+  "новини · FT пазари · 25 бр. за 0.28с",
+  "новини · Fed всички · 12 бр. за 0.05с",
+  "новини · Fed политика · 15 бр. за 0.05с",
+  "новини · Fed речи · 15 бр. за 0.12с",
+  "новини · Google Fed · ПАДНА: HTTPError: HTTP Error 503: Service Unavailable",
+  "новини · Google злато · ПАДНА: HTTPError: HTTP Error 503: Service Unavailable",
+  "новини · Investing · 10 бр. за 0.13с",
+  "новини · MarketWatch · 10 бр. за 0.03с",
+  "новини · Mining.com · 36 бр. за 0.75с",
+  "новини · Yahoo долар · 13 бр. за 0.08с",
+  "новини · Yahoo злато · 17 бр. за 0.08с",
   "новини · български ред: 89 от 200 · махнати по език: 0"
  ],
  "novini": [
@@ -607,19 +614,6 @@
    "bg": "Цената на златото днес"
   },
   {
-   "zaglavie": "Markets & Stocks - FinancialContent",
-   "vryzka": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVmRPMFh2N0xsZml1YUFOYTZLU0sxYm9sUlJ5aU9Gajk0Tkw1LWxlZUxiS3VXQ0g1TFlUQlViVjlacERNaEtCbmFNaGd5NXdOY0lKLVk0OEZhTXE0N3ZEVVVDRlJuN0h2T3dBVjJOckhBZVdPQ052RkxCSWpoVHJHWTlYcW5tYlBBOU1WQ3ZUcllJbXdyeGpBaFU0QXJpU1dlcGRaSV9UYjl4X2JOSGdrdDdObnFvckFpcXBHLVZDbmpXZGlWZEFr?oc=5",
-   "izvor": "FinancialContent",
-   "chas": "2026-11-30T21:30:00Z",
-   "vazhnost": 1,
-   "za": "злато",
-   "emisiya": "Google злато",
-   "chas_ot_iztochnika": true,
-   "duma": null,
-   "zashto": null,
-   "bg": null
-  },
-  {
    "zaglavie": "Clearing out my parents’ house was a legal nightmare. How can I downsize without putting my kids through the same ordeal?",
    "vryzka": "https://www.marketwatch.com/story/clearing-out-my-parents-house-was-a-legal-nightmare-how-can-i-downsize-without-putting-my-children-through-the-same-ordeal-6537d804?mod=mw_rss_topstories",
    "izvor": "MarketWatch",
@@ -627,6 +621,19 @@
    "vazhnost": 1,
    "za": "общо",
    "emisiya": "MarketWatch",
+   "chas_ot_iztochnika": true,
+   "duma": null,
+   "zashto": null,
+   "bg": null
+  },
+  {
+   "zaglavie": "Markets & Stocks - FinancialContent",
+   "vryzka": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVmRPMFh2N0xsZml1YUFOYTZLU0sxYm9sUlJ5aU9Gajk0Tkw1LWxlZUxiS3VXQ0g1TFlUQlViVjlacERNaEtCbmFNaGd5NXdOY0lKLVk0OEZhTXE0N3ZEVVVDRlJuN0h2T3dBVjJOckhBZVdPQ052RkxCSWpoVHJHWTlYcW5tYlBBOU1WQ3ZUcllJbXdyeGpBaFU0QXJpU1dlcGRaSV9UYjl4X2JOSGdrdDdObnFvckFpcXBHLVZDbmpXZGlWZEFr?oc=5",
+   "izvor": "FinancialContent",
+   "chas": "2026-11-30T21:30:00Z",
+   "vazhnost": 1,
+   "za": "злато",
+   "emisiya": "Google злато",
    "chas_ot_iztochnika": true,
    "duma": null,
    "zashto": null,
@@ -2245,19 +2252,6 @@
    "bg": null
   },
   {
-   "zaglavie": "Current price of gold as of November 30, 2026",
-   "vryzka": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB1RkxjZnVQdWpLT1hXSUR2X3RNZWhaZW5laVE2UFduVkZmSDZlUnY4WW0yamhQWGROWTVuOWdRUmE0azFxcEpVSGYxTXVtOG1VcVlHbm4yZzVMVzlZVENid2N5STJnVlBwTE5tVFRB?oc=5",
-   "izvor": "Fortune",
-   "chas": "2026-11-30T14:01:00Z",
-   "vazhnost": 2,
-   "za": "злато",
-   "emisiya": "Google злато",
-   "chas_ot_iztochnika": true,
-   "duma": "gold",
-   "zashto": "Пряко за златото.",
-   "bg": "Цената на златото днес"
-  },
-  {
    "zaglavie": "Norway won’t block ACG’s $220 million Nussir copper deal",
    "vryzka": "https://www.mining.com/norway-wont-block-acgs-220m-nussir-copper-deal/",
    "izvor": "Mining.com",
@@ -2269,6 +2263,19 @@
    "duma": null,
    "zashto": null,
    "bg": null
+  },
+  {
+   "zaglavie": "Current price of gold as of November 30, 2026",
+   "vryzka": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB1RkxjZnVQdWpLT1hXSUR2X3RNZWhaZW5laVE2UFduVkZmSDZlUnY4WW0yamhQWGROWTVuOWdRUmE0azFxcEpVSGYxTXVtOG1VcVlHbm4yZzVMVzlZVENid2N5STJnVlBwTE5tVFRB?oc=5",
+   "izvor": "Fortune",
+   "chas": "2026-11-30T14:01:00Z",
+   "vazhnost": 2,
+   "za": "злато",
+   "emisiya": "Google злато",
+   "chas_ot_iztochnika": true,
+   "duma": "gold",
+   "zashto": "Пряко за златото.",
+   "bg": "Цената на златото днес"
   },
   {
    "zaglavie": "Norway won’t block ACG’s $220M Nussir copper deal",
