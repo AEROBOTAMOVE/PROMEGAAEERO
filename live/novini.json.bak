@@ -1,36 +1,40 @@
 {
- "kogato": "2026-12-01T19:28:23Z",
- "sekundi": 0.78,
+ "kogato": "2026-12-01T19:39:15Z",
+ "sekundi": 0.79,
  "broi": 200,
- "novi_tozi_pyt": 3,
+ "novi_tozi_pyt": 2,
  "iztochnici_ok": [
-  "Fed речи",
-  "Fed всички",
-  "Google злато",
   "Fed политика",
-  "MarketWatch",
+  "Fed речи",
+  "CNBC",
   "Investing",
   "Yahoo долар",
   "Yahoo злато",
-  "CNBC",
+  "MarketWatch",
   "FT пазари",
   "Google Fed",
+  "Google злато",
   "Mining.com"
  ],
- "iztochnici_padnali": [],
+ "iztochnici_padnali": [
+  {
+   "ime": "Fed всички",
+   "greshka": "HTTPError: HTTP Error 404: Not Found"
+  }
+ ],
  "belezhki": [
-  "новини · CNBC · 30 бр. за 0.25с",
-  "новини · FT пазари · 25 бр. за 0.3с",
-  "новини · Fed всички · 12 бр. за 0.06с",
-  "новини · Fed политика · 15 бр. за 0.06с",
-  "новини · Fed речи · 15 бр. за 0.05с",
-  "новини · Google Fed · 40 бр. за 0.45с",
-  "новини · Google злато · 40 бр. за 0.04с",
-  "новини · Investing · 10 бр. за 0.08с",
-  "новини · MarketWatch · 10 бр. за 0.06с",
-  "новини · Mining.com · 36 бр. за 0.71с",
-  "новини · Yahoo долар · 16 бр. за 0.16с",
-  "новини · Yahoo злато · 18 бр. за 0.25с",
+  "новини · CNBC · 30 бр. за 0.12с",
+  "новини · FT пазари · 25 бр. за 0.27с",
+  "новини · Fed всички · ПАДНА: HTTPError: HTTP Error 404: Not Found",
+  "новини · Fed политика · 15 бр. за 0.07с",
+  "новини · Fed речи · 15 бр. за 0.08с",
+  "новини · Google Fed · 40 бр. за 0.44с",
+  "новини · Google злато · 40 бр. за 0.57с",
+  "новини · Investing · 10 бр. за 0.14с",
+  "новини · MarketWatch · 10 бр. за 0.19с",
+  "новини · Mining.com · 36 бр. за 0.73с",
+  "новини · Yahoo долар · 16 бр. за 0.17с",
+  "новини · Yahoo злато · 18 бр. за 0.19с",
   "новини · български ред: 99 от 200 · махнати по език: 0"
  ],
  "novini": [
@@ -163,6 +167,19 @@
    "duma": "nfp",
    "zashto": "Заетостта в САЩ решава дали Fed ще пипне лихвата — оттам стига до златото.",
    "bg": "Златото поевтинява на фона на доходността на облигациите, преди данните за работните места в САЩ (NFP)"
+  },
+  {
+   "zaglavie": "Eurozone Inflation Slows and Leaves the Euro Exposed to Fed Hike Bets",
+   "vryzka": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeGhQRGlSSXVWenFldGxXMnREZkIxYUtwc1NDSUp0RU5wMDN3akhzNFlHaWZhS2ViSzUtUGtRZmNZNGFaMFpXYU5DV2NKbHZkcThISzZaV0N4bXRBQ1ZpTlF3Q0JkN3F6SzQ1ZWZYVEQ2dTJTeFJtY056RUtDRmNYSlZhYjNLZ0FQVVF2MmdJQzQzRGRNbm82aWxEUjFRc1NCeGhlZGg1ODJOdm1z?oc=5",
+   "izvor": "StoneX",
+   "chas": "2026-12-01T18:34:21Z",
+   "vazhnost": 3,
+   "za": "долар",
+   "emisiya": "Google Fed",
+   "chas_ot_iztochnika": true,
+   "duma": "inflation",
+   "zashto": "Инфлацията е основната причина да се държи злато — то пази стойност, когато парите я губят.",
+   "bg": "Данни за инфлацията"
   },
   {
    "zaglavie": "Fed's Warsh is 'about to make a big mistake' straight out of Europe's 2011 playbook, Apollo's Sløk warns",
@@ -1946,6 +1963,19 @@
    "bg": null
   },
   {
+   "zaglavie": "NexGen reports standout uranium assays",
+   "vryzka": "https://www.mining.com/nexgen-reports-standout-uranium-assays/",
+   "izvor": "Mining.com",
+   "chas": "2026-12-01T13:34:45Z",
+   "vazhnost": 1,
+   "za": "злато",
+   "emisiya": "Mining.com",
+   "chas_ot_iztochnika": true,
+   "duma": null,
+   "zashto": null,
+   "bg": null
+  },
+  {
    "zaglavie": "Gold Price Forecast: Fed Rate Hike Bets Keep Pressure on Gold",
    "vryzka": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQaDJtU3IwRExDaWFIZ2NfckJWenBRQUl3TEJSVmVvaTAwQmhKMHdGb3p2Mjk2U0Z3VHJRS0o2a3lpeGRQeDE0eE5iNWxjU2dJQUIwQmpJd0hXRnlMbnZyUkhyWXdfc3hiNWEyZ2JFallDcHFET0xZZldmMTI3RklxX3Zta3NMVkpBZHlQOWVYalJ3WWRKaUttYS1Rdk9xaU1KLUdHRGtWU2gxRzJyVEFxTg?oc=5",
    "izvor": "FXEmpire",
@@ -2100,6 +2130,19 @@
    "duma": "gold",
    "zashto": "Пряко за златото.",
    "bg": "Минна компания съобщава резултати от сондажи за злато"
+  },
+  {
+   "zaglavie": "Factbox-Wall St brokerages expect Fed to raise rates in 2027 as inflation persists",
+   "vryzka": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQUpYRWtKSnFvYTJzMGZQRGUtcnVJb3ZCUVlHRmROR3F6OGRZTnoyQTJISXc3S3BMdFpVYjRaanE5LWhqZVktdW9QSkVPeWlKUlRtallaZXlEV3I3cy1ERU0xb25jemhUQXNncG1qUktrNVQ3Njg3eW9MVTdKMDlFdEk3QmtVYUtqYkZTUEoxRVJrRG1nRVdaVGtFenROcnVhVjc1NVB6UjZwWnkyZnYzTw?oc=5",
+   "izvor": "The Mighty 790 KFGO",
+   "chas": "2026-12-01T13:10:52Z",
+   "vazhnost": 3,
+   "za": "лихви",
+   "emisiya": "Google Fed",
+   "chas_ot_iztochnika": true,
+   "duma": "fed",
+   "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
+   "bg": "Очаквания за по-висока лихва от Фед"
   },
   {
    "zaglavie": "Equinox Gold Corp. (EQX.TO) Stock Price, News, Quote & History",
@@ -2414,19 +2457,6 @@
    "bg": "Очаквания за по-висока лихва от Фед"
   },
   {
-   "zaglavie": "Factbox-Wall St brokerages expect Fed to raise rates in 2027 as inflation persists",
-   "vryzka": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOM0VXZl9XQjJUQnZQbjdacTg3bUoxdTFfMGZSYVVqZXRIbUhzSUo2XzhaaXVCenVoRjF2ajFMTXpRSERWQ2FYcFI0VmlDWUZYU3BRRDJxU1JnNTM0MnRYWWROSkxGRGVBWEFpOGwyY1VoanNxLVprb3ZPaVVNUFBSNW5ha2VzYUpyUGM0Ynlaczk5dzZKRFhucThlOEwwS2c?oc=5",
-   "izvor": "Yahoo Finance",
-   "chas": "2026-12-01T12:21:55Z",
-   "vazhnost": 3,
-   "za": "лихви",
-   "emisiya": "Google Fed",
-   "chas_ot_iztochnika": true,
-   "duma": "fed",
-   "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
-   "bg": "Очаквания за по-висока лихва от Фед"
-  },
-  {
    "zaglavie": "Gold price forecast: Break above $3,700 could open path to $3,780",
    "vryzka": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdUpxYUptc2hybF9CUXU0YmpGV3M0Rk9RUWVBLUp1QUdFQi0xZkRLeXNoSjJDd3M4QUFWTktQRE1Jbzl6cWItc2t6Vnl3ZXNxdXZuT01CTnhnNmpmM3poZnFOZUw2VF9KSmxCZWtPNzJmejNoaW40R3lDWkVTR1MwME5qdWlsMmxaaFZwVGlob2NnOHBYYXZV?oc=5",
    "izvor": "Traders Union",
@@ -2451,32 +2481,6 @@
    "duma": "gold",
    "zashto": "Пряко за златото.",
    "bg": "Минна компания съобщава резултати от сондажи за злато"
-  },
-  {
-   "zaglavie": "Emerging markets face mounting fiscal and operational strains from gold price surge",
-   "vryzka": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcFFSRC1GSTQtQmdNbFh4eE01WHNUNFA3R3dQd0JKMGVsNkt3LTJoQWhpLURZX1dOUWtyMDdjSGtfLUZxSS12ZUhFUGZTczdaaXJrbDZEZHNrbnZkb3R2YU1Nc0NGc3Y5bmFleVN4OV9WSWJ5MUtENmV2aUVnSXVRVmwzYlhzbWljU1FhMmdTVHNOWmpUSmc?oc=5",
-   "izvor": "Traders Union",
-   "chas": "2026-12-01T12:19:41Z",
-   "vazhnost": 2,
-   "za": "злато",
-   "emisiya": "Google злато",
-   "chas_ot_iztochnika": true,
-   "duma": "gold",
-   "zashto": "Пряко за златото.",
-   "bg": null
-  },
-  {
-   "zaglavie": "The S&P 500 has fallen in two Decembers in a row. A third would make history.",
-   "vryzka": "https://www.marketwatch.com/story/the-s-p-500-has-fallen-in-two-decembers-in-a-row-a-third-would-make-history-b3efe238?mod=mw_rss_topstories",
-   "izvor": "MarketWatch",
-   "chas": "2026-12-01T12:15:00Z",
-   "vazhnost": 1,
-   "za": "общо",
-   "emisiya": "MarketWatch",
-   "chas_ot_iztochnika": true,
-   "duma": null,
-   "zashto": null,
-   "bg": "Американските акции падат"
   },
   {
    "zaglavie": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
@@ -2524,10 +2528,10 @@
    "chas": "2026-11-24T19:00:00Z",
    "vazhnost": 3,
    "za": "лихви",
-   "emisiya": "Fed всички",
+   "emisiya": "Fed политика",
    "chas_ot_iztochnika": true,
    "duma": "rate",
-   "zashto": "Съобщение на Фед — лихвите и парите в САЩ стигат до златото.",
+   "zashto": "Решение или изявление на Фед за паричната политика — най-силният лост върху златото.",
    "bg": "Протокол на Фед за сконтовия процент (лихвата по заемите за банките)"
   },
   {
@@ -2602,10 +2606,10 @@
    "chas": "2026-11-18T19:00:00Z",
    "vazhnost": 3,
    "za": "лихви",
-   "emisiya": "Fed всички",
+   "emisiya": "Fed политика",
    "chas_ot_iztochnika": true,
    "duma": "fed",
-   "zashto": "Съобщение на Фед — лихвите и парите в САЩ стигат до златото.",
+   "zashto": "Решение или изявление на Фед за паричната политика — най-силният лост върху златото.",
    "bg": "Протоколът от заседанието на Фед за лихвата (FOMC)"
   },
   {
