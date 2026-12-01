@@ -1,43 +1,91 @@
 {
- "kogato": "2026-12-01T20:53:13Z",
- "sekundi": 1.13,
+ "kogato": "2026-12-01T21:04:13Z",
+ "sekundi": 0.94,
  "broi": 200,
- "novi_tozi_pyt": 2,
+ "novi_tozi_pyt": 4,
  "iztochnici_ok": [
+  "Fed всички",
   "MarketWatch",
-  "Fed речи",
-  "Fed политика",
-  "Investing",
   "Yahoo злато",
+  "Fed политика",
   "Yahoo долар",
+  "Fed речи",
+  "Investing",
   "CNBC",
   "FT пазари",
   "Google злато",
   "Google Fed",
   "Mining.com"
  ],
- "iztochnici_padnali": [
-  {
-   "ime": "Fed всички",
-   "greshka": "HTTPError: HTTP Error 404: Not Found"
-  }
- ],
+ "iztochnici_padnali": [],
  "belezhki": [
-  "новини · CNBC · 30 бр. за 0.26с",
-  "новини · FT пазари · 25 бр. за 0.3с",
-  "новини · Fed всички · ПАДНА: HTTPError: HTTP Error 404: Not Found",
-  "новини · Fed политика · 15 бр. за 0.14с",
-  "новини · Fed речи · 15 бр. за 0.13с",
-  "новини · Google Fed · 40 бр. за 0.41с",
-  "новини · Google злато · 40 бр. за 0.44с",
-  "новини · Investing · 10 бр. за 0.15с",
-  "новини · MarketWatch · 10 бр. за 0.11с",
-  "новини · Mining.com · 36 бр. за 1.07с",
-  "новини · Yahoo долар · 16 бр. за 0.2с",
-  "новини · Yahoo злато · 18 бр. за 0.2с",
-  "новини · български ред: 93 от 200 · махнати по език: 0"
+  "новини · CNBC · 30 бр. за 0.24с",
+  "новини · FT пазари · 25 бр. за 0.38с",
+  "новини · Fed всички · 12 бр. за 0.08с",
+  "новини · Fed политика · 15 бр. за 0.15с",
+  "новини · Fed речи · 15 бр. за 0.15с",
+  "новини · Google Fed · 40 бр. за 0.39с",
+  "новини · Google злато · 40 бр. за 0.39с",
+  "новини · Investing · 10 бр. за 0.17с",
+  "новини · MarketWatch · 10 бр. за 0.1с",
+  "новини · Mining.com · 36 бр. за 0.88с",
+  "новини · Yahoo долар · 16 бр. за 0.15с",
+  "новини · Yahoo злато · 18 бр. за 0.14с",
+  "новини · български ред: 94 от 200 · махнати по език: 0"
  ],
  "novini": [
+  {
+   "zaglavie": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
+   "vryzka": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
+   "izvor": "Fed",
+   "chas": "2026-12-01T21:00:00Z",
+   "vazhnost": 3,
+   "za": "лихви",
+   "emisiya": "Fed всички",
+   "chas_ot_iztochnika": true,
+   "duma": "fed",
+   "zashto": "Съобщение на Фед — лихвите и парите в САЩ стигат до златото.",
+   "bg": "Съобщение на Фед — централната банка на САЩ"
+  },
+  {
+   "zaglavie": "Galantas Gold at precious metals conference: Andacollo push advances",
+   "vryzka": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQa3Vob01jTkI1NDJWWVFzM2FBUWdTV1BqMVBEaWJVX2MweG5aaVYxOWFJbERPSTZYb0p1RG4yZEk3bmJQbVFENlN4cTg4TXlvUGZhVW9BT3IzNXZyeDNBRGp1WC1XdkxuX1RSemVKekpWam02dlpHMjlnQ1JpSmhWa0xCampGb05zNFc1S2szT0NwNWNLWm0zQThjMDNPUUNpMTItRDJqdTVDTU5GNFZ3QzNIQU5ra0JQM0lvSzJFR1M?oc=5",
+   "izvor": "Investing.com",
+   "chas": "2026-12-01T20:59:52Z",
+   "vazhnost": 2,
+   "za": "злато",
+   "emisiya": "Google злато",
+   "chas_ot_iztochnika": true,
+   "duma": "gold",
+   "zashto": "Пряко за златото.",
+   "bg": null
+  },
+  {
+   "zaglavie": "Gold price rebound faces a test of investor faith",
+   "vryzka": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1uRzNUZFZFenh1X21JSlI5cHNIdnVrcnN5V1YyR2xINFV2dEFldGhfWXc2WGNNTXA3eExLbmp2VndRRV9xcUl0MHZXZkl5cS1xWnBNdFNZVzNCMFJ6UjJhVGdWcWtSTEZVOFpQSV9sYWNJaXFUYUs3VmVpdkVQZw?oc=5",
+   "izvor": "Mining.com",
+   "chas": "2026-12-01T20:59:51Z",
+   "vazhnost": 2,
+   "za": "злато",
+   "emisiya": "Google злато",
+   "chas_ot_iztochnika": true,
+   "duma": "gold",
+   "zashto": "Пряко за златото.",
+   "bg": "Златото се връща нагоре"
+  },
+  {
+   "zaglavie": "Gold price slips on strong US jobs data",
+   "vryzka": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5XZ3o5OUVyM3ZvQlBlaTg0QnRSUTRUajRMLW12TVl3REJndEQtd3c5c2dqZ0l1S2dXX05tVmt3bTN1Tkc5aWRDOHJaZkkyYjhONlJnS0ZXUTFoSjE3Tzl4N3BXQVUzSjBab3ByZkdEZw?oc=5",
+   "izvor": "Mining.com.au",
+   "chas": "2026-12-01T20:48:45Z",
+   "vazhnost": 2,
+   "za": "злато",
+   "emisiya": "Google злато",
+   "chas_ot_iztochnika": true,
+   "duma": "gold",
+   "zashto": "Пряко за златото.",
+   "bg": "Златото поевтинява на фона на данните за заетостта в САЩ"
+  },
   {
    "zaglavie": "Amazon turns to a dot-com-era financing move to fund its AI push",
    "vryzka": "https://www.marketwatch.com/story/amazon-turns-to-a-dot-com-era-financing-move-to-fund-its-ai-push-7597dc02?mod=mw_rss_topstories",
@@ -559,19 +607,6 @@
    "bg": "Златото поевтинява"
   },
   {
-   "zaglavie": "Gold price slips on strong US jobs data",
-   "vryzka": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5XZ3o5OUVyM3ZvQlBlaTg0QnRSUTRUajRMLW12TVl3REJndEQtd3c5c2dqZ0l1S2dXX05tVmt3bTN1Tkc5aWRDOHJaZkkyYjhONlJnS0ZXUTFoSjE3Tzl4N3BXQVUzSjBab3ByZkdEZw?oc=5",
-   "izvor": "Mining.com.au",
-   "chas": "2026-12-01T18:19:31Z",
-   "vazhnost": 2,
-   "za": "злато",
-   "emisiya": "Google злато",
-   "chas_ot_iztochnika": true,
-   "duma": "gold",
-   "zashto": "Пряко за златото.",
-   "bg": "Златото поевтинява на фона на данните за заетостта в САЩ"
-  },
-  {
    "zaglavie": "Top 3 Australian Growth Stocks With Revenue Growth Over 20%",
    "vryzka": "https://finance.yahoo.com/markets/stocks/articles/top-3-australian-growth-stocks-180829382.html?.tsrc=rss",
    "izvor": "Yahoo Finance",
@@ -657,6 +692,19 @@
    "vazhnost": 1,
    "za": "долар",
    "emisiya": "Yahoo долар",
+   "chas_ot_iztochnika": true,
+   "duma": null,
+   "zashto": null,
+   "bg": null
+  },
+  {
+   "zaglavie": "US Department of Energy boosts LNG exports from Texas",
+   "vryzka": "https://www.mining.com/us-department-of-energy-boosts-lng-exports-from-texas/",
+   "izvor": "Mining.com",
+   "chas": "2026-12-01T17:51:18Z",
+   "vazhnost": 1,
+   "za": "злато",
+   "emisiya": "Mining.com",
    "chas_ot_iztochnika": true,
    "duma": null,
    "zashto": null,
@@ -1653,7 +1701,7 @@
   {
    "zaglavie": "Bob Michele Sees ‘Good-as-It-Gets’ Bond Market Before Fed Hike",
    "vryzka": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZHc4RlZDQlJLWEVJS1Nnd2xjUm5nUkJMMDhSTE9WbTl5T01Xc2FkN3ZqNXRFdEVoMFFCSWJlOFQwUmVvTE42WGpUWjNFRDlFNWdmempDQ1BvU1NrSGU3MXdwWW9WYXE3WlpDWTFsdDFKWHhDZkl5OTVXSkY0R3ZHQVZQVjZqOE9lbXJtNVBMRmo5Qmt5UFJOMmxpeVg0QkhIQTVlek4xNzJhLTVqSHlOQURjaw?oc=5",
-   "izvor": "Bloomberg",
+   "izvor": "Bloomberg.com",
    "chas": "2026-12-01T14:51:42Z",
    "vazhnost": 3,
    "za": "лихви",
@@ -2444,47 +2492,8 @@
    "bg": null
   },
   {
-   "zaglavie": "Gold Doesn’t Pay Dividends, but Royal Gold Has Raised Its Payout for 26 Straight Years",
-   "vryzka": "https://247wallst.com/investing/2026/12/01/gold-doesnt-pay-dividends-but-royal-gold-has-raised-its-payout-for-26-straight-years/?.tsrc=rss",
-   "izvor": "Yahoo Finance",
-   "chas": "2026-12-01T12:47:23Z",
-   "vazhnost": 2,
-   "za": "злато",
-   "emisiya": "Yahoo злато",
-   "chas_ot_iztochnika": true,
-   "duma": "gold",
-   "zashto": "Пряко за златото.",
-   "bg": null
-  },
-  {
-   "zaglavie": "‘What the hell is going on?’: Suze Orman issues strong message to US retirees before 2027 — brutal mistake. Stop it now",
-   "vryzka": "https://finance.yahoo.com/markets/stocks/articles/hell-going-suze-orman-issues-124500075.html?.tsrc=rss",
-   "izvor": "Yahoo Finance",
-   "chas": "2026-12-01T12:45:00Z",
-   "vazhnost": 1,
-   "za": "злато",
-   "emisiya": "Yahoo злато",
-   "chas_ot_iztochnika": true,
-   "duma": null,
-   "zashto": null,
-   "bg": null
-  },
-  {
-   "zaglavie": "Amarc and Freeport AuRORA Discovery Team Receives H.H. \"Spud\" Huestis Award for Excellence in Prospecting & Mineral Exploration from AME",
-   "vryzka": "https://finance.yahoo.com/markets/commodities/articles/amarc-freeport-aurora-discovery-team-124500163.html?.tsrc=rss",
-   "izvor": "Yahoo Finance",
-   "chas": "2026-12-01T12:45:00Z",
-   "vazhnost": 1,
-   "za": "злато",
-   "emisiya": "Yahoo злато",
-   "chas_ot_iztochnika": true,
-   "duma": null,
-   "zashto": null,
-   "bg": null
-  },
-  {
-   "zaglavie": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
-   "vryzka": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
+   "zaglavie": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
+   "vryzka": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
    "izvor": "Fed",
    "chas": "2026-11-25T20:00:00Z",
    "vazhnost": 3,
@@ -2496,8 +2505,8 @@
    "bg": "Съобщение на Фед — централната банка на САЩ"
   },
   {
-   "zaglavie": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
-   "vryzka": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
+   "zaglavie": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
+   "vryzka": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
    "izvor": "Fed",
    "chas": "2026-11-25T20:00:00Z",
    "vazhnost": 3,
@@ -2528,10 +2537,10 @@
    "chas": "2026-11-24T19:00:00Z",
    "vazhnost": 3,
    "za": "лихви",
-   "emisiya": "Fed политика",
+   "emisiya": "Fed всички",
    "chas_ot_iztochnika": true,
    "duma": "rate",
-   "zashto": "Решение или изявление на Фед за паричната политика — най-силният лост върху златото.",
+   "zashto": "Съобщение на Фед — лихвите и парите в САЩ стигат до златото.",
    "bg": "Протокол на Фед за сконтовия процент (лихвата по заемите за банките)"
   },
   {
@@ -2606,10 +2615,10 @@
    "chas": "2026-11-18T19:00:00Z",
    "vazhnost": 3,
    "za": "лихви",
-   "emisiya": "Fed политика",
+   "emisiya": "Fed всички",
    "chas_ot_iztochnika": true,
    "duma": "fed",
-   "zashto": "Решение или изявление на Фед за паричната политика — най-силният лост върху златото.",
+   "zashto": "Съобщение на Фед — лихвите и парите в САЩ стигат до златото.",
    "bg": "Протоколът от заседанието на Фед за лихвата (FOMC)"
   },
   {
@@ -2624,21 +2633,8 @@
    "duma": "fed",
    "zashto": "Реч на член на Фед — думите им местят очакванията за лихвата, а с тях и златото.",
    "bg": "Реч на член на Фед (Barr)"
-  },
-  {
-   "zaglavie": "Waller, Considerations at the Intersection of Payments and Tokenized Markets",
-   "vryzka": "https://www.federalreserve.gov/newsevents/speech/waller20261117a.htm",
-   "izvor": "Fed",
-   "chas": "2026-11-17T14:10:00Z",
-   "vazhnost": 3,
-   "za": "лихви",
-   "emisiya": "Fed речи",
-   "chas_ot_iztochnika": true,
-   "duma": "fed",
-   "zashto": "Реч на член на Фед — думите им местят очакванията за лихвата, а с тях и златото.",
-   "bg": "Реч на член на Фед (Waller) за плащанията"
   }
  ],
- "s_bg_red": 93,
+ "s_bg_red": 94,
  "mahnati_ezik": 0
 }
