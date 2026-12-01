@@ -1,43 +1,78 @@
 {
- "kogato": "2026-12-01T16:25:31Z",
- "sekundi": 3.09,
+ "kogato": "2026-12-01T16:36:19Z",
+ "sekundi": 1.44,
  "broi": 200,
  "novi_tozi_pyt": 4,
  "iztochnici_ok": [
-  "MarketWatch",
+  "Fed речи",
   "Fed всички",
   "Fed политика",
   "Investing",
-  "Yahoo злато",
+  "MarketWatch",
   "Yahoo долар",
-  "FT пазари",
   "CNBC",
+  "Yahoo злато",
+  "Google Fed",
   "Google злато",
-  "Fed речи",
-  "Mining.com"
+  "Mining.com",
+  "FT пазари"
  ],
- "iztochnici_padnali": [
-  {
-   "ime": "Google Fed",
-   "greshka": "HTTPError: HTTP Error 429: Too Many Requests"
-  }
- ],
+ "iztochnici_padnali": [],
  "belezhki": [
-  "новини · CNBC · 30 бр. за 0.19с",
-  "новини · FT пазари · 25 бр. за 0.19с",
-  "новини · Fed всички · 12 бр. за 0.04с",
-  "новини · Fed политика · 15 бр. за 0.04с",
-  "новини · Fed речи · 15 бр. за 0.55с",
-  "новини · Google Fed · ПАДНА: HTTPError: HTTP Error 429: Too Many Requests",
-  "новини · Google злато · 40 бр. за 0.43с",
-  "новини · Investing · 10 бр. за 0.06с",
-  "новини · MarketWatch · 10 бр. за 0.01с",
-  "новини · Mining.com · 36 бр. за 3.04с",
-  "новини · Yahoo долар · 15 бр. за 0.11с",
-  "новини · Yahoo злато · 18 бр. за 0.1с",
-  "новини · български ред: 100 от 200 · махнати по език: 0"
+  "новини · CNBC · 30 бр. за 0.15с",
+  "новини · FT пазари · 25 бр. за 1.36с",
+  "новини · Fed всички · 12 бр. за 0.08с",
+  "новини · Fed политика · 15 бр. за 0.08с",
+  "новини · Fed речи · 15 бр. за 0.07с",
+  "новини · Google Fed · 40 бр. за 0.41с",
+  "новини · Google злато · 40 бр. за 0.5с",
+  "новини · Investing · 10 бр. за 0.11с",
+  "новини · MarketWatch · 10 бр. за 0.12с",
+  "новини · Mining.com · 36 бр. за 0.97с",
+  "новини · Yahoo долар · 15 бр. за 0.15с",
+  "новини · Yahoo злато · 18 бр. за 0.17с",
+  "новини · български ред: 101 от 200 · махнати по език: 0"
  ],
  "novini": [
+  {
+   "zaglavie": "Bitcoin investor’s Caribbean enclave to gain sweeping powers",
+   "vryzka": "https://www.ft.com/content/c2e6d3dc-eaae-48ca-96be-a48c2f72c07f?syn-25a6b1a6=1",
+   "izvor": "Financial Times",
+   "chas": "2026-12-01T16:35:07Z",
+   "vazhnost": 1,
+   "za": "общо",
+   "emisiya": "FT пазари",
+   "chas_ot_iztochnika": true,
+   "duma": null,
+   "zashto": null,
+   "bg": null
+  },
+  {
+   "zaglavie": "Euro reverses gains as strong US economic data reinforce Fed rate hike bets",
+   "vryzka": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQnJqenRjY01KS2JZWFJ5dGJiVFliQkttZ3d2OFBZSVRPbERpbjBxR3VwSFFGbFR1bzNURTIxeW4xVnBxSThhZVpQRFhNWHZjTHE4bVM1cHdCVE9wMXc5NXh4MDVfTERULUg3aVBmeHlVSDFqTDZreVlHWVQ1R1QtcF9IZUVpc1E4TVVqNnlUZkg1S05UZERUZ1c1YXFXb2wyVS1lT2tDM3hmYmlRZGQ0VjJhU1FuaUlDbGc?oc=5",
+   "izvor": "FXStreet",
+   "chas": "2026-12-01T16:17:42Z",
+   "vazhnost": 3,
+   "za": "долар",
+   "emisiya": "Google Fed",
+   "chas_ot_iztochnika": true,
+   "duma": "fed",
+   "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
+   "bg": "Еврото и очакванията за по-висока лихва от Фед"
+  },
+  {
+   "zaglavie": "The Energy Report: Oil Advent",
+   "vryzka": "https://www.investing.com/analysis/the-energy-report-oil-advent-200692637",
+   "izvor": "Investing.com",
+   "chas": "2026-12-01T16:17:00Z",
+   "vazhnost": 1,
+   "za": "общо",
+   "emisiya": "Investing",
+   "chas_ot_iztochnika": true,
+   "duma": null,
+   "zashto": null,
+   "bg": null
+  },
   {
    "zaglavie": "Don’t cross this Medicare income threshold: If you earn $1 too much, it can cost you $1,000",
    "vryzka": "https://www.marketwatch.com/story/dont-cross-this-medicare-income-threshold-if-you-earn-1-too-much-it-can-cost-you-1-000-1a49b7e2?mod=mw_rss_topstories",
@@ -344,7 +379,7 @@
    "chas": "2026-12-01T15:21:14Z",
    "vazhnost": 3,
    "za": "злато",
-   "emisiya": "Yahoo злато",
+   "emisiya": "Yahoo долар",
    "chas_ot_iztochnika": true,
    "duma": "fomc",
    "zashto": "Това е заседанието, на което се решава лихвата в САЩ — най-силният лост върху златото.",
@@ -2211,7 +2246,7 @@
   },
   {
    "zaglavie": "Top CD rates today, Dec. 1, 2026: Lock in up to up to 5.10%",
-   "vryzka": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1DUTNoVmtHX0w3dTQ1R2hadU82aHd1TXlfcWRlOG9aS0N5RGpPREJGbGJDUTFRUUF4WnpmUzNHRmlFc3V1Y0Nmbm91UmtycUZHMU5KLXMxWnk?oc=5",
+   "vryzka": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1tUWMtM2Y3RFRzYUk4V3AwRjFlbGV4MVgwUWxWV3JFVTB1Qnp3UFRuSU9iWEZ5ZWhDSzl3MHBJX05TWG5KSnVNN2twNUI0b3F4U1V6ZGQwSQ?oc=5",
    "izvor": "Fortune",
    "chas": "2026-12-01T11:01:00Z",
    "vazhnost": 3,
@@ -2272,6 +2307,19 @@
    "chas_ot_iztochnika": true,
    "duma": null,
    "zashto": null,
+   "bg": null
+  },
+  {
+   "zaglavie": "US banks tap Fed repo facility for $65 billion as month-end funding pressure weighs",
+   "vryzka": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOOC05bDB2dHBFMkhuRW1IcTNTSWx3WnNYYVlEcGl4VDJhZmlGaU9CanVxU3FCN1oyNGFaUzZuV1piZ09QSXA2MFFuVGQ3R0RrME56QmhvRkdmN0dWSE5lUllEZk44S3c3cl8zUmdVN2toWFNvZXJKZzN6SGk0dDVaZnc5LXVZNHYtS3NDYjVMNA?oc=5",
+   "izvor": "Yahoo Finance",
+   "chas": "2026-12-01T10:59:56Z",
+   "vazhnost": 3,
+   "za": "лихви",
+   "emisiya": "Google Fed",
+   "chas_ot_iztochnika": true,
+   "duma": "fed",
+   "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
    "bg": null
   },
   {
@@ -2398,7 +2446,7 @@
    "chas": "2026-12-01T10:26:43Z",
    "vazhnost": 3,
    "za": "злато",
-   "emisiya": "Google злато",
+   "emisiya": "Google Fed",
    "chas_ot_iztochnika": true,
    "duma": "rate",
    "zashto": "Лихвите са прекият съперник на златото: то не носи доход и поевтинява, когато другаде плащат повече.",
@@ -2429,58 +2477,6 @@
    "duma": "dollar",
    "zashto": "Златото се мери в долари: по-силен долар обикновено значи по-евтино злато.",
    "bg": "Британската лира леко поскъпва на фона на движението на долара"
-  },
-  {
-   "zaglavie": "‘We lawyered up’: My sister emptied my parents’ $1.8 million estate. Here’s how she did it.",
-   "vryzka": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
-   "izvor": "MarketWatch",
-   "chas": "2026-12-01T10:15:00Z",
-   "vazhnost": 1,
-   "za": "общо",
-   "emisiya": "MarketWatch",
-   "chas_ot_iztochnika": true,
-   "duma": null,
-   "zashto": null,
-   "bg": null
-  },
-  {
-   "zaglavie": "Treasury Yields Snapshot: November 27, 2026",
-   "vryzka": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOX3EzRnBqMFBIT3VaaWNEWEVrVk4wY3F5TTQxQ1FmVHBjM0F4VWJ3ZWtfUDkzQUhkNVFxc0t4UDJTYURBcExNZjIxaVJCRC0wTDZMNnlFTnNmU2dFblZJZFFmX1FnZzhKdjdjaXZiYlJVVGZJZngtRzRKQ3RjTmM3eExpcWFodFl3UURMcFdER3BiN2xiblIyMUNMRzBlcTZxT1V1X0pR?oc=5",
-   "izvor": "Advisor Perspectives",
-   "chas": "2026-12-01T10:13:39Z",
-   "vazhnost": 2,
-   "za": "лихви",
-   "emisiya": "Google Fed",
-   "chas_ot_iztochnika": true,
-   "duma": "treasury",
-   "zashto": "Доходността на американския дълг е прякото сравнение за златото — качи ли се тя, златото обикновено пада.",
-   "bg": null
-  },
-  {
-   "zaglavie": "Elite Canadian Penny Stocks To Own In December 2026",
-   "vryzka": "https://finance.yahoo.com/markets/stocks/articles/elite-canadian-penny-stocks-own-101203284.html?.tsrc=rss",
-   "izvor": "Yahoo Finance",
-   "chas": "2026-12-01T10:12:03Z",
-   "vazhnost": 3,
-   "za": "лихви",
-   "emisiya": "Yahoo злато",
-   "chas_ot_iztochnika": true,
-   "duma": "rates",
-   "zashto": "Лихвите са прекият съперник на златото: то не носи доход и поевтинява, когато другаде плащат повече.",
-   "bg": null
-  },
-  {
-   "zaglavie": "Hugh Jackman finds a buyer for New York apartment listed for $29 million",
-   "vryzka": "https://www.marketwatch.com/story/hugh-jackman-finds-a-buyer-for-new-york-apartment-listed-for-29-million-e59c6c0f?mod=mw_rss_topstories",
-   "izvor": "MarketWatch",
-   "chas": "2026-12-01T10:03:00Z",
-   "vazhnost": 1,
-   "za": "общо",
-   "emisiya": "MarketWatch",
-   "chas_ot_iztochnika": true,
-   "duma": null,
-   "zashto": null,
-   "bg": null
   },
   {
    "zaglavie": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
@@ -2639,6 +2635,6 @@
    "bg": "Реч на член на Фед (Waller) за плащанията"
   }
  ],
- "s_bg_red": 100,
+ "s_bg_red": 101,
  "mahnati_ezik": 0
 }
