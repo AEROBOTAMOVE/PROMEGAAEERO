@@ -1,37 +1,41 @@
 {
- "kogato": "2026-12-01T16:58:08Z",
- "sekundi": 0.97,
+ "kogato": "2026-12-01T17:08:09Z",
+ "sekundi": 0.81,
  "broi": 200,
- "novi_tozi_pyt": 2,
+ "novi_tozi_pyt": 1,
  "iztochnici_ok": [
-  "MarketWatch",
+  "Fed речи",
   "Fed политика",
   "Fed всички",
   "Investing",
-  "Fed речи",
-  "Yahoo долар",
+  "MarketWatch",
   "Yahoo злато",
+  "Yahoo долар",
   "FT пазари",
   "Google Fed",
-  "Google злато",
   "CNBC",
   "Mining.com"
  ],
- "iztochnici_padnali": [],
+ "iztochnici_padnali": [
+  {
+   "ime": "Google злато",
+   "greshka": "HTTPError: HTTP Error 429: Too Many Requests"
+  }
+ ],
  "belezhki": [
-  "новини · CNBC · 30 бр. за 0.72с",
-  "новини · FT пазари · 25 бр. за 0.31с",
-  "новини · Fed всички · 12 бр. за 0.06с",
+  "новини · CNBC · 30 бр. за 0.57с",
+  "новини · FT пазари · 25 бр. за 0.39с",
+  "новини · Fed всички · 12 бр. за 0.07с",
   "новини · Fed политика · 15 бр. за 0.05с",
-  "новини · Fed речи · 15 бр. за 0.14с",
-  "новини · Google Fed · 40 бр. за 0.44с",
-  "новини · Google злато · 40 бр. за 0.49с",
-  "новини · Investing · 10 бр. за 0.13с",
-  "новини · MarketWatch · 10 бр. за 0.04с",
-  "новини · Mining.com · 36 бр. за 0.89с",
-  "новини · Yahoo долар · 16 бр. за 0.18с",
-  "новини · Yahoo злато · 18 бр. за 0.19с",
-  "новини · български ред: 99 от 200 · махнати по език: 0"
+  "новини · Fed речи · 15 бр. за 0.05с",
+  "новини · Google Fed · 40 бр. за 0.46с",
+  "новини · Google злато · ПАДНА: HTTPError: HTTP Error 429: Too Many Requests",
+  "новини · Investing · 10 бр. за 0.06с",
+  "новини · MarketWatch · 10 бр. за 0.08с",
+  "новини · Mining.com · 36 бр. за 0.74с",
+  "новини · Yahoo долар · 16 бр. за 0.21с",
+  "новини · Yahoo злато · 18 бр. за 0.18с",
+  "новини · български ред: 100 от 200 · махнати по език: 0"
  ],
  "novini": [
   {
@@ -256,6 +260,19 @@
    "bg": "За вдигане на лихвата от Фед"
   },
   {
+   "zaglavie": "AI stocks rebound, yields rise ahead of jobs data",
+   "vryzka": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAwQVFlbVB0b0hMb1hocVAwZFBIekpaWlpnS2t1NUFGQm5hUVBscmtuVUo5WERKWU11Zkc5UGFtSUlwblp2MFJJeFVFOXpxTnM5cnNTMzBlV2VrVTk3YTV5T282aWxpSTFIQUdJRk1xY3pna3oxR2JVV1FGRQ?oc=5",
+   "izvor": "Reuters",
+   "chas": "2026-12-01T15:45:19Z",
+   "vazhnost": 2,
+   "za": "лихви",
+   "emisiya": "Google Fed",
+   "chas_ot_iztochnika": true,
+   "duma": "yields",
+   "zashto": "Доходността другаде е цената, която златото плаща — то самò не плаща лихва.",
+   "bg": "Данни за заетостта"
+  },
+  {
    "zaglavie": "Job openings hit 2½-year high. Is hiring also on the upswing?",
    "vryzka": "https://www.marketwatch.com/story/job-openings-hit-2-year-high-is-hiring-also-on-the-upswing-bd25232d?mod=mw_rss_topstories",
    "izvor": "MarketWatch",
@@ -431,7 +448,7 @@
    "chas": "2026-12-01T15:21:14Z",
    "vazhnost": 3,
    "za": "злато",
-   "emisiya": "Yahoo долар",
+   "emisiya": "Yahoo злато",
    "chas_ot_iztochnika": true,
    "duma": "fomc",
    "zashto": "Това е заседанието, на което се решава лихвата в САЩ — най-силният лост върху златото.",
@@ -813,19 +830,6 @@
    "duma": "fed",
    "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
    "bg": "За вдигане на лихвата от Фед"
-  },
-  {
-   "zaglavie": "Pan American Silver targets $300 million from non-core sales",
-   "vryzka": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQa1lvQnlRNVNTU1pVRWxzcG80LWlOMjFsZ1pINXVQRmgzeHJ4d3ZwYmpwZFBCXzZtZm9fUjluTWZRcTJuWEFXRVJWcWdHWnVTZkZfRFRvd05zOGEzZTNBcjRuSmRMQU5DR0o5QXVLelhDc05lUFFMZERfV09Db2JjRHVOT1VJMkpRUVZr?oc=5",
-   "izvor": "Mining.com",
-   "chas": "2026-12-01T14:33:55Z",
-   "vazhnost": 1,
-   "za": "злато",
-   "emisiya": "Google злато",
-   "chas_ot_iztochnika": true,
-   "duma": null,
-   "zashto": null,
-   "bg": null
   },
   {
    "zaglavie": "Bitcoin’s 23% Slide Signals More Year-End Risk, Bloomberg Strategist Warns",
@@ -2324,7 +2328,7 @@
   },
   {
    "zaglavie": "Top CD rates today, Dec. 1, 2026: Lock in up to up to 5.10%",
-   "vryzka": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1DUTNoVmtHX0w3dTQ1R2hadU82aHd1TXlfcWRlOG9aS0N5RGpPREJGbGJDUTFRUUF4WnpmUzNHRmlFc3V1Y0Nmbm91UmtycUZHMU5KLXMxWnk?oc=5",
+   "vryzka": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1tUWMtM2Y3RFRzYUk4V3AwRjFlbGV4MVgwUWxWV3JFVTB1Qnp3UFRuSU9iWEZ5ZWhDSzl3MHBJX05TWG5KSnVNN2twNUI0b3F4U1V6ZGQwSQ?oc=5",
    "izvor": "Fortune",
    "chas": "2026-12-01T11:01:00Z",
    "vazhnost": 3,
@@ -2635,6 +2639,6 @@
    "bg": "Реч на член на Фед (Waller) за плащанията"
   }
  ],
- "s_bg_red": 99,
+ "s_bg_red": 100,
  "mahnati_ezik": 0
 }
