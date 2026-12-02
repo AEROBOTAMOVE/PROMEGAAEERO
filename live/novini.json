@@ -1,39 +1,59 @@
 {
- "kogato": "2026-12-02T07:47:14Z",
- "sekundi": 1.36,
+ "kogato": "2026-12-02T07:57:56Z",
+ "sekundi": 8.46,
  "broi": 200,
- "novi_tozi_pyt": 6,
+ "novi_tozi_pyt": 2,
  "iztochnici_ok": [
-  "Fed речи",
-  "Investing",
-  "Fed политика",
-  "Fed всички",
   "MarketWatch",
-  "Yahoo злато",
+  "Fed политика",
+  "Fed речи",
+  "Fed всички",
+  "Investing",
   "CNBC",
   "Yahoo долар",
+  "Yahoo злато",
   "FT пазари",
-  "Google злато",
-  "Google Fed",
   "Mining.com"
  ],
- "iztochnici_padnali": [],
+ "iztochnici_padnali": [
+  {
+   "ime": "Google злато",
+   "greshka": "HTTPError: HTTP Error 503: Service Unavailable"
+  },
+  {
+   "ime": "Google Fed",
+   "greshka": "HTTPError: HTTP Error 503: Service Unavailable"
+  }
+ ],
  "belezhki": [
-  "новини · CNBC · 30 бр. за 0.21с",
-  "новини · FT пазари · 25 бр. за 0.26с",
-  "новини · Fed всички · 12 бр. за 0.12с",
-  "новини · Fed политика · 15 бр. за 0.11с",
-  "новини · Fed речи · 15 бр. за 0.1с",
-  "новини · Google Fed · 40 бр. за 0.39с",
-  "новини · Google злато · 40 бр. за 0.48с",
-  "новини · Investing · 10 бр. за 0.1с",
-  "новини · MarketWatch · 10 бр. за 0.15с",
-  "новини · Mining.com · 36 бр. за 1.31с",
-  "новини · Yahoo долар · 7 бр. за 0.24с",
-  "новини · Yahoo злато · 18 бр. за 0.19с",
-  "новини · български ред: 95 от 200 · махнати по език: 2"
+  "новини · CNBC · 30 бр. за 0.1с",
+  "новини · FT пазари · 25 бр. за 0.25с",
+  "новини · Fed всички · 12 бр. за 0.04с",
+  "новини · Fed политика · 15 бр. за 0.04с",
+  "новини · Fed речи · 15 бр. за 0.03с",
+  "новини · Google Fed · ПАДНА: HTTPError: HTTP Error 503: Service Unavailable",
+  "новини · Google злато · ПАДНА: HTTPError: HTTP Error 503: Service Unavailable",
+  "новини · Investing · 10 бр. за 0.05с",
+  "новини · MarketWatch · 10 бр. за 0.01с",
+  "новини · Mining.com · 36 бр. за 0.63с",
+  "новини · Yahoo долар · 7 бр. за 0.11с",
+  "новини · Yahoo злато · 17 бр. за 0.11с",
+  "новини · български ред: 95 от 200 · махнати по език: 0"
  ],
  "novini": [
+  {
+   "zaglavie": "Gold Fields raises cash component in sweetened Northern Star takeover proposal",
+   "vryzka": "https://finance.yahoo.com/markets/stocks/articles/gold-fields-raises-cash-component-074440755.html?.tsrc=rss",
+   "izvor": "Yahoo Finance",
+   "chas": "2026-12-02T07:44:40Z",
+   "vazhnost": 2,
+   "za": "злато",
+   "emisiya": "Yahoo злато",
+   "chas_ot_iztochnika": true,
+   "duma": "gold",
+   "zashto": "Пряко за златото.",
+   "bg": null
+  },
   {
    "zaglavie": "Gold price outlook: December Fed hike and US jobs data in focus",
    "vryzka": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTXBoWDA5R2xjZHNmY1VMNUlmYkRaa0dxdXBRbmRscW1GMFh5S3o3emk2cEN3NXQ2TndNVU9nTlZrTG42Yklnb3p4cGpwYUthcjI2VEFEcTRsTTdSU1RXSWV0SWVnR3czNGVHSmVIZHFvU000V05oODE0NHc3UjdyWE9JOWstR3hJQVFXNXpfYUVPdXN6SWQwN0VJNmJKdHVlMF84RXp2Ri1qU1F1RWU4?oc=5",
@@ -72,6 +92,19 @@
    "duma": "fed",
    "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
    "bg": "Доходността на американските облигации расте на фона на решенията на Фед за лихвата"
+  },
+  {
+   "zaglavie": "Endeavour finds 2 million ounces of gold near its Senegal mine",
+   "vryzka": "https://www.proactiveinvestors.com/companies/news/1102790/endeavour-finds-2-million-ounces-of-gold-near-its-senegal-mine-1102790.html?.tsrc=rss",
+   "izvor": "Yahoo Finance",
+   "chas": "2026-12-02T07:15:00Z",
+   "vazhnost": 2,
+   "za": "злато",
+   "emisiya": "Yahoo злато",
+   "chas_ot_iztochnika": true,
+   "duma": "gold",
+   "zashto": "Пряко за златото.",
+   "bg": "Новина от минния бранш (злато)"
   },
   {
    "zaglavie": "Asian stocks pick up as AI demand resumes",
@@ -730,7 +763,7 @@
    "chas": "2026-12-02T03:20:45Z",
    "vazhnost": 3,
    "za": "злато",
-   "emisiya": "Yahoo злато",
+   "emisiya": "Yahoo долар",
    "chas_ot_iztochnika": true,
    "duma": "fed",
    "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
@@ -1868,19 +1901,6 @@
    "bg": null
   },
   {
-   "zaglavie": "Gold price rebound faces a test of investor faith",
-   "vryzka": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1uRzNUZFZFenh1X21JSlI5cHNIdnVrcnN5V1YyR2xINFV2dEFldGhfWXc2WGNNTXA3eExLbmp2VndRRV9xcUl0MHZXZkl5cS1xWnBNdFNZVzNCMFJ6UjJhVGdWcWtSTEZVOFpQSV9sYWNJaXFUYUs3VmVpdkVQZw?oc=5",
-   "izvor": "Mining.com",
-   "chas": "2026-12-01T21:02:05Z",
-   "vazhnost": 2,
-   "za": "злато",
-   "emisiya": "Google злато",
-   "chas_ot_iztochnika": true,
-   "duma": "gold",
-   "zashto": "Пряко за златото.",
-   "bg": "Златото се връща нагоре"
-  },
-  {
    "zaglavie": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
    "vryzka": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
    "izvor": "Fed",
@@ -2297,6 +2317,19 @@
    "bg": "Доходността на американските облигации расте на фона на очакванията за по-висока лихва от Фед"
   },
   {
+   "zaglavie": "Gold price rebound faces a test of investor faith",
+   "vryzka": "https://www.mining.com/gold-price-rebound-faces-a-test-of-investor-faith/",
+   "izvor": "Mining.com",
+   "chas": "2026-12-01T19:00:00Z",
+   "vazhnost": 2,
+   "za": "злато",
+   "emisiya": "Mining.com",
+   "chas_ot_iztochnika": true,
+   "duma": "gold",
+   "zashto": "Пряко за златото.",
+   "bg": "Златото се връща нагоре"
+  },
+  {
    "zaglavie": "How Much Of The S&P 500's Gain Is AI?",
    "vryzka": "https://www.trefis.com/stock/spy/articles/629988/how-much-of-the-s-p-500-s-gain-is-ai/2026-12-01?.tsrc=rss",
    "izvor": "Yahoo Finance",
@@ -2466,32 +2499,6 @@
    "bg": "Преди решението на Фед за лихвата"
   },
   {
-   "zaglavie": "What it’s like to study abroad — 40 years after graduating from college",
-   "vryzka": "https://www.marketwatch.com/story/what-its-like-to-study-abroad-40-years-after-graduating-from-college-9542351c?mod=mw_rss_topstories",
-   "izvor": "MarketWatch",
-   "chas": "2026-12-01T18:22:00Z",
-   "vazhnost": 1,
-   "za": "общо",
-   "emisiya": "MarketWatch",
-   "chas_ot_iztochnika": true,
-   "duma": null,
-   "zashto": null,
-   "bg": null
-  },
-  {
-   "zaglavie": "Gold price slump fails to shake Indian ETF investors: Why Tata Asset Management remains bullish despite Nov correction",
-   "vryzka": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNcHVnVktLc202U19uOEJNdXFPX3pMcnNnbzRaY3BNamdCT3diNGVfSkhYdDlfaEIyaG5oUWpvWDBBYUt5bHp6UVgzWDk5SzRELTNxSGtfTG96b2t0dmtJYnh6b2dDaG9WZktzQURMUkhheXdfb2RxaU1QQ0R5ZnYyQTBQMnlSUFY2QWVER2dnYnYwMkVOZmMteFZUdC1vZDhwbWd2R0JkLTNjemt4R01vTHIxZllmU2RqUmNSTTl0d1lka3U4ZUIyYVA5RHp4WUZqYlRkQjRheWFaenQyZFFTSnNJTUdDcXExVVEyTmtHRGMwUmhuaGdUWW9SbG_SAYICQVVfeXFMUHpGX3lhc0xVYzgzZkJhaVlKV2t3M0ZqcGJaMDl3WWd2b19SNTVJbHpMaXZMY1RoNFJpU2hOWGJYSWFsRm1XQUlGNEdZNXlobW5hWXFFME9mUU5pYXFTR3hjMkRTUTkxQTVDOUJUS2hSdjBBSS1jaTRyOHUzT3RpQVhnRHh2eXAyUmtTX1hCZE54ZkNyTk4wYURhNU1ENURMdDB",
-   "izvor": "Livemint",
-   "chas": "2026-12-01T18:21:10Z",
-   "vazhnost": 2,
-   "za": "злато",
-   "emisiya": "Google злато",
-   "chas_ot_iztochnika": true,
-   "duma": "gold",
-   "zashto": "Пряко за златото.",
-   "bg": "Златото поевтинява"
-  },
-  {
    "zaglavie": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
    "vryzka": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
    "izvor": "Fed",
@@ -2636,5 +2643,5 @@
   }
  ],
  "s_bg_red": 95,
- "mahnati_ezik": 2
+ "mahnati_ezik": 0
 }
