@@ -1,41 +1,41 @@
 {
- "kogato": "2026-12-02T07:26:16Z",
- "sekundi": 12.19,
+ "kogato": "2026-12-02T07:37:00Z",
+ "sekundi": 1.03,
  "broi": 200,
- "novi_tozi_pyt": 1,
+ "novi_tozi_pyt": 3,
  "iztochnici_ok": [
+  "MarketWatch",
   "Fed политика",
   "Fed всички",
   "Fed речи",
   "Investing",
-  "MarketWatch",
   "Yahoo долар",
   "Yahoo злато",
   "CNBC",
   "FT пазари",
-  "Google злато",
-  "Google Fed"
+  "Google Fed",
+  "Mining.com"
  ],
  "iztochnici_padnali": [
   {
-   "ime": "Mining.com",
-   "greshka": "TimeoutError: The read operation timed out"
+   "ime": "Google злато",
+   "greshka": "HTTPError: HTTP Error 429: Too Many Requests"
   }
  ],
  "belezhki": [
   "новини · CNBC · 30 бр. за 0.27с",
-  "новини · FT пазари · 25 бр. за 0.3с",
-  "новини · Fed всички · 12 бр. за 0.07с",
-  "новини · Fed политика · 15 бр. за 0.07с",
-  "новини · Fed речи · 15 бр. за 0.07с",
-  "новини · Google Fed · 40 бр. за 0.43с",
-  "новини · Google злато · 40 бр. за 0.43с",
-  "новини · Investing · 10 бр. за 0.1с",
-  "новини · MarketWatch · 10 бр. за 0.11с",
-  "новини · Mining.com · ПАДНА: TimeoutError: The read operation timed out",
-  "новини · Yahoo долар · 7 бр. за 0.19с",
-  "новини · Yahoo злато · 18 бр. за 0.22с",
-  "новини · български ред: 93 от 200 · махнати по език: 3"
+  "новини · FT пазари · 25 бр. за 0.32с",
+  "новини · Fed всички · 12 бр. за 0.11с",
+  "новини · Fed политика · 15 бр. за 0.1с",
+  "новини · Fed речи · 15 бр. за 0.11с",
+  "новини · Google Fed · 40 бр. за 0.59с",
+  "новини · Google злато · ПАДНА: HTTPError: HTTP Error 429: Too Many Requests",
+  "новини · Investing · 10 бр. за 0.13с",
+  "новини · MarketWatch · 10 бр. за 0.09с",
+  "новини · Mining.com · 36 бр. за 0.98с",
+  "новини · Yahoo долар · 7 бр. за 0.23с",
+  "новини · Yahoo злато · 18 бр. за 0.24с",
+  "новини · български ред: 94 от 200 · махнати по език: 1"
  ],
  "novini": [
   {
@@ -104,19 +104,6 @@
    "bg": null
   },
   {
-   "zaglavie": "Analysis-Bank of Japan faces pressure on messaging, rate-hike plans from hawkish Fed and strong dollar",
-   "vryzka": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZ0RfYmp4bDZ6OVFVSFpoZGJnMUphQUVmdElyM3FRWnBsM1JnNEM0N0VUY29hekJaaWljZE9wTnd5MS1NUU44a0FaYko3Snl4UVVndlQ5QlR5VVVYbEdrVi1IbmgzOG00LW1lN3Zib29WM1FZRDdLREhSdzBrMUljeENMUUdsZzFsMi1aLXdlRjFfUUxqSWx4RDRJZ19Kb0JINFR4amFjcWotUnVqcHQ5UDdBV0FNUWdKd043aHFFcw?oc=5",
-   "izvor": "SRN News",
-   "chas": "2026-12-02T06:16:49Z",
-   "vazhnost": 3,
-   "za": "долар",
-   "emisiya": "Google Fed",
-   "chas_ot_iztochnika": true,
-   "duma": "rate",
-   "zashto": "Лихвите са прекият съперник на златото: то не носи доход и поевтинява, когато другаде плащат повече.",
-   "bg": null
-  },
-  {
    "zaglavie": "Gold (XAUUSD) & Silver Price Forecast: Gold Eyes $3,571 Support as Fed Hike Odds Build",
    "vryzka": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNS2JCRDV4TGJBemk2OG9FUWVydldJMVBOS29Jal9BVHZfc1h5MExsd3MzQkRXeDNqNHByaHV0VEhybm84NUxuX0toWEMxbWxrLUpSOG9SQllOTXpSbUpBWEVaSWxiVHMwaC1ra3VaYWJvWE5vUHNDbFo1dWtiU0ZnbzB3M3FycklBWDdLRjJYckRBSW9QaG1yakJrTlNqVklSMVZCclpuYjVmRC16VE9qc0QzRnVONXVTNDB0dXM4M0J3MnZxR0VsUzhB?oc=5",
    "izvor": "FXEmpire",
@@ -154,6 +141,19 @@
    "duma": "rate",
    "zashto": "Лихвите са прекият съперник на златото: то не носи доход и поевтинява, когато другаде плащат повече.",
    "bg": "Японската централна банка и Фед"
+  },
+  {
+   "zaglavie": "Analysis-Bank of Japan faces pressure on messaging, rate-hike plans from hawkish Fed and strong dollar",
+   "vryzka": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOamZ5RkNPSTJBaVpfcmJXUEdjQUZnUHhzMURBN1BXSUwwYWl5SHh4NFg2cktaV1FNSDZxdm9kUnZQWVBmOTdnLTA5UnFyY1hGc3pkVnowOTZnY2dreENTVGhXV0lmX042ZV9nOHFGLTVnOTJTVmtWRWpHSVRuTGNzc0ln?oc=5",
+   "izvor": "The Olympian",
+   "chas": "2026-12-02T05:45:00Z",
+   "vazhnost": 3,
+   "za": "долар",
+   "emisiya": "Google Fed",
+   "chas_ot_iztochnika": true,
+   "duma": "rate",
+   "zashto": "Лихвите са прекият съперник на златото: то не носи доход и поевтинява, когато другаде плащат повече.",
+   "bg": null
   },
   {
    "zaglavie": "Gold Rate Today in India, 02 Dec 2026 - Live 18K, 22K & 24K Gold Prices",
@@ -429,6 +429,19 @@
    "bg": "Златото и очакванията за по-висока лихва от Фед"
   },
   {
+   "zaglavie": "Yen Crumbles Past 160, Putting Markets on Intervention Watch",
+   "vryzka": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMEFaZi1VMmd4ZGZ4Q1NxWG8xY3Bxc3AzTE84bVktZzQyc1h2eEd6czlpaUY2ZEN4NVZyZ08td0xrd0ZUZVlPdTZiUUh0Y0dyMV8wYndTQi1zLUNENng5TG5LRGFuaUY3SHQ1T2NjUVR6M0h1LXVrTGhDSGp4U1NsNngyZEY2UURkM21rMjdGTmtNMnNEeGszcTFvbzVpaWtndm1FVmU4RQ?oc=5",
+   "izvor": "WSJ",
+   "chas": "2026-12-02T04:33:00Z",
+   "vazhnost": 1,
+   "za": "долар",
+   "emisiya": "Google Fed",
+   "chas_ot_iztochnika": true,
+   "duma": null,
+   "zashto": null,
+   "bg": null
+  },
+  {
    "zaglavie": "Gold Rate Today in Bangalore, 02 Dec 2026 - Live 18K, 22K & 24K Gold Prices",
    "vryzka": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBIS3F4MDVZR0tIVWlxMVltN080VkdVODBxWk9NTnp2Z2t6ODdyZ2ktSWNjM2RFSWIwWGU5UmZONnVZR1A3MUE5MG55aW5PNkpTRlJyTmVJZlItcmxaUlN4MFFYMVo4X3lFb0lrOWVMdUtnaWs?oc=5",
    "izvor": "Kotak Neo",
@@ -637,7 +650,7 @@
    "bg": "Цената на златото днес"
   },
   {
-   "zaglavie": "Gold extends losses as strong U.S. jobs data bolsters Fed rate-hike expectations",
+   "zaglavie": "Gold steadies after slide as strong U.S. jobs data sustain Fed hike bets",
    "vryzka": "https://finance.yahoo.com/markets/commodities/articles/gold-extends-losses-strong-u-032045550.html?.tsrc=rss",
    "izvor": "Yahoo Finance",
    "chas": "2026-12-02T03:20:45Z",
@@ -647,7 +660,7 @@
    "chas_ot_iztochnika": true,
    "duma": "fed",
    "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
-   "bg": "Златото поевтинява на фона на очакванията за по-висока лихва от Фед и данните за заетостта в САЩ"
+   "bg": "Златото е без голяма промяна на фона на очакванията за по-висока лихва от Фед и данните за заетостта в САЩ"
   },
   {
    "zaglavie": "My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
@@ -713,6 +726,32 @@
    "duma": null,
    "zashto": null,
    "bg": null
+  },
+  {
+   "zaglavie": "Gold extends losses as strong U.S. jobs data bolsters Fed rate-hike expectations",
+   "vryzka": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPa25XQmIxbjNUN1JmTVJ1UXMtVzhBSzFrQ0Jvb1FKVnF0N01XQTZvZzRySTBzUnZWeVBqZXZFd2gwV0lrXzBrUXBOQ25GTHEwcnk2cEQwY3RIcXllVjhsX01Odm5pakJZR05JWVpOYmpoUGc1MkJEUGZteG5rNHcyZHZXTWJmMVJNZlFnWlhaUzV0NXJoOWdoWDBheXhTRzZRUG9OVUlPN0FsLXFyOFNJSXdJOVh3cVVVVURRZHowX1ZkSFJIZUJBU1dENmNndw?oc=5",
+   "izvor": "Investing.com",
+   "chas": "2026-12-02T02:53:53Z",
+   "vazhnost": 3,
+   "za": "злато",
+   "emisiya": "Google Fed",
+   "chas_ot_iztochnika": true,
+   "duma": "fed",
+   "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
+   "bg": "Златото поевтинява на фона на очакванията за по-висока лихва от Фед и данните за заетостта в САЩ"
+  },
+  {
+   "zaglavie": "Stocks wobble while dollar climbs on hawkish Fed bets",
+   "vryzka": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbHdBNXBMNnlvcl9RYTJlQVpnZ3c5QjVDb3dySU9Jb0tUNU1HbnlFbmRmTDRtcnZsdzRUU200Uzl3c0FvRVgyUUNTdlFYMEpCUnpKZGk1TkR3UVF6VHRDOU9tcFhCNEM5QkYzU1NneVYtVUNhcV92RGV5WERTQy1WYmxsNA?oc=5",
+   "izvor": "Reuters",
+   "chas": "2026-12-02T02:53:00Z",
+   "vazhnost": 3,
+   "za": "долар",
+   "emisiya": "Google Fed",
+   "chas_ot_iztochnika": true,
+   "duma": "fed",
+   "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
+   "bg": "Акциите, очакванията за по-висока лихва от Фед и движението на долара"
   },
   {
    "zaglavie": "Asian stocks bounce while dollar climbs on hawkish Fed bets",
@@ -1755,19 +1794,6 @@
    "bg": null
   },
   {
-   "zaglavie": "Gold price rebound faces a test of investor faith",
-   "vryzka": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1uRzNUZFZFenh1X21JSlI5cHNIdnVrcnN5V1YyR2xINFV2dEFldGhfWXc2WGNNTXA3eExLbmp2VndRRV9xcUl0MHZXZkl5cS1xWnBNdFNZVzNCMFJ6UjJhVGdWcWtSTEZVOFpQSV9sYWNJaXFUYUs3VmVpdkVQZw?oc=5",
-   "izvor": "Mining.com",
-   "chas": "2026-12-01T21:02:05Z",
-   "vazhnost": 2,
-   "za": "злато",
-   "emisiya": "Google злато",
-   "chas_ot_iztochnika": true,
-   "duma": "gold",
-   "zashto": "Пряко за златото.",
-   "bg": "Златото се връща нагоре"
-  },
-  {
    "zaglavie": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
    "vryzka": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
    "izvor": "Fed",
@@ -2184,6 +2210,19 @@
    "bg": "Доходността на американските облигации расте на фона на очакванията за по-висока лихва от Фед"
   },
   {
+   "zaglavie": "Gold price rebound faces a test of investor faith",
+   "vryzka": "https://www.mining.com/gold-price-rebound-faces-a-test-of-investor-faith/",
+   "izvor": "Mining.com",
+   "chas": "2026-12-01T19:00:00Z",
+   "vazhnost": 2,
+   "za": "злато",
+   "emisiya": "Mining.com",
+   "chas_ot_iztochnika": true,
+   "duma": "gold",
+   "zashto": "Пряко за златото.",
+   "bg": "Златото се връща нагоре"
+  },
+  {
    "zaglavie": "How Much Of The S&P 500's Gain Is AI?",
    "vryzka": "https://www.trefis.com/stock/spy/articles/629988/how-much-of-the-s-p-500-s-gain-is-ai/2026-12-01?.tsrc=rss",
    "izvor": "Yahoo Finance",
@@ -2457,45 +2496,6 @@
    "bg": null
   },
   {
-   "zaglavie": "US Department of Energy boosts LNG exports from Texas",
-   "vryzka": "https://www.mining.com/us-department-of-energy-boosts-lng-exports-from-texas/",
-   "izvor": "Mining.com",
-   "chas": "2026-12-01T17:51:18Z",
-   "vazhnost": 1,
-   "za": "злато",
-   "emisiya": "Mining.com",
-   "chas_ot_iztochnika": true,
-   "duma": null,
-   "zashto": null,
-   "bg": null
-  },
-  {
-   "zaglavie": "Gold, silver rates today: Check 24K, 22K gold prices in Delhi, Mumbai, Chennai and other cities on November 30",
-   "vryzka": "https://news.google.com/rss/articles/CBMirwJBVV95cUxPWHU3cTBfWWtka2VTOVVkWjlkZFpQNmZnTEdaNVpZU1NhYlF4RGRTMVVTQ2lfNm9sd3NIZ0xpUjQtTTZGRlQ2TmJWdE4tMUdGWXJXREJ6cXVmdzlXWlBVZFZVVDZYbzVfUHVIUmw2WnFuWWR2OWhtMFY0bi1MSjVKbl9IVE10U2NnOVcxeWJQcDVXUEpxdm5XV0dQeFBxRms0UHFLLXNkTldrZUtvT0RXSXdkZjliZ0FGMEdXYXowTkFkYXhMcGh2U1VIei0xd1hxVS03RGpZZ2tsX0tkQkFEYlcyVjR2TmRsZU5DRzFYcHgzelRpaUZhY2RGanc2eG11N0tXXzdZUEo3VGlNWEstV0ZCR2JVRUpuWnIwV1RCejFIcURtSmlQRVFrbkhodFk?oc=5",
-   "izvor": "MSN",
-   "chas": "2026-12-01T17:44:35Z",
-   "vazhnost": 3,
-   "za": "злато",
-   "emisiya": "Google злато",
-   "chas_ot_iztochnika": true,
-   "duma": "rates",
-   "zashto": "Лихвите са прекият съперник на златото: то не носи доход и поевтинява, когато другаде плащат повече.",
-   "bg": null
-  },
-  {
-   "zaglavie": "Fed rate hikes in 2027 loom as Wall Street brokerages turn hawkish",
-   "vryzka": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQNk1oY1VLeGtKWldORTQ0TmhCS3c1cHpCbzE1bzdLQlZtN3BwM3BpRjZweG01aUlhWm82MHRCSmhoVlQ1VDdwMmg1Y0V3TEJtVkl3SmRlRXVQYUJEdkVZVjg0ZGNQa3pteFdRWDdWNHBfZjBQaDZWRW1fbFRHMW9KYW1USHVIYWs1UFZjMDNZdnl0NkxZYzJJbUlZVnlsWkpaWEhmNzc4SUZHM3NVWHBCa19lMldsMW4zek1BeDdxdEZ1enhmX1JHZzZmNTQ?oc=5",
-   "izvor": "Mortgage Professional America",
-   "chas": "2026-12-01T17:43:22Z",
-   "vazhnost": 3,
-   "za": "лихви",
-   "emisiya": "Google Fed",
-   "chas_ot_iztochnika": true,
-   "duma": "fed",
-   "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
-   "bg": "Очаквания за по-висока лихва от Фед"
-  },
-  {
    "zaglavie": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
    "vryzka": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
    "izvor": "Fed",
@@ -2639,6 +2639,6 @@
    "bg": "Реч на член на Фед (Barr)"
   }
  ],
- "s_bg_red": 93,
- "mahnati_ezik": 3
+ "s_bg_red": 94,
+ "mahnati_ezik": 1
 }
