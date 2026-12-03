@@ -1,43 +1,65 @@
 {
- "kogato": "2026-12-02T23:51:18Z",
- "sekundi": 0.48,
+ "kogato": "2026-12-03T00:02:10Z",
+ "sekundi": 0.42,
  "broi": 200,
- "novi_tozi_pyt": 6,
+ "novi_tozi_pyt": 2,
  "iztochnici_ok": [
+  "MarketWatch",
+  "Fed всички",
   "Fed речи",
   "Fed политика",
-  "Fed всички",
-  "Investing",
-  "MarketWatch",
-  "Yahoo долар",
-  "Yahoo злато",
   "Mining.com",
-  "FT пазари",
+  "Investing",
   "CNBC",
+  "Yahoo злато",
+  "Yahoo долар",
+  "FT пазари",
+  "Google злато",
   "Google Fed"
  ],
- "iztochnici_padnali": [
-  {
-   "ime": "Google злато",
-   "greshka": "HTTPError: HTTP Error 429: Too Many Requests"
-  }
- ],
+ "iztochnici_padnali": [],
  "belezhki": [
-  "новини · CNBC · 30 бр. за 0.31с",
-  "новини · FT пазари · 25 бр. за 0.27с",
-  "новини · Fed всички · 12 бр. за 0.08с",
-  "новини · Fed политика · 15 бр. за 0.07с",
-  "новини · Fed речи · 15 бр. за 0.06с",
-  "новини · Google Fed · 40 бр. за 0.37с",
-  "новини · Google злато · ПАДНА: HTTPError: HTTP Error 429: Too Many Requests",
-  "новини · Investing · 10 бр. за 0.09с",
-  "новини · MarketWatch · 10 бр. за 0.13с",
-  "новини · Mining.com · 36 бр. за 0.16с",
-  "новини · Yahoo долар · 15 бр. за 0.16с",
-  "новини · Yahoo злато · 16 бр. за 0.17с",
-  "новини · български ред: 98 от 200 · махнати по език: 0"
+  "новини · CNBC · 30 бр. за 0.08с",
+  "новини · FT пазари · 25 бр. за 0.2с",
+  "новини · Fed всички · 12 бр. за 0.04с",
+  "новини · Fed политика · 15 бр. за 0.04с",
+  "новини · Fed речи · 15 бр. за 0.04с",
+  "новини · Google Fed · 40 бр. за 0.36с",
+  "новини · Google злато · 40 бр. за 0.37с",
+  "новини · Investing · 10 бр. за 0.07с",
+  "новини · MarketWatch · 10 бр. за 0.02с",
+  "новини · Mining.com · 36 бр. за 0.07с",
+  "новини · Yahoo долар · 15 бр. за 0.12с",
+  "новини · Yahoo злато · 16 бр. за 0.11с",
+  "новини · български ред: 97 от 200 · махнати по език: 1"
  ],
  "novini": [
+  {
+   "zaglavie": "Nova Minerals retains ThinkEquity Buy rating with 131% upside",
+   "vryzka": "https://www.proactiveinvestors.com/companies/news/1102861/nova-minerals-retains-thinkequity-buy-rating-with-131-upside-1102861.html?.tsrc=rss",
+   "izvor": "Yahoo Finance",
+   "chas": "2026-12-02T23:44:00Z",
+   "vazhnost": 1,
+   "za": "злато",
+   "emisiya": "Yahoo злато",
+   "chas_ot_iztochnika": true,
+   "duma": null,
+   "zashto": null,
+   "bg": null
+  },
+  {
+   "zaglavie": "AuMEGA Metals extends shallow gold beyond Window Glass Hill pit shell in Canada",
+   "vryzka": "https://www.proactiveinvestors.com/companies/news/1102860/aumega-metals-extends-shallow-gold-beyond-window-glass-hill-pit-shell-in-canada-1102860.html?.tsrc=rss",
+   "izvor": "Yahoo Finance",
+   "chas": "2026-12-02T23:33:00Z",
+   "vazhnost": 2,
+   "za": "злато",
+   "emisiya": "Yahoo злато",
+   "chas_ot_iztochnika": true,
+   "duma": "gold",
+   "zashto": "Пряко за златото.",
+   "bg": null
+  },
   {
    "zaglavie": "Gold Defies a Hawkish Fed as December’s Strongest Window Nears",
    "vryzka": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQajg0OERUUy1HZTFRSFVqNVdIeTVFMnhUUkVsVS1HYm5DWEh6d0c1cFhTbnd4WWdJaDQyUE9keXhRaHdVS0JwSFlYUmJ3RGRzaFgtSUI2VlpCZ3VsbDJrYzQwblZmbGRHc2x0RWlpU0Z6VWJNSmkyeDNtaFVDUHRCM09MMzhPRmhKdEE0WG4yWjdhRDF2cHF2c051Qk9mN19xTzR3bzhGd2ZVU0tuRTAyTmJqR0NFU25Pd0VuT0d3?oc=5",
@@ -45,7 +67,7 @@
    "chas": "2026-12-02T23:31:07Z",
    "vazhnost": 3,
    "za": "злато",
-   "emisiya": "Google Fed",
+   "emisiya": "Google злато",
    "chas_ot_iztochnika": true,
    "duma": "fed",
    "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
@@ -357,7 +379,7 @@
    "chas": "2026-12-02T21:21:01Z",
    "vazhnost": 2,
    "za": "злато",
-   "emisiya": "Yahoo долар",
+   "emisiya": "Yahoo злато",
    "chas_ot_iztochnika": true,
    "duma": "gold",
    "zashto": "Пряко за златото.",
@@ -2457,32 +2479,6 @@
    "bg": "Минна компания съобщава резултати от сондажи за злато"
   },
   {
-   "zaglavie": "Domino’s might need more chicken if it wants to win the pizza wars, analyst says",
-   "vryzka": "https://www.marketwatch.com/story/to-win-the-pizza-wars-dominos-might-need-more-chicken-analyst-says-e671adc8?mod=mw_rss_topstories",
-   "izvor": "MarketWatch",
-   "chas": "2026-12-02T12:58:00Z",
-   "vazhnost": 1,
-   "za": "общо",
-   "emisiya": "MarketWatch",
-   "chas_ot_iztochnika": true,
-   "duma": null,
-   "zashto": null,
-   "bg": null
-  },
-  {
-   "zaglavie": "Endeavour hits gold jackpot at Senegal’s biggest mine",
-   "vryzka": "https://www.mining.com/endeavour-hits-gold-jackpot-at-senegals-biggest-mine/",
-   "izvor": "Mining.com",
-   "chas": "2026-12-02T12:57:00Z",
-   "vazhnost": 2,
-   "za": "злато",
-   "emisiya": "Mining.com",
-   "chas_ot_iztochnika": true,
-   "duma": "gold",
-   "zashto": "Пряко за златото.",
-   "bg": "Новина от минния бранш (злато)"
-  },
-  {
    "zaglavie": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
    "vryzka": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
    "izvor": "Fed",
@@ -2541,10 +2537,10 @@
    "chas": "2026-11-24T19:00:00Z",
    "vazhnost": 3,
    "za": "лихви",
-   "emisiya": "Fed политика",
+   "emisiya": "Fed всички",
    "chas_ot_iztochnika": true,
    "duma": "rate",
-   "zashto": "Решение или изявление на Фед за паричната политика — най-силният лост върху златото.",
+   "zashto": "Съобщение на Фед — лихвите и парите в САЩ стигат до златото.",
    "bg": "Протокол на Фед за сконтовия процент (лихвата по заемите за банките)"
   },
   {
@@ -2619,10 +2615,10 @@
    "chas": "2026-11-18T19:00:00Z",
    "vazhnost": 3,
    "za": "лихви",
-   "emisiya": "Fed политика",
+   "emisiya": "Fed всички",
    "chas_ot_iztochnika": true,
    "duma": "fed",
-   "zashto": "Решение или изявление на Фед за паричната политика — най-силният лост върху златото.",
+   "zashto": "Съобщение на Фед — лихвите и парите в САЩ стигат до златото.",
    "bg": "Протоколът от заседанието на Фед за лихвата (FOMC)"
   },
   {
@@ -2639,6 +2635,6 @@
    "bg": "Реч на член на Фед (Barr)"
   }
  ],
- "s_bg_red": 98,
- "mahnati_ezik": 0
+ "s_bg_red": 97,
+ "mahnati_ezik": 1
 }
