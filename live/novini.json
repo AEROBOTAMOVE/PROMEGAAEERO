@@ -1,48 +1,44 @@
 {
- "kogato": "2026-12-03T07:09:03Z",
- "sekundi": 0.5,
+ "kogato": "2026-12-03T07:19:59Z",
+ "sekundi": 0.66,
  "broi": 200,
- "novi_tozi_pyt": 0,
+ "novi_tozi_pyt": 3,
  "iztochnici_ok": [
-  "Fed речи",
   "Fed всички",
+  "Fed речи",
   "Fed политика",
-  "MarketWatch",
-  "Investing",
   "Yahoo злато",
   "Yahoo долар",
-  "CNBC",
+  "MarketWatch",
+  "Investing",
   "Mining.com",
-  "FT пазари",
-  "Google Fed"
+  "Google злато",
+  "CNBC",
+  "Google Fed",
+  "FT пазари"
  ],
- "iztochnici_padnali": [
-  {
-   "ime": "Google злато",
-   "greshka": "HTTPError: HTTP Error 429: Too Many Requests"
-  }
- ],
+ "iztochnici_padnali": [],
  "belezhki": [
-  "новини · CNBC · 30 бр. за 0.17с",
-  "новини · FT пазари · 25 бр. за 0.23с",
-  "новини · Fed всички · 12 бр. за 0.06с",
+  "новини · CNBC · 30 бр. за 0.34с",
+  "новини · FT пазари · 25 бр. за 0.58с",
+  "новини · Fed всички · 12 бр. за 0.08с",
   "новини · Fed политика · 15 бр. за 0.08с",
-  "новини · Fed речи · 15 бр. за 0.05с",
-  "новини · Google Fed · 40 бр. за 0.37с",
-  "новини · Google злато · ПАДНА: HTTPError: HTTP Error 429: Too Many Requests",
-  "новини · Investing · 10 бр. за 0.08с",
-  "новини · MarketWatch · 10 бр. за 0.08с",
-  "новини · Mining.com · 36 бр. за 0.18с",
-  "новини · Yahoo долар · 10 бр. за 0.13с",
-  "новини · Yahoo злато · 16 бр. за 0.13с",
-  "новини · български ред: 108 от 200 · махнати по език: 1"
+  "новини · Fed речи · 15 бр. за 0.08с",
+  "новини · Google Fed · 40 бр. за 0.33с",
+  "новини · Google злато · 40 бр. за 0.32с",
+  "новини · Investing · 10 бр. за 0.14с",
+  "новини · MarketWatch · 10 бр. за 0.11с",
+  "новини · Mining.com · 36 бр. за 0.31с",
+  "новини · Yahoo долар · 10 бр. за 0.1с",
+  "новини · Yahoo злато · 16 бр. за 0.1с",
+  "новини · български ред: 108 от 200 · махнати по език: 0"
  ],
  "novini": [
   {
-   "zaglavie": "EXCLUSIVE: Indian lenders seek RBI relief as gold price slump strains borrowers, sources say",
-   "vryzka": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNbHdVQ19PREV2WUUyNlR2TTBfM3hWbXhMTTNoSXRyMUJZNkJJMUdqd0Q5OHpiV1dGQ2xSWFVpVWpMaExpajFxZ3c3eGV4aHU4ZlBNYVdwMGJzNG1reE1oSnhoXy1OX0hvRmU2NTRCcTVxUW9pb3l3UDczeEZQUjhlVTY0dFhjUmZVVlVMVFVOVHBVLXg1ZW9pdWNCcXpfMHdxYkpnN3RKTmI2ZGRqRFNRbEtUSDcxN1BFVVdsS2FtUFpTWjQ?oc=5",
-   "izvor": "Reuters",
-   "chas": "2026-12-03T06:34:00Z",
+   "zaglavie": "【TMGM Financial Recap】Why Has UBS Lowered Its Gold Price Target Again as Market Volatility Returns?",
+   "vryzka": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9ScTVvVTVSdUthLUlWZHYtTGVJU2JidXJpakswQ0s2cmxZRmZpeG5VNjY3ZEU0SW5qUUEzUVA0VUs4aEdHd2pMRFhHbkxoVWJDZk14MlBObS14UmNfWkZ4Z2toZTAwV3FpVEJHNUwtSE1CakhxUVB5RVVUdw?oc=5",
+   "izvor": "www.tmgm.com",
+   "chas": "2026-12-03T07:12:10Z",
    "vazhnost": 2,
    "za": "злато",
    "emisiya": "Google злато",
@@ -52,10 +48,36 @@
    "bg": null
   },
   {
+   "zaglavie": "Gold’s Rebound Faces a $3,746 Test Ahead of the Fed",
+   "vryzka": "https://www.investing.com/analysis/golds-rebound-faces-a-3746-test-ahead-of-the-fed-200692805",
+   "izvor": "Investing.com",
+   "chas": "2026-12-03T07:07:00Z",
+   "vazhnost": 3,
+   "za": "злато",
+   "emisiya": "Investing",
+   "chas_ot_iztochnika": true,
+   "duma": "fed",
+   "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
+   "bg": "Златото и Фед"
+  },
+  {
    "zaglavie": "Indian lenders seek RBI relief as gold price slump strains borrowers, sources say",
-   "vryzka": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOTXF4ci1ySmxPS2VFaHBfQ1NvbUlOMmJXOEtsS2hSeVh2enEyMUNBZF9ZNEg5V2RNX3pTaDhndjUyb0dWY1A2WlBZWTdYZFpGQkdEMlNlTGZlVllaU2FDUW82dDZwVms5OHFjcDA5NGpRUWwtNU10ZjZ3MW1NVnA2YnBkRE9uUjdsUS1MZFRWX1ZrUmxUMEtLUUxzT2dWUllMd0VTdVNCMVJ3enZKRjM4SXRjQ1hsR19VaHJKM3YtN0szcUc2RUJ2NHQ0eHpIU20tWGp4U3c4dVhySVhneDBwSndJc1Q?oc=5",
-   "izvor": "TradingView",
-   "chas": "2026-12-03T06:32:00Z",
+   "vryzka": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQQXktU2lVZzdrT011RnJaWnFDek9mY1JPampCRWxRRC0tZUpHZkZPQlo1TkVCQXYzc3k3bElSOVhlWFJJSXlCWTBUNks3NVFINWZVeFN0Tl9aaWlseEMxQzh3a2Q5aHduUFFPNW1yOE1OOTFCbUMyWXV5RFhpRmJpeDM3Q2dIQkFDQUFvbmxneWdHcFdwckIxQ2QxTEZxMzlLOTBBTDMwYmN5bkpJYTVvWjhmSjVYUi02SG53b3oxd1RlTVlPcHM4?oc=5",
+   "izvor": "Mining Weekly",
+   "chas": "2026-12-03T06:36:00Z",
+   "vazhnost": 2,
+   "za": "злато",
+   "emisiya": "Google злато",
+   "chas_ot_iztochnika": true,
+   "duma": "gold",
+   "zashto": "Пряко за златото.",
+   "bg": null
+  },
+  {
+   "zaglavie": "EXCLUSIVE: Indian lenders seek RBI relief as gold price slump strains borrowers, sources say",
+   "vryzka": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNbHdVQ19PREV2WUUyNlR2TTBfM3hWbXhMTTNoSXRyMUJZNkJJMUdqd0Q5OHpiV1dGQ2xSWFVpVWpMaExpajFxZ3c3eGV4aHU4ZlBNYVdwMGJzNG1reE1oSnhoXy1OX0hvRmU2NTRCcTVxUW9pb3l3UDczeEZQUjhlVTY0dFhjUmZVVlVMVFVOVHBVLXg1ZW9pdWNCcXpfMHdxYkpnN3RKTmI2ZGRqRFNRbEtUSDcxN1BFVVdsS2FtUFpTWjQ?oc=5",
+   "izvor": "Reuters",
+   "chas": "2026-12-03T06:34:00Z",
    "vazhnost": 2,
    "za": "злато",
    "emisiya": "Google злато",
@@ -232,6 +254,19 @@
    "duma": "gold",
    "zashto": "Пряко за златото.",
    "bg": "Златото е без голяма промяна"
+  },
+  {
+   "zaglavie": "Gold Price Today: 24K Gold Rises to ₹1,28,240",
+   "vryzka": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQRWxocnhfbDhRNFpyQlNtOXZHUVFOd0dBR0VaLVZlTTNKcnc5SS0zSTY2TlJPYTBzMHNUTm9FX1huMDAyUVZWN3lGSUJNZkpVekNERHJ6eFFYQWpfUWxQTndmc0gzcnZTaWYzNHhPRTFDQVpveUhOUmNYMUNVWU83RXVKU1c0bVRhb1laUktrTUppb3V4Zmoxa19XdW1GSjY4U2taaWZOSlU4UUpuNy1SanhXdUZFSXNaWnZmTlNDTXF0YlZwMWtTUHJ5WGJaU2F2YWhyc0ZCbTJMRWxjS2FkRjBkZTA3T1Blck5DMHdsTzRJT08zYWxwdllTbw?oc=5",
+   "izvor": "HDFC Sky",
+   "chas": "2026-12-03T05:08:42Z",
+   "vazhnost": 2,
+   "za": "злато",
+   "emisiya": "Google злато",
+   "chas_ot_iztochnika": true,
+   "duma": "gold",
+   "zashto": "Пряко за златото.",
+   "bg": "Цената на златото днес"
   },
   {
    "zaglavie": "Dollar hits 20-mth high on rate hike bets; yen on intervention watch",
@@ -1098,7 +1133,7 @@
    "chas": "2026-12-02T23:31:07Z",
    "vazhnost": 3,
    "za": "злато",
-   "emisiya": "Google Fed",
+   "emisiya": "Google злато",
    "chas_ot_iztochnika": true,
    "duma": "fed",
    "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
@@ -2444,45 +2479,6 @@
    "bg": "Доларът леко поскъпва на фона на очакванията за по-висока лихва от Фед"
   },
   {
-   "zaglavie": "December 9 Fed Rate Hike Has a Liquidity Twist For Crypto, Gold, and Stocks",
-   "vryzka": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9pbXBOTmdNdVo4N3FCMnk2WGFHV2o0cjNfLUREZUsxUWpCQjItRXpOek82elhHV1Z5WmJjcmo1VWtNYlRwT2swWWlwTTZ1SUV5bXZRMFpHTENFSTNDcW9EMWlzTQ?oc=5",
-   "izvor": "BeInCrypto",
-   "chas": "2026-12-02T16:00:00Z",
-   "vazhnost": 3,
-   "za": "злато",
-   "emisiya": "Google Fed",
-   "chas_ot_iztochnika": true,
-   "duma": "fed",
-   "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
-   "bg": "Златото и решенията на Фед за лихвата"
-  },
-  {
-   "zaglavie": "High mortgage rates are hurting sales of engagement rings, major jeweler says",
-   "vryzka": "https://www.marketwatch.com/story/high-mortgage-rates-are-hurting-sales-of-engagement-rings-major-jeweler-says-fa2a93ee?mod=mw_rss_topstories",
-   "izvor": "MarketWatch",
-   "chas": "2026-12-02T16:00:00Z",
-   "vazhnost": 3,
-   "za": "лихви",
-   "emisiya": "MarketWatch",
-   "chas_ot_iztochnika": true,
-   "duma": "rates",
-   "zashto": "Лихвите са прекият съперник на златото: то не носи доход и поевтинява, когато другаде плащат повече.",
-   "bg": null
-  },
-  {
-   "zaglavie": "Silver Price Today | Price of Silver Per Ounce | 24 Hour Spot Chart",
-   "vryzka": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8yMEZVZlBMcVNiamZhXy0zc09ncWhlZDByYTFoUnhVWTBZUExUVXdKYzFGNkUzdGg5cG9EUXZUVXJuaVRITHE1bnhtbw?oc=5",
-   "izvor": "Kitco",
-   "chas": "2026-12-02T15:59:20Z",
-   "vazhnost": 1,
-   "za": "злато",
-   "emisiya": "Google злато",
-   "chas_ot_iztochnika": true,
-   "duma": null,
-   "zashto": null,
-   "bg": "Цената на среброто днес"
-  },
-  {
    "zaglavie": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
    "vryzka": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
    "izvor": "Fed",
@@ -2640,5 +2636,5 @@
   }
  ],
  "s_bg_red": 108,
- "mahnati_ezik": 1
+ "mahnati_ezik": 0
 }
