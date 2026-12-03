@@ -1,31 +1,31 @@
 {
- "den": "2026-12-02",
- "sazdadeno_utc": "2026-12-02T05:00:00Z",
+ "den": "2026-12-03",
+ "sazdadeno_utc": "2026-12-03T05:00:00Z",
  "v": "v19.60",
- "cena": 3601.89,
- "bazis": 25.77,
+ "cena": 3653.63,
+ "bazis": 28.79,
  "nosht": {
-  "ot": 3571.18,
-  "do": 3609.07,
-  "shirina": 37.89,
-  "atr": 120.31,
-  "dyal_atr": 0.315,
+  "ot": 3638.93,
+  "do": 3676.88,
+  "shirina": 37.95,
+  "atr": 122.17,
+  "dyal_atr": 0.311,
   "rezhim": "тясна"
  },
  "vchera": {
-  "vryh": 3678.43,
-  "dyno": 3587.33,
-  "zatvaryane": 3606.23
+  "vryh": 3677.22,
+  "dyno": 3566.02,
+  "zatvaryane": 3657.32
  },
  "idei": [
   {
    "posoka": "long",
-   "nivo": 3571.18,
-   "stop": 3558.18,
+   "nivo": 3638.93,
+   "stop": 3625.93,
    "celi": [
-    3576.18,
-    3581.18,
-    3584.18
+    3643.93,
+    3648.93,
+    3651.93
    ],
    "izvor": "нощно дъно",
    "belezhka": "наблюдение, не вход: сигнал е само картата ВЛЕЗ · нивото е от живата цена на бота",
@@ -33,12 +33,12 @@
   },
   {
    "posoka": "short",
-   "nivo": 3609.07,
-   "stop": 3622.07,
+   "nivo": 3676.88,
+   "stop": 3689.88,
    "celi": [
-    3604.07,
-    3599.07,
-    3596.07
+    3671.88,
+    3666.88,
+    3663.88
    ],
    "izvor": "нощен връх",
    "belezhka": "наблюдение, не вход: сигнал е само картата ВЛЕЗ · нивото е от живата цена на бота",
@@ -47,15 +47,33 @@
  ],
  "sabitiya": [
   {
-   "ime": "ADP Nonfarm Employment Change",
-   "utc": "2026-12-02T13:30:00Z",
-   "sila": "critical",
+   "ime": "Initial Jobless Claims",
+   "utc": "2026-12-03T13:30:00Z",
+   "sila": "high",
+   "prozorec_min": [
+    20,
+    40
+   ]
+  },
+  {
+   "ime": "S&P Global Services PMI",
+   "utc": "2026-12-03T14:45:00Z",
+   "sila": "high",
+   "prozorec_min": [
+    20,
+    40
+   ]
+  },
+  {
+   "ime": "ISM Non-Manufacturing PMI",
+   "utc": "2026-12-03T15:00:00Z",
+   "sila": "high",
    "prozorec_min": [
     20,
     40
    ]
   }
  ],
- "yasna_ideya": false,
- "zashto_nyama": "денят е на новината: NFP в 15:30 (15:10–16:10)"
+ "yasna_ideya": true,
+ "zashto_nyama": ""
 }
