@@ -1,50 +1,57 @@
 {
- "kogato": "2026-12-04T17:20:49Z",
- "sekundi": 0.51,
+ "kogato": "2026-12-04T17:31:54Z",
+ "sekundi": 6.86,
  "broi": 200,
  "novi_tozi_pyt": 3,
  "iztochnici_ok": [
+  "Fed речи",
+  "Fed всички",
   "MarketWatch",
   "Fed политика",
-  "Fed всички",
-  "Investing",
-  "Fed речи",
   "Yahoo злато",
   "Yahoo долар",
-  "FT пазари",
+  "Investing",
   "Mining.com",
-  "CNBC",
-  "Google злато",
-  "Google Fed"
+  "FT пазари",
+  "CNBC"
  ],
- "iztochnici_padnali": [],
+ "iztochnici_padnali": [
+  {
+   "ime": "Google злато",
+   "greshka": "HTTPError: HTTP Error 503: Service Unavailable"
+  },
+  {
+   "ime": "Google Fed",
+   "greshka": "HTTPError: HTTP Error 503: Service Unavailable"
+  }
+ ],
  "belezhki": [
-  "новини · CNBC · 30 бр. за 0.39с",
+  "новини · CNBC · 30 бр. за 0.55с",
   "новини · FT пазари · 25 бр. за 0.35с",
-  "новини · Fed всички · 12 бр. за 0.12с",
-  "новини · Fed политика · 15 бр. за 0.11с",
-  "новини · Fed речи · 15 бр. за 0.18с",
-  "новини · Google Fed · 40 бр. за 0.41с",
-  "новини · Google злато · 40 бр. за 0.46с",
-  "новини · Investing · 10 бр. за 0.15с",
-  "новини · MarketWatch · 10 бр. за 0.06с",
-  "новини · Mining.com · 36 бр. за 0.35с",
-  "новини · Yahoo долар · 13 бр. за 0.26с",
-  "новини · Yahoo злато · 18 бр. за 0.26с",
-  "новини · български ред: 116 от 200 · махнати по език: 0"
+  "новини · Fed всички · 12 бр. за 0.06с",
+  "новини · Fed политика · 15 бр. за 0.14с",
+  "новини · Fed речи · 15 бр. за 0.06с",
+  "новини · Google Fed · ПАДНА: HTTPError: HTTP Error 503: Service Unavailable",
+  "новини · Google злато · ПАДНА: HTTPError: HTTP Error 503: Service Unavailable",
+  "новини · Investing · 10 бр. за 0.16с",
+  "новини · MarketWatch · 10 бр. за 0.08с",
+  "новини · Mining.com · 36 бр. за 0.3с",
+  "новини · Yahoo долар · 13 бр. за 0.16с",
+  "новини · Yahoo злато · 18 бр. за 0.14с",
+  "новини · български ред: 115 от 200 · махнати по език: 0"
  ],
  "novini": [
   {
-   "zaglavie": "Op-Ed: Saudi Arabia and Aramco’s next frontier should be mining",
-   "vryzka": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNEpJbDZIakpBdFdkSlRRZ28wT0ZXQ00yVmlCTjJsYXRqME5jbmxJY09GaW1MZ0dqMS1ISDRtanlwRi12QXRJM01zcXdUQms4SFduaWVYOE5kTE9BMlVXZ05MejhUVDdUOGdlSGNKX2lsWEhBeC1mUHNIWVhVY1dFbF9pZVhnY2w1TURQQUZBYzlVNDVvTE5B?oc=5",
-   "izvor": "Mining.com",
-   "chas": "2026-12-04T17:11:50Z",
-   "vazhnost": 1,
-   "za": "злато",
-   "emisiya": "Google злато",
+   "zaglavie": "Canadian Value Stocks For December 2026",
+   "vryzka": "https://finance.yahoo.com/markets/stocks/articles/canadian-value-stocks-december-2026-171217239.html?.tsrc=rss",
+   "izvor": "Yahoo Finance",
+   "chas": "2026-12-04T17:12:17Z",
+   "vazhnost": 3,
+   "za": "лихви",
+   "emisiya": "Yahoo злато",
    "chas_ot_iztochnika": true,
-   "duma": null,
-   "zashto": null,
+   "duma": "rate",
+   "zashto": "Лихвите са прекият съперник на златото: то не носи доход и поевтинява, когато другаде плащат повече.",
    "bg": null
   },
   {
@@ -59,6 +66,32 @@
    "duma": "rates",
    "zashto": "Лихвите са прекият съперник на златото: то не носи доход и поевтинява, когато другаде плащат повече.",
    "bg": "Ипотечните лихви са без голяма промяна преди решението на Фед за лихвата"
+  },
+  {
+   "zaglavie": "3 ETFs That Hold Newmont Very Differently After Its Record Quarter",
+   "vryzka": "https://finance.yahoo.com/markets/commodities/articles/3-etfs-hold-newmont-very-171032217.html?.tsrc=rss",
+   "izvor": "Yahoo Finance",
+   "chas": "2026-12-04T17:10:32Z",
+   "vazhnost": 1,
+   "za": "злато",
+   "emisiya": "Yahoo злато",
+   "chas_ot_iztochnika": true,
+   "duma": null,
+   "zashto": null,
+   "bg": null
+  },
+  {
+   "zaglavie": "The Energy Report: Fizzle Sticks",
+   "vryzka": "https://www.investing.com/analysis/the-energy-report-fizzle-sticks-200692947",
+   "izvor": "Investing.com",
+   "chas": "2026-12-04T17:10:00Z",
+   "vazhnost": 1,
+   "za": "общо",
+   "emisiya": "Investing",
+   "chas_ot_iztochnika": true,
+   "duma": null,
+   "zashto": null,
+   "bg": null
   },
   {
    "zaglavie": "Gold Price Today on December 04, 2026",
@@ -126,19 +159,6 @@
    "bg": null
   },
   {
-   "zaglavie": "The Energy Report: Fizzle Sticks",
-   "vryzka": "https://www.investing.com/analysis/the-energy-report-fizzle-sticks-200692947",
-   "izvor": "Investing.com",
-   "chas": "2026-12-04T16:58:00Z",
-   "vazhnost": 1,
-   "za": "общо",
-   "emisiya": "Investing",
-   "chas_ot_iztochnika": true,
-   "duma": null,
-   "zashto": null,
-   "bg": null
-  },
-  {
    "zaglavie": "Inflation is a top concern for retirement savers. Yet fewer than 8% own physical gold or other precious metals",
    "vryzka": "https://finance.yahoo.com/personal-finance/investing/article/gold-purchasing-power-retirement-165501070.html?.tsrc=rss",
    "izvor": "Yahoo Finance",
@@ -150,6 +170,19 @@
    "duma": "inflation",
    "zashto": "Инфлацията е основната причина да се държи злато — то пази стойност, когато парите я губят.",
    "bg": null
+  },
+  {
+   "zaglavie": "Gold Prices Face Geopolitical Uncertainty as Markets Await Trump’s Reaction",
+   "vryzka": "https://www.investing.com/analysis/gold-prices-face-geopolitical-uncertainty-as-markets-await-trumps-reaction-200692945",
+   "izvor": "Investing.com",
+   "chas": "2026-12-04T16:44:00Z",
+   "vazhnost": 2,
+   "za": "злато",
+   "emisiya": "Investing",
+   "chas_ot_iztochnika": true,
+   "duma": "gold",
+   "zashto": "Пряко за златото.",
+   "bg": "Златото и геополитическото напрежение"
   },
   {
    "zaglavie": "The Federal Reserve updates its interest rate policy amid inflation and home sales reports this week",
@@ -799,19 +832,6 @@
    "chas_ot_iztochnika": true,
    "duma": null,
    "zashto": null,
-   "bg": null
-  },
-  {
-   "zaglavie": "Gold Fields hits back at Northern Star’s takeover claims",
-   "vryzka": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQSUNxSzk4T2FpcENhWjlTQkRhRC1CdlVldTZUN1pjTldGR0FrNElZWnFMSTlYaVVwbUhyVW1UNTdNYjlKb1lGZlJORGp1V0FxbG85NUpzUUFKaGt0WkZEWVZFMEVIZVhYX3dRd2tfWUtJRlV5TnhzenFPZ0VtOTFIbHBYOFZ3dw?oc=5",
-   "izvor": "Mining.com",
-   "chas": "2026-12-04T14:22:52Z",
-   "vazhnost": 2,
-   "za": "злато",
-   "emisiya": "Google злато",
-   "chas_ot_iztochnika": true,
-   "duma": "gold",
-   "zashto": "Пряко за златото.",
    "bg": null
   },
   {
@@ -2050,6 +2070,19 @@
    "bg": null
   },
   {
+   "zaglavie": "Op-Ed: Saudi Arabia and Aramco’s next frontier should be mining",
+   "vryzka": "https://www.mining.com/op-ed-saudi-arabia-and-aramcos-next-frontier-should-be-mining/",
+   "izvor": "Mining.com",
+   "chas": "2026-12-04T10:13:00Z",
+   "vazhnost": 1,
+   "za": "злато",
+   "emisiya": "Mining.com",
+   "chas_ot_iztochnika": true,
+   "duma": null,
+   "zashto": null,
+   "bg": null
+  },
+  {
    "zaglavie": "Traders Eye Jobs Data as Test for Rate Volatility And Fed Path",
    "vryzka": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdi1mZ1VNZmpwVWJwc1dvbjJEZmJfX0U5bHJReFByNUZDMVdQb2VhMUZpcEtoVVJJRnNVWW0wVk1LVS16eU1BVERpUHppNlFIM0xFMHNVYnNMeDh4VjJ6WGE0dlEtM3R2NXh2OUJqNlA2V0RBQkxoVnZZb3p2UFlpUkN1Tm96aHhlYzNhX01LTHlrLXVkWkxjX2pZcFpObEtXU1dtdHBtNDVLTmhweXdvWW1kcw?oc=5",
    "izvor": "Bloomberg.com",
@@ -2138,6 +2171,19 @@
    "chas_ot_iztochnika": true,
    "duma": null,
    "zashto": null,
+   "bg": null
+  },
+  {
+   "zaglavie": "Gold Fields hits back at Northern Star’s takeover claims",
+   "vryzka": "https://www.mining.com/gold-fields-hits-back-at-northern-stars-takeover-claims/",
+   "izvor": "Mining.com",
+   "chas": "2026-12-04T09:57:00Z",
+   "vazhnost": 2,
+   "za": "злато",
+   "emisiya": "Mining.com",
+   "chas_ot_iztochnika": true,
+   "duma": "gold",
+   "zashto": "Пряко за златото.",
    "bg": null
   },
   {
@@ -2440,45 +2486,6 @@
    "bg": "Златото поевтинява на фона на движението на долара, преди данните за работните места в САЩ (NFP)"
   },
   {
-   "zaglavie": "Gold Rate Today in Ballia (04 Dec 2026)",
-   "vryzka": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1PQlJPTlp3YTFpZ2ZoelNUSVlyVDNQaEdzLXh0cU1MeTlHa0tJTzFhN3JjR0lrMFNCcVBXU05kZFVJYXJOdWRfNk1LQ3BFRHdWQzFBZF9kR1hvcnpRVk5Vc1NJRVJlblZMT0ZCWjNrWQ?oc=5",
-   "izvor": "Kotak Neo",
-   "chas": "2026-12-04T08:17:58Z",
-   "vazhnost": 3,
-   "za": "злато",
-   "emisiya": "Google злато",
-   "chas_ot_iztochnika": true,
-   "duma": "rate",
-   "zashto": "Лихвите са прекият съперник на златото: то не носи доход и поевтинява, когато другаде плащат повече.",
-   "bg": "Цената на златото днес"
-  },
-  {
-   "zaglavie": "Gold Is Falling Again as Bitcoin Driven Rally Gives Way to Monetary Policy Reality",
-   "vryzka": "https://www.investing.com/analysis/gold-is-falling-again-as-bitcoin-driven-rally-gives-way-to-monetary-policy-reality-200692905",
-   "izvor": "Investing.com",
-   "chas": "2026-12-04T08:17:00Z",
-   "vazhnost": 2,
-   "za": "злато",
-   "emisiya": "Investing",
-   "chas_ot_iztochnika": true,
-   "duma": "gold",
-   "zashto": "Пряко за златото.",
-   "bg": "Златото поевтинява"
-  },
-  {
-   "zaglavie": "How A $500 Million Senegal Contract At Perenti (ASX:PRN) Has Changed Its Investment Story",
-   "vryzka": "https://finance.yahoo.com/markets/stocks/articles/500-million-senegal-contract-perenti-081141200.html?.tsrc=rss",
-   "izvor": "Yahoo Finance",
-   "chas": "2026-12-04T08:11:41Z",
-   "vazhnost": 1,
-   "za": "злато",
-   "emisiya": "Yahoo злато",
-   "chas_ot_iztochnika": true,
-   "duma": null,
-   "zashto": null,
-   "bg": null
-  },
-  {
    "zaglavie": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
    "vryzka": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
    "izvor": "Fed",
@@ -2537,10 +2544,10 @@
    "chas": "2026-11-24T19:00:00Z",
    "vazhnost": 3,
    "za": "лихви",
-   "emisiya": "Fed политика",
+   "emisiya": "Fed всички",
    "chas_ot_iztochnika": true,
    "duma": "rate",
-   "zashto": "Решение или изявление на Фед за паричната политика — най-силният лост върху златото.",
+   "zashto": "Съобщение на Фед — лихвите и парите в САЩ стигат до златото.",
    "bg": "Протокол на Фед за сконтовия процент (лихвата по заемите за банките)"
   },
   {
@@ -2615,10 +2622,10 @@
    "chas": "2026-11-18T19:00:00Z",
    "vazhnost": 3,
    "za": "лихви",
-   "emisiya": "Fed политика",
+   "emisiya": "Fed всички",
    "chas_ot_iztochnika": true,
    "duma": "fed",
-   "zashto": "Решение или изявление на Фед за паричната политика — най-силният лост върху златото.",
+   "zashto": "Съобщение на Фед — лихвите и парите в САЩ стигат до златото.",
    "bg": "Протоколът от заседанието на Фед за лихвата (FOMC)"
   },
   {
@@ -2635,6 +2642,6 @@
    "bg": "Реч на член на Фед (Barr)"
   }
  ],
- "s_bg_red": 116,
+ "s_bg_red": 115,
  "mahnati_ezik": 0
 }
