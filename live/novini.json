@@ -1,39 +1,56 @@
 {
- "kogato": "2026-12-04T01:05:17Z",
- "sekundi": 0.53,
+ "kogato": "2026-12-04T01:16:01Z",
+ "sekundi": 0.61,
  "broi": 200,
- "novi_tozi_pyt": 0,
+ "novi_tozi_pyt": 2,
  "iztochnici_ok": [
-  "MarketWatch",
-  "Google злато",
   "Fed всички",
-  "Investing",
-  "Fed политика",
-  "Mining.com",
-  "Yahoo злато",
   "Fed речи",
-  "Yahoo долар",
-  "FT пазари",
+  "MarketWatch",
+  "Fed политика",
+  "Investing",
+  "Yahoo злато",
   "CNBC",
-  "Google Fed"
+  "Yahoo долар",
+  "Mining.com",
+  "FT пазари",
+  "Google злато"
  ],
- "iztochnici_padnali": [],
+ "iztochnici_padnali": [
+  {
+   "ime": "Google Fed",
+   "greshka": "HTTPError: HTTP Error 429: Too Many Requests"
+  }
+ ],
  "belezhki": [
-  "новини · CNBC · 30 бр. за 0.37с",
-  "новини · FT пазари · 25 бр. за 0.28с",
-  "новини · Fed всички · 12 бр. за 0.06с",
+  "новини · CNBC · 30 бр. за 0.21с",
+  "новини · FT пазари · 25 бр. за 0.31с",
+  "новини · Fed всички · 12 бр. за 0.07с",
   "новини · Fed политика · 15 бр. за 0.14с",
-  "новини · Fed речи · 15 бр. за 0.16с",
-  "новини · Google Fed · 40 бр. за 0.45с",
-  "новини · Google злато · 40 бр. за 0.05с",
-  "новини · Investing · 10 бр. за 0.09с",
-  "новини · MarketWatch · 10 бр. за 0.03с",
-  "новини · Mining.com · 36 бр. за 0.14с",
-  "новини · Yahoo долар · 12 бр. за 0.17с",
-  "новини · Yahoo злато · 16 бр. за 0.17с",
+  "новини · Fed речи · 15 бр. за 0.07с",
+  "новини · Google Fed · ПАДНА: HTTPError: HTTP Error 429: Too Many Requests",
+  "новини · Google злато · 40 бр. за 0.42с",
+  "новини · Investing · 10 бр. за 0.17с",
+  "новини · MarketWatch · 10 бр. за 0.09с",
+  "новини · Mining.com · 36 бр. за 0.31с",
+  "новини · Yahoo долар · 12 бр. за 0.25с",
+  "новини · Yahoo злато · 16 бр. за 0.19с",
   "новини · български ред: 100 от 200 · махнати по език: 0"
  ],
  "novini": [
+  {
+   "zaglavie": "What Japan’s Yen Interventions Did to Gold and the Miners",
+   "vryzka": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNY25kSmNoRkFoVTE1MUdEX2ZZeWhFcE1Pb0tFc2pUNktOVTNwOHF6eWlKMFVnQ1hkM2pZTkV6ZGhwWHF5X0VrNjBhQUNIZlpBcnB2ZmpGcHFreHd5cllvRWM5R0ZHM08wa1ZFaklxRVJFczQ1YzRSV2FCS2VKZ2cwTFR5T3FnRjc1MF8yRFV3dmdLbkt6TTBPZ0ZrLVRJX0w5amlRQWxKcFpSM1k?oc=5",
+   "izvor": "FXEmpire",
+   "chas": "2026-12-04T01:08:44Z",
+   "vazhnost": 2,
+   "za": "злато",
+   "emisiya": "Google злато",
+   "chas_ot_iztochnika": true,
+   "duma": "gold",
+   "zashto": "Пряко за златото.",
+   "bg": "Новина от минния бранш (злато)"
+  },
   {
    "zaglavie": "300-Yuan \"Stone\" Hits ¥10M Monthly Sales: The Budget Laopu Gold Alternative Taking Market by Storm",
    "vryzka": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1DYnVnTEplSS0yeGYwVVdMNTF3ZTc4RFd1TEJRcGRFdUVMX2RrZzFwMHlGZmx6bTlmZWE1V2VsVTgxMW85REJTcE12WWF4SHZXdldr?oc=5",
@@ -152,6 +169,19 @@
    "bg": null
   },
   {
+   "zaglavie": "Gold Key Support Levels And Trading Strategy - TalkMarkets",
+   "vryzka": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1WT2pUbXhjbjdjRWltWHIxMk9wMjMwa1lKTFZNd3FHNEZZYW9xaTZTVlQ3TW1IM2Zia0V3?oc=5",
+   "izvor": "Howl.Link",
+   "chas": "2026-12-04T00:12:00Z",
+   "vazhnost": 2,
+   "za": "злато",
+   "emisiya": "Google злато",
+   "chas_ot_iztochnika": true,
+   "duma": "gold",
+   "zashto": "Пряко за златото.",
+   "bg": null
+  },
+  {
    "zaglavie": "Gold price gains as crypto rout shakes faith in digital assets",
    "vryzka": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPS1g5eUt6bnhnYjVEajdwU1Y3a1FaVjJVNmhKR1A3UzNIQVF6NVlKbXphaDg0QmtCQXlGVVI3aVoxcTNMbVYtbU9uTGJuZ3o0UHZUOHN6TUgzd0o5QURsMV9zSlF0dlRDeWFqVU8wTGRjRUo2QXV4Y2NnT0EwcDdZcDZNeDU5a2NRbVhsOTY0cw?oc=5",
    "izvor": "Mining.com",
@@ -204,19 +234,6 @@
    "bg": "Златото поскъпва"
   },
   {
-   "zaglavie": "Gold Rate Today in India, 04 Dec 2026 - Live 18K, 22K & 24K Gold Prices",
-   "vryzka": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9oS1doakpSUWg2blRCZGtNeWp5UXFadUo5cVZtTzd5bzBsdHNnUHlsTG9KVEN5UGVMaENmNVNDSGxrVmVLaHgtYWRPeEE?oc=5",
-   "izvor": "Kotak Neo",
-   "chas": "2026-12-03T23:51:47Z",
-   "vazhnost": 3,
-   "za": "злато",
-   "emisiya": "Google злато",
-   "chas_ot_iztochnika": true,
-   "duma": "rate",
-   "zashto": "Лихвите са прекият съперник на златото: то не носи доход и поевтинява, когато другаде плащат повече.",
-   "bg": "Цената на златото днес"
-  },
-  {
    "zaglavie": "Gold Rate Today in Punjab, 04 Dec 2026 - Live 18K, 22K & 24K Gold Prices",
    "vryzka": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBZZlNxcUV3Zjd6ZHVkRTBQS0NxWG1yMjhjRm5vZDBCVnV2aXVyQUNoMUo2bUI0aEt3c0pxRjgyQXJoUnJLMWRpcy1JSWtJVFVYcTZsWmpBekVVVDVkbzVQbXBKNlRINTUxOHFfUENsSQ?oc=5",
    "izvor": "Kotak Neo",
@@ -267,19 +284,6 @@
    "duma": null,
    "zashto": null,
    "bg": null
-  },
-  {
-   "zaglavie": "What Japan’s Yen Interventions Did to Gold and the Miners",
-   "vryzka": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNY25kSmNoRkFoVTE1MUdEX2ZZeWhFcE1Pb0tFc2pUNktOVTNwOHF6eWlKMFVnQ1hkM2pZTkV6ZGhwWHF5X0VrNjBhQUNIZlpBcnB2ZmpGcHFreHd5cllvRWM5R0ZHM08wa1ZFaklxRVJFczQ1YzRSV2FCS2VKZ2cwTFR5T3FnRjc1MF8yRFV3dmdLbkt6TTBPZ0ZrLVRJX0w5amlRQWxKcFpSM1k?oc=5",
-   "izvor": "FXEmpire",
-   "chas": "2026-12-03T23:22:26Z",
-   "vazhnost": 2,
-   "za": "злато",
-   "emisiya": "Google злато",
-   "chas_ot_iztochnika": true,
-   "duma": "gold",
-   "zashto": "Пряко за златото.",
-   "bg": "Новина от минния бранш (злато)"
   },
   {
    "zaglavie": "Could the Fed be getting the inflation picture all wrong?",
@@ -826,6 +830,19 @@
    "duma": null,
    "zashto": null,
    "bg": null
+  },
+  {
+   "zaglavie": "Gold Rate Today in India, 04 Dec 2026 - Live 18K, 22K & 24K Gold Prices",
+   "vryzka": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9oS1doakpSUWg2blRCZGtNeWp5UXFadUo5cVZtTzd5bzBsdHNnUHlsTG9KVEN5UGVMaENmNVNDSGxrVmVLaHgtYWRPeEE?oc=5",
+   "izvor": "Kotak Neo",
+   "chas": "2026-12-03T20:52:52Z",
+   "vazhnost": 3,
+   "za": "злато",
+   "emisiya": "Google злато",
+   "chas_ot_iztochnika": true,
+   "duma": "rate",
+   "zashto": "Лихвите са прекият съперник на златото: то не носи доход и поевтинява, когато другаде плащат повече.",
+   "bg": "Цената на златото днес"
   },
   {
    "zaglavie": "Trump says Fed chair praises US economy but may push for higher interest rates",
@@ -1738,6 +1755,19 @@
    "bg": null
   },
   {
+   "zaglavie": "Gold Price Today | Price of Gold Per Ounce | 24 Hour Spot Chart",
+   "vryzka": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBnU2dTNUduLWh4WmxVQy1ndS1jN01abVlCeTNTMnFMbFdmS1d6TnFCekxTZVlXNGtKdnNRN3plT00yZm5LQmh6Rg?oc=5",
+   "izvor": "Kitco",
+   "chas": "2026-12-03T17:09:48Z",
+   "vazhnost": 2,
+   "za": "злато",
+   "emisiya": "Google злато",
+   "chas_ot_iztochnika": true,
+   "duma": "gold",
+   "zashto": "Пряко за златото.",
+   "bg": "Цената на златото днес"
+  },
+  {
    "zaglavie": "Gold Price Today: Gold Rises 2.74% on December 03, 2026",
    "vryzka": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSEFOX093c1pNR3N5V1ZGei1FVEpzY0VVejd6WUdtNW5wWUNCZnRrZkQ2SDJhQzVfekp6c1VteGVKZnpaUTlqRllhaDJLRDVrZmtMVlEwN0MwRW9DVWVwdU1DcE8xUE1VU1NJWUppWVJPVDNMTmZpOVcwTjUzX2pYZmg0UGszc0RZRkNxZ0ppSnVxQXBBRVFKTmJBY0QxOXV1YW9Z?oc=5",
    "izvor": "USA Today",
@@ -2451,32 +2481,6 @@
    "duma": "dollar",
    "zashto": "Златото се мери в долари: по-силен долар обикновено значи по-евтино злато.",
    "bg": null
-  },
-  {
-   "zaglavie": "Sitka Gold Closes $83.3 Million Financing with Participation from AngloGold Ashanti",
-   "vryzka": "https://finance.yahoo.com/markets/stocks/articles/sitka-gold-closes-83-3-142100120.html?.tsrc=rss",
-   "izvor": "Yahoo Finance",
-   "chas": "2026-12-03T14:21:00Z",
-   "vazhnost": 2,
-   "za": "злато",
-   "emisiya": "Yahoo злато",
-   "chas_ot_iztochnika": true,
-   "duma": "gold",
-   "zashto": "Пряко за златото.",
-   "bg": null
-  },
-  {
-   "zaglavie": "Nvidia stock slide, Fed rate decisions analyzed by market expert",
-   "vryzka": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5hRWxJVFhFbjYwaHU5aC01YVJZaWwtQzB5MUlucEp0aloycWUxM3I4SVZqRjZueWN2cFlndEUtRVJUeU1rVnpSVFZPZ0dxNnZTUEVqUTcwQVp3UDA?oc=5",
-   "izvor": "Fox Business",
-   "chas": "2026-12-03T14:20:27Z",
-   "vazhnost": 3,
-   "za": "лихви",
-   "emisiya": "Google Fed",
-   "chas_ot_iztochnika": true,
-   "duma": "fed",
-   "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
-   "bg": "Решението на Фед за лихвата"
   },
   {
    "zaglavie": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
