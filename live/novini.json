@@ -1,39 +1,59 @@
 {
- "kogato": "2026-12-04T03:24:00Z",
- "sekundi": 0.47,
+ "kogato": "2026-12-04T03:35:05Z",
+ "sekundi": 9.46,
  "broi": 200,
- "novi_tozi_pyt": 2,
+ "novi_tozi_pyt": 1,
  "iztochnici_ok": [
-  "Fed политика",
   "Fed речи",
-  "Fed всички",
-  "Investing",
-  "Yahoo долар",
   "MarketWatch",
   "Yahoo злато",
-  "CNBC",
+  "Fed всички",
+  "Yahoo долар",
+  "Fed политика",
   "Mining.com",
-  "FT пазари",
-  "Google злато",
-  "Google Fed"
+  "Investing",
+  "CNBC",
+  "FT пазари"
  ],
- "iztochnici_padnali": [],
+ "iztochnici_padnali": [
+  {
+   "ime": "Google Fed",
+   "greshka": "HTTPError: HTTP Error 503: Service Unavailable"
+  },
+  {
+   "ime": "Google злато",
+   "greshka": "HTTPError: HTTP Error 503: Service Unavailable"
+  }
+ ],
  "belezhki": [
-  "новини · CNBC · 30 бр. за 0.15с",
-  "новини · FT пазари · 25 бр. за 0.24с",
-  "новини · Fed всички · 12 бр. за 0.07с",
-  "новини · Fed политика · 15 бр. за 0.05с",
+  "новини · CNBC · 30 бр. за 0.29с",
+  "новини · FT пазари · 25 бр. за 0.31с",
+  "новини · Fed всички · 12 бр. за 0.08с",
+  "новини · Fed политика · 15 бр. за 0.15с",
   "новини · Fed речи · 15 бр. за 0.05с",
-  "новини · Google Fed · 40 бр. за 0.36с",
-  "новини · Google злато · 40 бр. за 0.39с",
-  "новини · Investing · 10 бр. за 0.09с",
-  "новини · MarketWatch · 10 бр. за 0.13с",
-  "новини · Mining.com · 36 бр. за 0.17с",
-  "новини · Yahoo долар · 12 бр. за 0.13с",
-  "новини · Yahoo злато · 17 бр. за 0.15с",
-  "новини · български ред: 96 от 200 · махнати по език: 1"
+  "новини · Google Fed · ПАДНА: HTTPError: HTTP Error 503: Service Unavailable",
+  "новини · Google злато · ПАДНА: HTTPError: HTTP Error 503: Service Unavailable",
+  "новини · Investing · 10 бр. за 0.24с",
+  "новини · MarketWatch · 10 бр. за 0.06с",
+  "новини · Mining.com · 36 бр. за 0.16с",
+  "новини · Yahoo долар · 12 бр. за 0.09с",
+  "новини · Yahoo злато · 17 бр. за 0.08с",
+  "новини · български ред: 96 от 200 · махнати по език: 0"
  ],
  "novini": [
+  {
+   "zaglavie": "3 Australian Lithium Stocks With Revenue Growth Up To 74%",
+   "vryzka": "https://finance.yahoo.com/energy/articles/3-australian-lithium-stocks-revenue-031357070.html?.tsrc=rss",
+   "izvor": "Yahoo Finance",
+   "chas": "2026-12-04T03:13:57Z",
+   "vazhnost": 1,
+   "za": "злато",
+   "emisiya": "Yahoo злато",
+   "chas_ot_iztochnika": true,
+   "duma": null,
+   "zashto": null,
+   "bg": null
+  },
   {
    "zaglavie": "Gold holds weekly advance as crypto selloff revives safe-haven demand",
    "vryzka": "https://finance.yahoo.com/markets/commodities/articles/gold-holds-weekly-advance-crypto-030249539.html?.tsrc=rss",
@@ -41,7 +61,7 @@
    "chas": "2026-12-04T03:02:49Z",
    "vazhnost": 2,
    "za": "злато",
-   "emisiya": "Yahoo долар",
+   "emisiya": "Yahoo злато",
    "chas_ot_iztochnika": true,
    "duma": "gold",
    "zashto": "Пряко за златото.",
@@ -397,19 +417,6 @@
    "duma": "gold",
    "zashto": "Пряко за златото.",
    "bg": null
-  },
-  {
-   "zaglavie": "Gold price gains as crypto rout shakes faith in digital assets",
-   "vryzka": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPS1g5eUt6bnhnYjVEajdwU1Y3a1FaVjJVNmhKR1A3UzNIQVF6NVlKbXphaDg0QmtCQXlGVVI3aVoxcTNMbVYtbU9uTGJuZ3o0UHZUOHN6TUgzd0o5QURsMV9zSlF0dlRDeWFqVU8wTGRjRUo2QXV4Y2NnT0EwcDdZcDZNeDU5a2NRbVhsOTY0cw?oc=5",
-   "izvor": "Mining.com",
-   "chas": "2026-12-04T00:08:28Z",
-   "vazhnost": 2,
-   "za": "злато",
-   "emisiya": "Google злато",
-   "chas_ot_iztochnika": true,
-   "duma": "gold",
-   "zashto": "Пряко за златото.",
-   "bg": "Златото поскъпва"
   },
   {
    "zaglavie": "Horizon Gold eyes resource growth and longer mine life at Gum Creek - ICYMI",
@@ -1185,7 +1192,7 @@
    "chas": "2026-12-03T20:33:38Z",
    "vazhnost": 2,
    "za": "злато",
-   "emisiya": "Yahoo долар",
+   "emisiya": "Yahoo злато",
    "chas_ot_iztochnika": true,
    "duma": "dollar",
    "zashto": "Златото се мери в долари: по-силен долар обикновено значи по-евтино злато.",
@@ -1959,6 +1966,19 @@
    "bg": "Анализ и прогноза за златото"
   },
   {
+   "zaglavie": "Gold price gains as crypto rout shakes faith in digital assets",
+   "vryzka": "https://www.mining.com/gold-price-gains-as-crypto-rout-shakes-faith-in-digital-assets/",
+   "izvor": "Mining.com",
+   "chas": "2026-12-03T17:23:19Z",
+   "vazhnost": 2,
+   "za": "злато",
+   "emisiya": "Mining.com",
+   "chas_ot_iztochnika": true,
+   "duma": "gold",
+   "zashto": "Пряко за златото.",
+   "bg": "Златото поскъпва"
+  },
+  {
    "zaglavie": "BG Gold raises C$52.4M in IPO and starts trading on the TSX as BGG",
    "vryzka": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1xVHVKdy1oVDNadm1vaklFQWFCdW1FdDdrN2lFTXRVb2s1Y3ViREpucExWWTFWTUxoempZNkZvcGx5Zl9sYnVCQURuRTNHUGtTLU83WVJ4YThnSFpRb21RNk1FZk9hQ3YyQWEtdUc1MW5JTE1n?oc=5",
    "izvor": "Mugglehead Investment Magazine",
@@ -2466,19 +2486,6 @@
    "bg": null
   },
   {
-   "zaglavie": "Gold pushes above $3,750 as Bitcoin drops 11% on cybersecurity threats",
-   "vryzka": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRGczNDBwUHlVQnNFQmVmYW12NlBTc1MxV0tlRkZRWmpZQW91Tm91c3B5Yk90eTc5ZHAzRkxVMmpyem8zMXlEMFkyaVQ5SzVyTk1UdHZtODdOaXdhX1ROVXUzNHp2WHNYNFh4TTFEMDB2U0ZzaWZkVTVVeHVoNHF1WTVWb2RLeGtOU1Fka2pILVdHNFpScGdnSjhxM0lGTVpYcFpfaEV4ZVk1Sk0?oc=5",
-   "izvor": "Kitco",
-   "chas": "2026-12-03T15:28:33Z",
-   "vazhnost": 2,
-   "za": "злато",
-   "emisiya": "Google злато",
-   "chas_ot_iztochnika": true,
-   "duma": "gold",
-   "zashto": "Пряко за златото.",
-   "bg": null
-  },
-  {
    "zaglavie": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
    "vryzka": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
    "izvor": "Fed",
@@ -2537,10 +2544,10 @@
    "chas": "2026-11-24T19:00:00Z",
    "vazhnost": 3,
    "za": "лихви",
-   "emisiya": "Fed политика",
+   "emisiya": "Fed всички",
    "chas_ot_iztochnika": true,
    "duma": "rate",
-   "zashto": "Решение или изявление на Фед за паричната политика — най-силният лост върху златото.",
+   "zashto": "Съобщение на Фед — лихвите и парите в САЩ стигат до златото.",
    "bg": "Протокол на Фед за сконтовия процент (лихвата по заемите за банките)"
   },
   {
@@ -2615,10 +2622,10 @@
    "chas": "2026-11-18T19:00:00Z",
    "vazhnost": 3,
    "za": "лихви",
-   "emisiya": "Fed политика",
+   "emisiya": "Fed всички",
    "chas_ot_iztochnika": true,
    "duma": "fed",
-   "zashto": "Решение или изявление на Фед за паричната политика — най-силният лост върху златото.",
+   "zashto": "Съобщение на Фед — лихвите и парите в САЩ стигат до златото.",
    "bg": "Протоколът от заседанието на Фед за лихвата (FOMC)"
   },
   {
@@ -2636,5 +2643,5 @@
   }
  ],
  "s_bg_red": 96,
- "mahnati_ezik": 1
+ "mahnati_ezik": 0
 }
