@@ -1,39 +1,56 @@
 {
- "kogato": "2026-12-05T16:45:49Z",
- "sekundi": 0.58,
+ "kogato": "2026-12-05T17:01:22Z",
+ "sekundi": 0.54,
  "broi": 200,
- "novi_tozi_pyt": 1,
+ "novi_tozi_pyt": 2,
  "iztochnici_ok": [
-  "Fed всички",
   "Fed политика",
+  "Fed всички",
   "Fed речи",
   "MarketWatch",
-  "Investing",
   "CNBC",
+  "Investing",
+  "Yahoo злато",
   "Mining.com",
   "Yahoo долар",
-  "Yahoo злато",
   "FT пазари",
-  "Google Fed",
-  "Google злато"
+  "Google Fed"
  ],
- "iztochnici_padnali": [],
+ "iztochnici_padnali": [
+  {
+   "ime": "Google злато",
+   "greshka": "HTTPError: HTTP Error 429: Too Many Requests"
+  }
+ ],
  "belezhki": [
-  "новини · CNBC · 30 бр. за 0.22с",
-  "новини · FT пазари · 25 бр. за 0.33с",
-  "новини · Fed всички · 12 бр. за 0.08с",
-  "новини · Fed политика · 15 бр. за 0.08с",
-  "новини · Fed речи · 15 бр. за 0.09с",
-  "новини · Google Fed · 40 бр. за 0.45с",
-  "новини · Google злато · 40 бр. за 0.53с",
-  "новини · Investing · 10 бр. за 0.18с",
-  "новини · MarketWatch · 10 бр. за 0.16с",
-  "новини · Mining.com · 36 бр. за 0.24с",
-  "новини · Yahoo долар · 15 бр. за 0.25с",
-  "новини · Yahoo злато · 19 бр. за 0.26с",
-  "новини · български ред: 105 от 200 · махнати по език: 1"
+  "новини · CNBC · 30 бр. за 0.12с",
+  "новини · FT пазари · 25 бр. за 0.3с",
+  "новини · Fed всички · 12 бр. за 0.07с",
+  "новини · Fed политика · 15 бр. за 0.07с",
+  "новини · Fed речи · 15 бр. за 0.07с",
+  "новини · Google Fed · 40 бр. за 0.42с",
+  "новини · Google злато · ПАДНА: HTTPError: HTTP Error 429: Too Many Requests",
+  "новини · Investing · 10 бр. за 0.13с",
+  "новини · MarketWatch · 10 бр. за 0.1с",
+  "новини · Mining.com · 36 бр. за 0.15с",
+  "новини · Yahoo долар · 15 бр. за 0.16с",
+  "новини · Yahoo злато · 19 бр. за 0.15с",
+  "новини · български ред: 105 от 200 · махнати по език: 0"
  ],
  "novini": [
+  {
+   "zaglavie": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
+   "vryzka": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
+   "izvor": "CNBC",
+   "chas": "2026-12-05T16:58:33Z",
+   "vazhnost": 1,
+   "za": "общо",
+   "emisiya": "CNBC",
+   "chas_ot_iztochnika": true,
+   "duma": null,
+   "zashto": null,
+   "bg": null
+  },
   {
    "zaglavie": "‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
    "vryzka": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories",
@@ -75,12 +92,12 @@
   },
   {
    "zaglavie": "Reko Diq hostage crisis puts Pakistan’s mining security pledge on trial at Barrick’s gate",
-   "vryzka": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQ3FxTHpGQmxCMmV1WWVrT0t1RF8zQjd1VHFqY0FJNUx0UVdNaFl3QnFEUXpDMFVxb3RCeHhJSzQ2dl9tV2o0UmoyOEJKTWZxdEJvaHJKRGNqbXlhZnNHX3E2dDB0Y05uZkhCeHBPUEdsMzVfeFVuVHlFZlUyd0V3dUtYNkUtNmxfbklDVjAtb2hRWE84YW5kTWtqVkNBNURNcm50OTZkR2FXX0xDaE9FRg?oc=5",
+   "vryzka": "https://www.mining.com/reko-diq-hostage-crisis-puts-pakistans-mining-security-pledge-on-trial-at-barricks-gate/",
    "izvor": "Mining.com",
-   "chas": "2026-12-05T16:08:26Z",
+   "chas": "2026-12-05T16:03:55Z",
    "vazhnost": 1,
    "za": "злато",
-   "emisiya": "Google злато",
+   "emisiya": "Mining.com",
    "chas_ot_iztochnika": true,
    "duma": null,
    "zashto": null,
@@ -119,7 +136,7 @@
    "chas": "2026-12-05T15:53:12Z",
    "vazhnost": 3,
    "za": "злато",
-   "emisiya": "Yahoo долар",
+   "emisiya": "Yahoo злато",
    "chas_ot_iztochnika": true,
    "duma": "rates",
    "zashto": "Лихвите са прекият съперник на златото: то не носи доход и поевтинява, когато другаде плащат повече.",
@@ -1491,6 +1508,19 @@
    "bg": "Златото поевтинява"
   },
   {
+   "zaglavie": "U.S. Loses 6,000 Jobs in November Days Before Fed Decision",
+   "vryzka": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObU1uTnR5UE4yc2VEQ3ozRVNVclVtaUNOcmdkRFlXMDAwUkJDZEQ2elFmUzNDTmJDY0tuZlppaGt3T1hlcVFUcDlRODgzOGYybGRwVGVoMjNtaFlRdUFUNGRkOFdrSEtuMmZwQmxFckhzTmw5NEFnZnlFZ2J2SWxIZENlV0xQNkJZUnpXYWZudU9HcTB3S0NhY0ZWWGVwYTZ4NUJmNm5mMGs1LXc?oc=5",
+   "izvor": "The South Shore Press",
+   "chas": "2026-12-05T02:57:55Z",
+   "vazhnost": 3,
+   "za": "лихви",
+   "emisiya": "Google Fed",
+   "chas_ot_iztochnika": true,
+   "duma": "fed",
+   "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
+   "bg": "Преди решението на Фед за лихвата"
+  },
+  {
    "zaglavie": "Gold Rate Today: Check 24K, 22K Gold Prices In Mumbai, Delhi, Chennai, Kolkata, Bengaluru On December 5",
    "vryzka": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQX1dsRWN2RDRLcU1qQXdWc1ZQN0h2THVKM0xJUmxHTi0wVHZmX0JUSkxRVDJ0S0s1b1VpUTZhM1hGUlNyV3FiRlprVmZGTlBPUUFzbEpxSlZqV05LbTRFNFFYSTNjVy1CR0Nxc3J1eUUyYTF6YWs0SDBRVFVIQXZhN3pYMHNHQU1XN1dPSnRUTGZJVDJuNFRGQVlvb0ZEUnVUR3UydDJzeUJ0eGV1NURCZkhyS2ZwS2pZUW5TVDR2cmZrakhHaFlsVEJ3Q0J0S180LWRiZEhtaGzSAeABQVVfeXFMTXJxanktRU1PdW1QTzVQS2pvZnVyYzBiWE51Tm1SRjBsUUxsQjR1ZlRZOHhPZzlPazJPbEVGdmVGLTl2Vk9sdzkwa1o4Z3ZMeWg2X3Y0TkhyeTFmRGNXMm5fc01GNndBZ0RjY3ZpdXpGY1RKV05wMWIwTmQxQlo1WHdPY0F0RUNsc3lWdUZMTXA4dFBXbDVJSnZpSlRvV3NUSV9oSDZ0VldXY2FrdVJBV1AtdVVwTHRTNERRYVhYMUVjcnJXbXV",
    "izvor": "NDTV Profit",
@@ -1764,19 +1794,6 @@
    "bg": "Анализ и прогноза за златото"
   },
   {
-   "zaglavie": "Lahontan Gold Announces Filing of Santa Fe Preliminary Economic Assessment & Technical Report",
-   "vryzka": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRXVXSmpBdF85NE5RemxUMHN3dkRRUlZnejE3am5ac3p6LURMZ3IwcXFRcXF6UjNiQllEVDBKcFZfcTlSUTlINlh6a1lmbXhJNk5ZVThBTjFJenVhaC1nQmM3MnVlTllCbFNTd3BQR082UDFrM0dyZ29TQWdlT0lkWXdsWXFYcldMdGlZQzNadWJ5UlRPNUo5MTF0WVUtM3Eyc3M0TjYxQ0NqalBPTVM5MG1Hcy1jZFM1S3c?oc=5",
-   "izvor": "Investing News Network",
-   "chas": "2026-12-04T23:52:57Z",
-   "vazhnost": 2,
-   "za": "злато",
-   "emisiya": "Google злато",
-   "chas_ot_iztochnika": true,
-   "duma": "gold",
-   "zashto": "Пряко за златото.",
-   "bg": null
-  },
-  {
    "zaglavie": "Economists see more Fed rate hikes as inflation nears twice target",
    "vryzka": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOODV4VlhvV3JOM2lnbGxjQnlmS2w4ZGtqUEpOZ0JIZS12ZzhDc0hnVDhCaUl5aGJjMXNnYUk0YUNtbWVkZ3o1QlhoTExqWUlxdU8yT3gtUGRzZmtEc3FXdWpJakN1V21qZ0pXYzZMZU9faDFGSC1sTVgyd1hMRDc0RURJNm5DSDFsamFJOVpqcjYwMFBJZHVZR2xibjh4ajZIcUd6ZzBYV3ExTFJkbkNR?oc=5",
    "izvor": "https://www.indiagazette.com/",
@@ -1878,6 +1895,19 @@
    "chas_ot_iztochnika": true,
    "duma": null,
    "zashto": null,
+   "bg": null
+  },
+  {
+   "zaglavie": "Lahontan Gold Announces Filing of Santa Fe Preliminary Economic Assessment & Technical Report",
+   "vryzka": "https://finance.yahoo.com/markets/commodities/articles/lahontan-gold-announces-filing-santa-230900470.html?.tsrc=rss",
+   "izvor": "Yahoo Finance",
+   "chas": "2026-12-04T23:09:00Z",
+   "vazhnost": 2,
+   "za": "злато",
+   "emisiya": "Yahoo злато",
+   "chas_ot_iztochnika": true,
+   "duma": "gold",
+   "zashto": "Пряко за златото.",
    "bg": null
   },
   {
@@ -2453,32 +2483,6 @@
    "bg": null
   },
   {
-   "zaglavie": "November jobs miss deepens Fed dilemma on December rate hike",
-   "vryzka": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSVRCQ3g0ZFFId3R6Z2dfdEp2UUNZdHNtdjA3U2J4ZHBhbTMxWFprQjdrcEFJVjZ0eXpXRmI3Z0R5U0FmdVNqeDR0elhYN21YTmlQQm9vTjNHNGhkTWszUDMweXFyTjM5b1BZdlB2TGJwR1MxbVB6OXFySkFpUnhZRERjdjFfVG9oMXl3YktJaWlVVWlYMU9PWjZIa3o?oc=5",
-   "izvor": "Scotsman Guide",
-   "chas": "2026-12-04T20:17:42Z",
-   "vazhnost": 3,
-   "za": "лихви",
-   "emisiya": "Google Fed",
-   "chas_ot_iztochnika": true,
-   "duma": "fed",
-   "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
-   "bg": "За вдигане на лихвата от Фед"
-  },
-  {
-   "zaglavie": "Oracle shares sink toward their worst year since 2001 as debt fears mount",
-   "vryzka": "https://www.marketwatch.com/story/oracle-shares-sink-toward-their-worst-year-since-2001-as-debt-fears-mount-caa58e20?mod=mw_rss_topstories",
-   "izvor": "MarketWatch",
-   "chas": "2026-12-04T20:16:00Z",
-   "vazhnost": 1,
-   "za": "общо",
-   "emisiya": "MarketWatch",
-   "chas_ot_iztochnika": true,
-   "duma": null,
-   "zashto": null,
-   "bg": null
-  },
-  {
    "zaglavie": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
    "vryzka": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
    "izvor": "Fed",
@@ -2537,10 +2541,10 @@
    "chas": "2026-11-24T19:00:00Z",
    "vazhnost": 3,
    "za": "лихви",
-   "emisiya": "Fed всички",
+   "emisiya": "Fed политика",
    "chas_ot_iztochnika": true,
    "duma": "rate",
-   "zashto": "Съобщение на Фед — лихвите и парите в САЩ стигат до златото.",
+   "zashto": "Решение или изявление на Фед за паричната политика — най-силният лост върху златото.",
    "bg": "Протокол на Фед за сконтовия процент (лихвата по заемите за банките)"
   },
   {
@@ -2615,10 +2619,10 @@
    "chas": "2026-11-18T19:00:00Z",
    "vazhnost": 3,
    "za": "лихви",
-   "emisiya": "Fed всички",
+   "emisiya": "Fed политика",
    "chas_ot_iztochnika": true,
    "duma": "fed",
-   "zashto": "Съобщение на Фед — лихвите и парите в САЩ стигат до златото.",
+   "zashto": "Решение или изявление на Фед за паричната политика — най-силният лост върху златото.",
    "bg": "Протоколът от заседанието на Фед за лихвата (FOMC)"
   },
   {
@@ -2636,5 +2640,5 @@
   }
  ],
  "s_bg_red": 105,
- "mahnati_ezik": 1
+ "mahnati_ezik": 0
 }
