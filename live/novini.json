@@ -1,37 +1,44 @@
 {
- "kogato": "2026-12-06T19:24:29Z",
- "sekundi": 0.58,
+ "kogato": "2026-12-06T19:40:14Z",
+ "sekundi": 7.28,
  "broi": 200,
  "novi_tozi_pyt": 1,
  "iztochnici_ok": [
+  "MarketWatch",
+  "Fed речи",
   "Fed всички",
   "Fed политика",
-  "Fed речи",
-  "MarketWatch",
+  "Mining.com",
   "Investing",
+  "CNBC",
   "Yahoo долар",
   "Yahoo злато",
-  "Mining.com",
-  "FT пазари",
-  "Google злато",
-  "CNBC",
-  "Google Fed"
+  "FT пазари"
  ],
- "iztochnici_padnali": [],
+ "iztochnici_padnali": [
+  {
+   "ime": "Google Fed",
+   "greshka": "HTTPError: HTTP Error 503: Service Unavailable"
+  },
+  {
+   "ime": "Google злато",
+   "greshka": "HTTPError: HTTP Error 503: Service Unavailable"
+  }
+ ],
  "belezhki": [
-  "новини · CNBC · 30 бр. за 0.49с",
-  "новини · FT пазари · 25 бр. за 0.34с",
-  "новини · Fed всички · 12 бр. за 0.08с",
-  "новини · Fed политика · 15 бр. за 0.09с",
-  "новини · Fed речи · 15 бр. за 0.09с",
-  "новини · Google Fed · 40 бр. за 0.44с",
-  "новини · Google злато · 40 бр. за 0.46с",
-  "новини · Investing · 10 бр. за 0.15с",
-  "новини · MarketWatch · 10 бр. за 0.09с",
-  "новини · Mining.com · 36 бр. за 0.33с",
-  "новини · Yahoo долар · 14 бр. за 0.21с",
-  "новини · Yahoo злато · 18 бр. за 0.23с",
-  "новини · български ред: 148 от 200 · махнати по език: 2"
+  "новини · CNBC · 30 бр. за 0.11с",
+  "новини · FT пазари · 25 бр. за 0.21с",
+  "новини · Fed всички · 12 бр. за 0.04с",
+  "новини · Fed политика · 15 бр. за 0.04с",
+  "новини · Fed речи · 15 бр. за 0.03с",
+  "новини · Google Fed · ПАДНА: HTTPError: HTTP Error 503: Service Unavailable",
+  "новини · Google злато · ПАДНА: HTTPError: HTTP Error 503: Service Unavailable",
+  "новини · Investing · 10 бр. за 0.05с",
+  "новини · MarketWatch · 10 бр. за 0.01с",
+  "новини · Mining.com · 36 бр. за 0.04с",
+  "новини · Yahoo долар · 14 бр. за 0.14с",
+  "новини · Yahoo злато · 18 бр. за 0.16с",
+  "новини · български ред: 147 от 200 · махнати по език: 0"
  ],
  "novini": [
   {
@@ -45,6 +52,19 @@
    "chas_ot_iztochnika": true,
    "duma": null,
    "zashto": null,
+   "bg": null
+  },
+  {
+   "zaglavie": "Greatland Resources And 2 Australian Undervalued Stocks To Own",
+   "vryzka": "https://finance.yahoo.com/markets/stocks/articles/greatland-resources-2-australian-undervalued-190553597.html?.tsrc=rss",
+   "izvor": "Yahoo Finance",
+   "chas": "2026-12-06T19:05:53Z",
+   "vazhnost": 3,
+   "za": "лихви",
+   "emisiya": "Yahoo злато",
+   "chas_ot_iztochnika": true,
+   "duma": "inflation",
+   "zashto": "Инфлацията е основната причина да се държи злато — то пази стойност, когато парите я губят.",
    "bg": null
   },
   {
@@ -100,19 +120,6 @@
    "bg": null
   },
   {
-   "zaglavie": "When a test becomes a crisis",
-   "vryzka": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5MRTdVWGdyVUtwbjNYb1RKYUdXc2M1U2UyU2VWV0hERnlqYlg2d1hKX1FfQzJwTC1aUUs1NFdydnM2VkVKaDZ4WE1QZDJEUlMtdjM2akdWOHh2TGliMXhOb2pR?oc=5",
-   "izvor": "Mining.com",
-   "chas": "2026-12-06T18:33:45Z",
-   "vazhnost": 1,
-   "za": "злато",
-   "emisiya": "Google злато",
-   "chas_ot_iztochnika": true,
-   "duma": null,
-   "zashto": null,
-   "bg": null
-  },
-  {
    "zaglavie": "Trump demands a “giant cut” in interest rates to the Fed",
    "vryzka": "https://news.google.com/rss/articles/CBMingFBVV95cUxOelRYdks4ME5vbFgzaGNSaVJrcVo2Nllnc3FnSVY5a3JncmxURHRzNG5YNnRLUkpnUnp6ak9OVHlaMTVscnh4WFZEVnlrUjE3VXdOVWQ2NUl0UmFQWTVwZ2ROUWx6MU9qRUFUVUhtT0FvVGptcmRtZ180ZE5iTVhTTHhRYmh4SXRQbnRfcllDODNuYTlvSkFDcC1ia0NFd9IBowFBVV95cUxOQXNWRWJucERaSlFyN0VnUnVPaUsxem8tS250OW9qYXo2R3pNWDdMeVh3TEhzb0J6cWtwUGZlN2dFWm1SUlVZR2hxUldhanl1c2JfTEt6NnRlaXAzRGxYaWhfYWpYSXhxZHREV3RDeDRuTk1ha3E0N3BIaUh0Z2FtMG1QeFB5NTVWd0w3YXNsdWFDZmNxQWI1ZUFFNWdlM0RWdGMw?oc=5",
    "izvor": "Demócrata",
@@ -150,6 +157,19 @@
    "duma": "rates",
    "zashto": "Лихвите са прекият съперник на златото: то не носи доход и поевтинява, когато другаде плащат повече.",
    "bg": "Златото и геополитическото напрежение"
+  },
+  {
+   "zaglavie": "When a test becomes a crisis",
+   "vryzka": "https://www.mining.com/when-a-test-becomes-a-crisis/",
+   "izvor": "Mining.com",
+   "chas": "2026-12-06T18:27:50Z",
+   "vazhnost": 1,
+   "za": "злато",
+   "emisiya": "Mining.com",
+   "chas_ot_iztochnika": true,
+   "duma": null,
+   "zashto": null,
+   "bg": null
   },
   {
    "zaglavie": "Investors expect the Fed to pencil in about 2 hikes for 2027 — more would be ‘a hawkish signal,’ a top economist says",
@@ -2466,19 +2486,6 @@
    "bg": "Цената на златото днес"
   },
   {
-   "zaglavie": "Gold prices drop - VnExpress International",
-   "vryzka": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQX2hLTUhBTUx6b0NSLVVFenVDY21qU21zTHVLdWxUSzBQS0FHdFFKbTBSTFd3WFBvekhwNWhQNVYtUXVoVklfenk4MmJLNmE0LTlSR2RyUWtheFZWRjJsOS1TbW1qdGlsLUFxdzQtYnYtdU42SmFqNmFJSUxmVmoyRQ?oc=5",
-   "izvor": "VnExpress International",
-   "chas": "2026-12-06T01:41:13Z",
-   "vazhnost": 2,
-   "za": "злато",
-   "emisiya": "Google злато",
-   "chas_ot_iztochnika": true,
-   "duma": "gold",
-   "zashto": "Пряко за златото.",
-   "bg": "Златото поевтинява"
-  },
-  {
    "zaglavie": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
    "vryzka": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
    "izvor": "Fed",
@@ -2635,6 +2642,6 @@
    "bg": "Реч на член на Фед (Barr)"
   }
  ],
- "s_bg_red": 148,
- "mahnati_ezik": 2
+ "s_bg_red": 147,
+ "mahnati_ezik": 0
 }
