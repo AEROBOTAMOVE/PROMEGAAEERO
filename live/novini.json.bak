@@ -1,39 +1,56 @@
 {
- "kogato": "2026-12-06T08:46:27Z",
- "sekundi": 0.48,
+ "kogato": "2026-12-06T09:01:59Z",
+ "sekundi": 0.58,
  "broi": 200,
- "novi_tozi_pyt": 5,
+ "novi_tozi_pyt": 1,
  "iztochnici_ok": [
-  "Fed политика",
-  "Fed речи",
-  "Fed всички",
-  "Investing",
-  "CNBC",
-  "Yahoo долар",
-  "Yahoo злато",
   "MarketWatch",
+  "Investing",
+  "Fed речи",
+  "Fed политика",
+  "Fed всички",
   "Mining.com",
-  "FT пазари",
+  "CNBC",
   "Google Fed",
-  "Google злато"
+  "Yahoo злато",
+  "Yahoo долар",
+  "FT пазари"
  ],
- "iztochnici_padnali": [],
+ "iztochnici_padnali": [
+  {
+   "ime": "Google злато",
+   "greshka": "HTTPError: HTTP Error 429: Too Many Requests"
+  }
+ ],
  "belezhki": [
-  "новини · CNBC · 30 бр. за 0.1с",
-  "новини · FT пазари · 25 бр. за 0.24с",
-  "новини · Fed всички · 12 бр. за 0.07с",
-  "новини · Fed политика · 15 бр. за 0.06с",
-  "новини · Fed речи · 15 бр. за 0.07с",
-  "новини · Google Fed · 40 бр. за 0.36с",
-  "новини · Google злато · 40 бр. за 0.43с",
-  "новини · Investing · 10 бр. за 0.1с",
-  "новини · MarketWatch · 10 бр. за 0.13с",
-  "новини · Mining.com · 36 бр. за 0.19с",
-  "новини · Yahoo долар · 14 бр. за 0.13с",
-  "новини · Yahoo злато · 18 бр. за 0.13с",
-  "новини · български ред: 136 от 200 · махнати по език: 3"
+  "новини · CNBC · 30 бр. за 0.27с",
+  "новини · FT пазари · 25 бр. за 0.53с",
+  "новини · Fed всички · 12 бр. за 0.15с",
+  "новини · Fed политика · 15 бр. за 0.14с",
+  "новини · Fed речи · 15 бр. за 0.13с",
+  "новини · Google Fed · 40 бр. за 0.31с",
+  "новини · Google злато · ПАДНА: HTTPError: HTTP Error 429: Too Many Requests",
+  "новини · Investing · 10 бр. за 0.13с",
+  "новини · MarketWatch · 10 бр. за 0.09с",
+  "новини · Mining.com · 36 бр. за 0.25с",
+  "новини · Yahoo долар · 14 бр. за 0.5с",
+  "новини · Yahoo злато · 18 бр. за 0.43с",
+  "новини · български ред: 137 от 200 · махнати по език: 3"
  ],
  "novini": [
+  {
+   "zaglavie": "US Fed Decision, Oil, FIIs to Drive Indian Markets This Week",
+   "vryzka": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPLW9jOXJmNVhMWUNaRzhtZFhxTDNOdV8tMzlrekZNSWpQekx4Mm9oZ1Vkck0xVFM4U3Y5a1llWkM4dmpPdFJ1Y1J2NTlkSWQ4SjZoNmxMWXFjeGctV3RYd05uRUx3dlBsdUhkZzZZMmhwQnRONFBPS2VEdEl2X3dzbWtwcUZGUjE0NGdUeF9WTGVPNWxIbUVpOEgyejBPbEkyVWdFUDV2SUV1bG9UN0tR0gG0AUFVX3lxTE44T2Nkd0licU5WLXBjRzNWc1N4MU1lUmtHVjk0MEZpdE4wSmdJd0k3RTB2VVVaSGZZSmgxemtCeTI1bWR4bE9XUkZtbGcyd01rYUh3VW5tWWJicHA4cXlRdzZFVVRxb1huS3Fxaml3eFRHZHF3NWFRVFV5MnFUQmYxLWZRSjZBNWFwWE1XZHNZLVhzTkxRZFpYb0NlUWVDN3lzb3lnYmxuX2JsVUc4bzJYbzdzMA?oc=5",
+   "izvor": "Rediff MoneyWiz",
+   "chas": "2026-12-06T08:52:35Z",
+   "vazhnost": 3,
+   "za": "лихви",
+   "emisiya": "Google Fed",
+   "chas_ot_iztochnika": true,
+   "duma": "fed",
+   "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
+   "bg": "Преди решението на Фед за лихвата"
+  },
   {
    "zaglavie": "Abcourt Mines And 2 Canadian Insider Owned Growth Stocks To Watch",
    "vryzka": "https://finance.yahoo.com/markets/stocks/articles/abcourt-mines-2-canadian-insider-080912828.html?.tsrc=rss",
@@ -2004,7 +2021,7 @@
    "chas": "2026-12-05T15:53:12Z",
    "vazhnost": 3,
    "za": "злато",
-   "emisiya": "Yahoo долар",
+   "emisiya": "Yahoo злато",
    "chas_ot_iztochnika": true,
    "duma": "rates",
    "zashto": "Лихвите са прекият съперник на златото: то не носи доход и поевтинява, когато другаде плащат повече.",
@@ -2466,19 +2483,6 @@
    "bg": null
   },
   {
-   "zaglavie": "I’m 73 and have $88,000 in required minimum distributions coming next year. How can I keep my taxes low?",
-   "vryzka": "https://www.marketwatch.com/story/im-73-and-have-88-000-in-required-minimum-distributions-coming-next-year-how-can-i-keep-my-taxes-low-10a2bf0a?mod=mw_rss_topstories",
-   "izvor": "MarketWatch",
-   "chas": "2026-12-05T13:07:00Z",
-   "vazhnost": 1,
-   "za": "общо",
-   "emisiya": "MarketWatch",
-   "chas_ot_iztochnika": true,
-   "duma": null,
-   "zashto": null,
-   "bg": null
-  },
-  {
    "zaglavie": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
    "vryzka": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
    "izvor": "Fed",
@@ -2635,6 +2639,6 @@
    "bg": "Реч на член на Фед (Barr)"
   }
  ],
- "s_bg_red": 136,
+ "s_bg_red": 137,
  "mahnati_ezik": 3
 }
