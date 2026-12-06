@@ -1,37 +1,44 @@
 {
- "kogato": "2026-12-06T22:29:29Z",
- "sekundi": 0.62,
+ "kogato": "2026-12-06T22:46:04Z",
+ "sekundi": 0.54,
  "broi": 200,
- "novi_tozi_pyt": 2,
+ "novi_tozi_pyt": 0,
  "iztochnici_ok": [
-  "Investing",
   "Fed всички",
-  "Fed речи",
   "Fed политика",
   "MarketWatch",
-  "Mining.com",
-  "CNBC",
-  "FT пазари",
+  "Fed речи",
+  "Investing",
   "Yahoo долар",
   "Yahoo злато",
-  "Google злато",
-  "Google Fed"
+  "CNBC",
+  "Mining.com",
+  "FT пазари"
  ],
- "iztochnici_padnali": [],
+ "iztochnici_padnali": [
+  {
+   "ime": "Google Fed",
+   "greshka": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "ime": "Google злато",
+   "greshka": "HTTPError: HTTP Error 429: Too Many Requests"
+  }
+ ],
  "belezhki": [
-  "новини · CNBC · 30 бр. за 0.3с",
-  "новини · FT пазари · 25 бр. за 0.31с",
-  "новини · Fed всички · 12 бр. за 0.11с",
-  "новини · Fed политика · 15 бр. за 0.13с",
-  "новини · Fed речи · 15 бр. за 0.11с",
-  "новини · Google Fed · 40 бр. за 0.49с",
-  "новини · Google злато · 40 бр. за 0.5с",
-  "новини · Investing · 10 бр. за 0.09с",
-  "новини · MarketWatch · 10 бр. за 0.12с",
-  "новини · Mining.com · 36 бр. за 0.2с",
-  "новини · Yahoo долар · 14 бр. за 0.33с",
-  "новини · Yahoo злато · 18 бр. за 0.35с",
-  "новини · български ред: 157 от 200 · махнати по език: 3"
+  "новини · CNBC · 30 бр. за 0.26с",
+  "новини · FT пазари · 25 бр. за 0.39с",
+  "новини · Fed всички · 12 бр. за 0.06с",
+  "новини · Fed политика · 15 бр. за 0.07с",
+  "новини · Fed речи · 15 бр. за 0.13с",
+  "новини · Google Fed · ПАДНА: HTTPError: HTTP Error 429: Too Many Requests",
+  "новини · Google злато · ПАДНА: HTTPError: HTTP Error 429: Too Many Requests",
+  "новини · Investing · 10 бр. за 0.15с",
+  "новини · MarketWatch · 10 бр. за 0.11с",
+  "новини · Mining.com · 36 бр. за 0.27с",
+  "новини · Yahoo долар · 14 бр. за 0.18с",
+  "новини · Yahoo злато · 18 бр. за 0.23с",
+  "новини · български ред: 157 от 200 · махнати по език: 0"
  ],
  "novini": [
   {
@@ -451,19 +458,6 @@
    "bg": null
   },
   {
-   "zaglavie": "When a test becomes a crisis",
-   "vryzka": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5MRTdVWGdyVUtwbjNYb1RKYUdXc2M1U2UyU2VWV0hERnlqYlg2d1hKX1FfQzJwTC1aUUs1NFdydnM2VkVKaDZ4WE1QZDJEUlMtdjM2akdWOHh2TGliMXhOb2pR?oc=5",
-   "izvor": "Mining.com",
-   "chas": "2026-12-06T18:39:51Z",
-   "vazhnost": 1,
-   "za": "злато",
-   "emisiya": "Google злато",
-   "chas_ot_iztochnika": true,
-   "duma": null,
-   "zashto": null,
-   "bg": null
-  },
-  {
    "zaglavie": "The U.S. proposed the first definition of ultraprocessed foods. And it puts most whole-grain breads in the same category as soda.",
    "vryzka": "https://www.marketwatch.com/story/the-u-s-proposed-a-definition-of-ultraprocessed-foods-and-it-puts-most-whole-grain-breads-in-the-same-category-as-soda-473873de?mod=mw_rss_topstories",
    "izvor": "MarketWatch",
@@ -527,6 +521,19 @@
    "duma": "rates",
    "zashto": "Лихвите са прекият съперник на златото: то не носи доход и поевтинява, когато другаде плащат повече.",
    "bg": "Златото и геополитическото напрежение"
+  },
+  {
+   "zaglavie": "When a test becomes a crisis",
+   "vryzka": "https://www.mining.com/when-a-test-becomes-a-crisis/",
+   "izvor": "Mining.com",
+   "chas": "2026-12-06T18:27:50Z",
+   "vazhnost": 1,
+   "za": "злато",
+   "emisiya": "Mining.com",
+   "chas_ot_iztochnika": true,
+   "duma": null,
+   "zashto": null,
+   "bg": null
   },
   {
    "zaglavie": "Trump Demands 'Giant' Rate Cut Days Before Expected Fed Hike",
@@ -2636,5 +2643,5 @@
   }
  ],
  "s_bg_red": 157,
- "mahnati_ezik": 3
+ "mahnati_ezik": 0
 }
