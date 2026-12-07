@@ -1,39 +1,69 @@
 {
- "kogato": "2026-12-07T06:35:57Z",
- "sekundi": 1.17,
+ "kogato": "2026-12-07T06:46:10Z",
+ "sekundi": 0.52,
  "broi": 200,
- "novi_tozi_pyt": 3,
+ "novi_tozi_pyt": 1,
  "iztochnici_ok": [
   "Fed всички",
+  "Fed политика",
+  "Fed речи",
   "MarketWatch",
-  "Google злато",
   "Yahoo злато",
   "Yahoo долар",
-  "Fed речи",
-  "Fed политика",
   "Investing",
-  "Mining.com",
   "CNBC",
-  "Google Fed",
-  "FT пазари"
+  "FT пазари",
+  "Mining.com",
+  "Google Fed"
  ],
- "iztochnici_padnali": [],
+ "iztochnici_padnali": [
+  {
+   "ime": "Google злато",
+   "greshka": "HTTPError: HTTP Error 429: Too Many Requests"
+  }
+ ],
  "belezhki": [
-  "новини · CNBC · 30 бр. за 0.32с",
-  "новини · FT пазари · 25 бр. за 1.12с",
-  "новини · Fed всички · 12 бр. за 0.09с",
-  "новини · Fed политика · 15 бр. за 0.16с",
-  "новини · Fed речи · 15 бр. за 0.15с",
-  "новини · Google Fed · 40 бр. за 0.38с",
-  "новини · Google злато · 40 бр. за 0.08с",
-  "новини · Investing · 10 бр. за 0.21с",
-  "новини · MarketWatch · 10 бр. за 0.09с",
-  "новини · Mining.com · 36 бр. за 0.3с",
-  "новини · Yahoo долар · 13 бр. за 0.14с",
+  "новини · CNBC · 30 бр. за 0.22с",
+  "новини · FT пазари · 25 бр. за 0.34с",
+  "новини · Fed всички · 12 бр. за 0.06с",
+  "новини · Fed политика · 15 бр. за 0.07с",
+  "новини · Fed речи · 15 бр. за 0.07с",
+  "новини · Google Fed · 40 бр. за 0.37с",
+  "новини · Google злато · ПАДНА: HTTPError: HTTP Error 429: Too Many Requests",
+  "новини · Investing · 10 бр. за 0.16с",
+  "новини · MarketWatch · 10 бр. за 0.1с",
+  "новини · Mining.com · 36 бр. за 0.35с",
+  "новини · Yahoo долар · 13 бр. за 0.11с",
   "новини · Yahoo злато · 18 бр. за 0.11с",
-  "новини · български ред: 145 от 200 · махнати по език: 1"
+  "новини · български ред: 145 от 200 · махнати по език: 2"
  ],
  "novini": [
+  {
+   "zaglavie": "Wall Street begins 23-hour trading",
+   "vryzka": "https://www.ft.com/content/091cb611-555f-4ff0-b295-cfec7b645651?syn-25a6b1a6=1",
+   "izvor": "Financial Times",
+   "chas": "2026-12-07T06:38:20Z",
+   "vazhnost": 1,
+   "za": "общо",
+   "emisiya": "FT пазари",
+   "chas_ot_iztochnika": true,
+   "duma": null,
+   "zashto": null,
+   "bg": null
+  },
+  {
+   "zaglavie": "The real bad news is wages, not payrolls",
+   "vryzka": "https://www.ft.com/content/ff557d31-9771-42ee-84bf-537e103ec800?syn-25a6b1a6=1",
+   "izvor": "Financial Times",
+   "chas": "2026-12-07T06:30:03Z",
+   "vazhnost": 3,
+   "za": "лихви",
+   "emisiya": "FT пазари",
+   "chas_ot_iztochnika": true,
+   "duma": "payrolls",
+   "zashto": "Заетостта в САЩ решава дали Fed ще пипне лихвата — оттам стига до златото.",
+   "bg": "Данни за работните места в САЩ (NFP)"
+  },
   {
    "zaglavie": "FACT FOCUS: Trump claims there 'is no real inflation,' demands Fed cut rates",
    "vryzka": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOcFRJWWZRemdFQ0dyVXRVb2RjTS1YTzBXUVYxUHJBX2tkazFMNUY5ZG1BUkcwSkxmQXlrVWkwUnZKTDZHMU05QTV5VFk4aE9VOEprSmhGRVpzc2podU50NmpMLWhnOU51NGd5cGgzem94OGNYd3BmbGtOdl9USFN1YkpoMnBSVEdZVFlHc3MtdkNWX0JDRlNhVU5DYUQ5LWpfWlFDTHpHOTFkZGNLc05qLWo1aFNvVlJhN29pMjMtaHFzMkRrak56YjVhSnFOT2daVW01aW9vZ0hwR1BNdm51TzZiOU9yR2Y0d2wxcEFtUklnc1pXSDQyYnlFdlBYV2swX1E?oc=5",
@@ -111,19 +141,6 @@
    "duma": null,
    "zashto": null,
    "bg": "Анализ и прогноза за среброто"
-  },
-  {
-   "zaglavie": "Wall Street begins 23-hour trading",
-   "vryzka": "https://www.ft.com/content/091cb611-555f-4ff0-b295-cfec7b645651?syn-25a6b1a6=1",
-   "izvor": "Financial Times",
-   "chas": "2026-12-07T05:44:12Z",
-   "vazhnost": 1,
-   "za": "общо",
-   "emisiya": "FT пазари",
-   "chas_ot_iztochnika": true,
-   "duma": null,
-   "zashto": null,
-   "bg": null
   },
   {
    "zaglavie": "Gold, silver pare early gains ahead of US Federal Reserve meeting",
@@ -2466,19 +2483,6 @@
    "bg": "Цената на златото днес"
   },
   {
-   "zaglavie": "Trump calls for a ‘giant’ rate cut two days before the Fed is expected to raise rates again",
-   "vryzka": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5wbGpyeUpXUEhGOFhxUTc0dUlrbW9JQWlBOHB6djVRbEhvcXUxQnV6VkY3RkMzV0xZQVRJM3VBbkhXcXg2SnoxdTlCS2FfbVp5eEVXVGtYMjRnbkVuM0l2cDd6cTYtOW02cHhkbjFB?oc=5",
-   "izvor": "astig.ph",
-   "chas": "2026-12-06T19:09:12Z",
-   "vazhnost": 3,
-   "za": "лихви",
-   "emisiya": "Google Fed",
-   "chas_ot_iztochnika": true,
-   "duma": "rate",
-   "zashto": "Лихвите са прекият съперник на златото: то не носи доход и поевтинява, когато другаде плащат повече.",
-   "bg": "Тръмп и лихвата на Фед"
-  },
-  {
    "zaglavie": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
    "vryzka": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
    "izvor": "Fed",
@@ -2636,5 +2640,5 @@
   }
  ],
  "s_bg_red": 145,
- "mahnati_ezik": 1
+ "mahnati_ezik": 2
 }
