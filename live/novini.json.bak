@@ -1,37 +1,41 @@
 {
- "kogato": "2026-12-07T10:20:38Z",
- "sekundi": 0.53,
+ "kogato": "2026-12-07T10:31:27Z",
+ "sekundi": 0.61,
  "broi": 200,
- "novi_tozi_pyt": 5,
+ "novi_tozi_pyt": 0,
  "iztochnici_ok": [
-  "Fed всички",
   "Fed политика",
+  "Fed всички",
   "Fed речи",
-  "Google злато",
   "MarketWatch",
-  "Yahoo злато",
-  "Yahoo долар",
   "Investing",
   "Mining.com",
+  "Yahoo злато",
+  "Yahoo долар",
   "CNBC",
   "FT пазари",
   "Google Fed"
  ],
- "iztochnici_padnali": [],
+ "iztochnici_padnali": [
+  {
+   "ime": "Google злато",
+   "greshka": "HTTPError: HTTP Error 429: Too Many Requests"
+  }
+ ],
  "belezhki": [
-  "новини · CNBC · 30 бр. за 0.24с",
-  "новини · FT пазари · 25 бр. за 0.37с",
-  "новини · Fed всички · 12 бр. за 0.06с",
-  "новини · Fed политика · 15 бр. за 0.06с",
-  "новини · Fed речи · 15 бр. за 0.07с",
-  "новини · Google Fed · 40 бр. за 0.42с",
-  "новини · Google злато · 40 бр. за 0.07с",
-  "новини · Investing · 10 бр. за 0.16с",
-  "новини · MarketWatch · 10 бр. за 0.13с",
-  "новини · Mining.com · 36 бр. за 0.23с",
-  "новини · Yahoo долар · 13 бр. за 0.14с",
-  "новини · Yahoo злато · 19 бр. за 0.14с",
-  "новини · български ред: 141 от 200 · махнати по език: 4"
+  "новини · CNBC · 30 бр. за 0.21с",
+  "новини · FT пазари · 25 бр. за 0.23с",
+  "новини · Fed всички · 12 бр. за 0.05с",
+  "новини · Fed политика · 15 бр. за 0.05с",
+  "новини · Fed речи · 15 бр. за 0.05с",
+  "новини · Google Fed · 40 бр. за 0.5с",
+  "новини · Google злато · ПАДНА: HTTPError: HTTP Error 429: Too Many Requests",
+  "новини · Investing · 10 бр. за 0.1с",
+  "новини · MarketWatch · 10 бр. за 0.06с",
+  "новини · Mining.com · 36 бр. за 0.12с",
+  "новини · Yahoo долар · 13 бр. за 0.17с",
+  "новини · Yahoo злато · 19 бр. за 0.15с",
+  "новини · български ред: 141 от 200 · махнати по език: 3"
  ],
  "novini": [
   {
@@ -470,7 +474,7 @@
    "chas": "2026-12-07T08:00:00Z",
    "vazhnost": 3,
    "za": "злато",
-   "emisiya": "Google злато",
+   "emisiya": "Google Fed",
    "chas_ot_iztochnika": true,
    "duma": "fed",
    "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
@@ -492,7 +496,7 @@
   {
    "zaglavie": "Gold Declines as Traders Assess Fed’s Appetite for Rate Hikes",
    "vryzka": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZ0pDNmJrdVRNNlZUZTRNcGpzc2lKbHdpZmdjb3ZIWk51aEptdTZTNG5nT245UVk2a1BwOUNQMW5SUTI1WjBYelRVZ3NEYWMwYkx6WW8wZWhHNVhkR05Xd19RdXRXZmpYOHVvejhXclhoaTI5d0xhazM4Z3c3aTlOM2duQW5pMi1mbk5oNEF3UTJpWG5SbjllcmxEMHNWTnJwOUwtUGc0QnB0VTRQVTd3VzhB?oc=5",
-   "izvor": "Bloomberg.com",
+   "izvor": "Bloomberg",
    "chas": "2026-12-07T07:52:00Z",
    "vazhnost": 3,
    "za": "злато",
@@ -2453,19 +2457,6 @@
    "bg": "Американските акции и Фед"
   },
   {
-   "zaglavie": "Rhodium Price Canada Today | Live Rhodium Price in CAD",
-   "vryzka": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAtaV8zMHNaSEZJbEhBeWtNVHNnOFBDeGFiNEx2N2MxS2F1UHFWdUEwQU5PdjdQazNvY1Bsd1kzYTFzc2ZzWm43VEJ5bVFCYWNxOTkwS1Q2aVk?oc=5",
-   "izvor": "Kitco",
-   "chas": "2026-12-07T00:00:00Z",
-   "vazhnost": 1,
-   "za": "злато",
-   "emisiya": "Google злато",
-   "chas_ot_iztochnika": true,
-   "duma": null,
-   "zashto": null,
-   "bg": null
-  },
-  {
    "zaglavie": "Watch Oxford Economics’ Loo Sees Quarter-Point Fed Rate Hike",
    "vryzka": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdUJnWV9NNGx2em1IYzc0UjVBaUFwd2NYM2hOaDJsUXAyRklqX0phYmNHbWw5Zm5lR1BwdFVlVUFVOVBXdVAzV0tWSl9EMEd2cHlIM010QWR3STZDbU9PYUtjdlZWRndxaXNhcVExYXUzOWRScU5OT2dvQUMtRUx3N0p2TTgwRVZFREhmZnZYWk54NlBydmxIM3BjUE1EaGwxUFNnMEpjNzJ0RDJR?oc=5",
    "izvor": "Bloomberg.com",
@@ -2477,6 +2468,19 @@
    "duma": "fed",
    "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
    "bg": "Очаквания за по-висока лихва от Фед"
+  },
+  {
+   "zaglavie": "Rhodium Price Canada Today | Live Rhodium Price in CAD",
+   "vryzka": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAtaV8zMHNaSEZJbEhBeWtNVHNnOFBDeGFiNEx2N2MxS2F1UHFWdUEwQU5PdjdQazNvY1Bsd1kzYTFzc2ZzWm43VEJ5bVFCYWNxOTkwS1Q2aVk?oc=5",
+   "izvor": "Kitco",
+   "chas": "2026-12-07T00:00:00Z",
+   "vazhnost": 1,
+   "za": "злато",
+   "emisiya": "Google злато",
+   "chas_ot_iztochnika": true,
+   "duma": null,
+   "zashto": null,
+   "bg": null
   },
   {
    "zaglavie": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
@@ -2537,10 +2541,10 @@
    "chas": "2026-11-24T19:00:00Z",
    "vazhnost": 3,
    "za": "лихви",
-   "emisiya": "Fed всички",
+   "emisiya": "Fed политика",
    "chas_ot_iztochnika": true,
    "duma": "rate",
-   "zashto": "Съобщение на Фед — лихвите и парите в САЩ стигат до златото.",
+   "zashto": "Решение или изявление на Фед за паричната политика — най-силният лост върху златото.",
    "bg": "Протокол на Фед за сконтовия процент (лихвата по заемите за банките)"
   },
   {
@@ -2615,10 +2619,10 @@
    "chas": "2026-11-18T19:00:00Z",
    "vazhnost": 3,
    "za": "лихви",
-   "emisiya": "Fed всички",
+   "emisiya": "Fed политика",
    "chas_ot_iztochnika": true,
    "duma": "fed",
-   "zashto": "Съобщение на Фед — лихвите и парите в САЩ стигат до златото.",
+   "zashto": "Решение или изявление на Фед за паричната политика — най-силният лост върху златото.",
    "bg": "Протоколът от заседанието на Фед за лихвата (FOMC)"
   },
   {
@@ -2636,5 +2640,5 @@
   }
  ],
  "s_bg_red": 141,
- "mahnati_ezik": 4
+ "mahnati_ezik": 3
 }
