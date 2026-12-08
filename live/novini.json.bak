@@ -1,39 +1,56 @@
 {
- "kogato": "2026-12-08T23:20:29Z",
- "sekundi": 0.62,
+ "kogato": "2026-12-08T23:31:29Z",
+ "sekundi": 0.56,
  "broi": 200,
- "novi_tozi_pyt": 8,
+ "novi_tozi_pyt": 1,
  "iztochnici_ok": [
   "Fed всички",
-  "Fed политика",
-  "Fed речи",
   "MarketWatch",
   "Investing",
-  "Mining.com",
-  "CNBC",
+  "Fed речи",
+  "Fed политика",
   "Yahoo злато",
   "Yahoo долар",
-  "Google злато",
-  "Google Fed",
-  "FT пазари"
+  "Mining.com",
+  "CNBC",
+  "FT пазари",
+  "Google злато"
  ],
- "iztochnici_padnali": [],
+ "iztochnici_padnali": [
+  {
+   "ime": "Google Fed",
+   "greshka": "HTTPError: HTTP Error 429: Too Many Requests"
+  }
+ ],
  "belezhki": [
-  "новини · CNBC · 30 бр. за 0.1с",
-  "новини · FT пазари · 25 бр. за 0.54с",
-  "новини · Fed всички · 12 бр. за 0.05с",
-  "новини · Fed политика · 15 бр. за 0.05с",
-  "новини · Fed речи · 15 бр. за 0.05с",
-  "новини · Google Fed · 40 бр. за 0.47с",
-  "новини · Google злато · 40 бр. за 0.42с",
-  "новини · Investing · 10 бр. за 0.07с",
-  "новини · MarketWatch · 10 бр. за 0.05с",
-  "новини · Mining.com · 36 бр. за 0.08с",
-  "новини · Yahoo долар · 15 бр. за 0.14с",
-  "новини · Yahoo злато · 19 бр. за 0.14с",
-  "новини · български ред: 93 от 200 · махнати по език: 0"
+  "новини · CNBC · 30 бр. за 0.28с",
+  "новини · FT пазари · 25 бр. за 0.36с",
+  "новини · Fed всички · 12 бр. за 0.06с",
+  "новини · Fed политика · 15 бр. за 0.12с",
+  "новини · Fed речи · 15 бр. за 0.11с",
+  "новини · Google Fed · ПАДНА: HTTPError: HTTP Error 429: Too Many Requests",
+  "новини · Google злато · 40 бр. за 0.45с",
+  "новини · Investing · 10 бр. за 0.09с",
+  "новини · MarketWatch · 10 бр. за 0.08с",
+  "новини · Mining.com · 36 бр. за 0.25с",
+  "новини · Yahoo долар · 15 бр. за 0.23с",
+  "новини · Yahoo злато · 19 бр. за 0.2с",
+  "новини · български ред: 94 от 200 · махнати по език: 0"
  ],
  "novini": [
+  {
+   "zaglavie": "Gold loses momentum to near $3,750 ahead of Fed rate decision",
+   "vryzka": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZXF1WW9rdzE4dC1ZZ1hOWTBrUTBEV1N1c05hUU1JcDFOUnRqSjBHeVNBQng4UDJXZlZLeVc4aXVEWWY4NUstY0NrSlhja2FYa2xBWDg5b1VzY1Fmbmw3LXpEbTRlazc1WEU2cEhKREdtVjdiM09CSmpZQjhKV1Vib2lMMjJCUGFTY0lQNTAtV05IX2paaWVVbWVmdXZwckp5ZVVuU3d3?oc=5",
+   "izvor": "FXStreet",
+   "chas": "2026-12-08T23:19:53Z",
+   "vazhnost": 3,
+   "za": "злато",
+   "emisiya": "Google злато",
+   "chas_ot_iztochnika": true,
+   "duma": "fed",
+   "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
+   "bg": "Златото поевтинява преди решението на Фед за лихвата"
+  },
   {
    "zaglavie": "Tesla’s stock could fall another 26% now that a SpaceX merger is off the table, analyst says",
    "vryzka": "https://www.marketwatch.com/story/teslas-stock-could-fall-another-26-now-that-a-spacex-merger-is-off-the-table-analyst-says-537bf982?mod=mw_rss_topstories",
@@ -2466,19 +2483,6 @@
    "bg": null
   },
   {
-   "zaglavie": "How an average American earner can get a 50% bigger Social Security check in 2027. Are you leaving cash on the table?",
-   "vryzka": "https://finance.yahoo.com/markets/articles/average-american-earner-50-bigger-134500899.html?.tsrc=rss",
-   "izvor": "Yahoo Finance",
-   "chas": "2026-12-08T13:45:00Z",
-   "vazhnost": 1,
-   "za": "злато",
-   "emisiya": "Yahoo злато",
-   "chas_ot_iztochnika": true,
-   "duma": null,
-   "zashto": null,
-   "bg": null
-  },
-  {
    "zaglavie": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
    "vryzka": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
    "izvor": "Fed",
@@ -2635,6 +2639,6 @@
    "bg": "Реч на член на Фед (Barr)"
   }
  ],
- "s_bg_red": 93,
+ "s_bg_red": 94,
  "mahnati_ezik": 0
 }
