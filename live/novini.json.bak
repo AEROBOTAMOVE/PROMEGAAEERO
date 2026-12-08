@@ -1,19 +1,19 @@
 {
- "kogato": "2026-12-08T15:53:09Z",
- "sekundi": 8.97,
+ "kogato": "2026-12-08T16:04:08Z",
+ "sekundi": 7.77,
  "broi": 200,
- "novi_tozi_pyt": 1,
+ "novi_tozi_pyt": 2,
  "iztochnici_ok": [
-  "Fed речи",
   "MarketWatch",
-  "Fed политика",
+  "Fed речи",
   "Fed всички",
-  "Yahoo злато",
-  "Mining.com",
-  "Investing",
+  "Fed политика",
   "Yahoo долар",
-  "FT пазари",
-  "CNBC"
+  "Yahoo злато",
+  "Investing",
+  "Mining.com",
+  "CNBC",
+  "FT пазари"
  ],
  "iztochnici_padnali": [
   {
@@ -26,21 +26,47 @@
   }
  ],
  "belezhki": [
-  "новини · CNBC · 30 бр. за 0.43с",
-  "новини · FT пазари · 25 бр. за 0.33с",
+  "новини · CNBC · 30 бр. за 0.29с",
+  "новини · FT пазари · 25 бр. за 0.35с",
   "новини · Fed всички · 12 бр. за 0.05с",
   "новини · Fed политика · 15 бр. за 0.05с",
-  "новини · Fed речи · 15 бр. за 0.05с",
+  "новини · Fed речи · 15 бр. за 0.04с",
   "новини · Google Fed · ПАДНА: HTTPError: HTTP Error 503: Service Unavailable",
   "новини · Google злато · ПАДНА: HTTPError: HTTP Error 503: Service Unavailable",
-  "новини · Investing · 10 бр. за 0.11с",
-  "новини · MarketWatch · 10 бр. за 0.05с",
-  "новини · Mining.com · 36 бр. за 0.11с",
-  "новини · Yahoo долар · 14 бр. за 0.13с",
-  "новини · Yahoo злато · 19 бр. за 0.12с",
-  "новини · български ред: 96 от 200 · махнати по език: 0"
+  "новини · Investing · 10 бр. за 0.14с",
+  "новини · MarketWatch · 10 бр. за 0.03с",
+  "новини · Mining.com · 36 бр. за 0.17с",
+  "новини · Yahoo долар · 14 бр. за 0.08с",
+  "новини · Yahoo злато · 19 бр. за 0.09с",
+  "новини · български ред: 95 от 200 · махнати по език: 0"
  ],
  "novini": [
+  {
+   "zaglavie": "Buy and hold stocks for 10 years in the age of AI? OpenAI’s Sam Altman says he’d think twice.",
+   "vryzka": "https://www.marketwatch.com/story/buy-and-hold-stocks-for-10-years-in-the-age-of-ai-openais-sam-altman-says-hed-think-twice-9353c968?mod=mw_rss_topstories",
+   "izvor": "MarketWatch",
+   "chas": "2026-12-08T15:54:00Z",
+   "vazhnost": 1,
+   "za": "общо",
+   "emisiya": "MarketWatch",
+   "chas_ot_iztochnika": true,
+   "duma": null,
+   "zashto": null,
+   "bg": null
+  },
+  {
+   "zaglavie": "Value per Security",
+   "vryzka": "https://finance.yahoo.com/markets/commodities/articles/value-per-security-154400140.html?.tsrc=rss",
+   "izvor": "Yahoo Finance",
+   "chas": "2026-12-08T15:44:00Z",
+   "vazhnost": 1,
+   "za": "злато",
+   "emisiya": "Yahoo злато",
+   "chas_ot_iztochnika": true,
+   "duma": null,
+   "zashto": null,
+   "bg": null
+  },
   {
    "zaglavie": "‘AI is veering off course,’ Microsoft executive says. Why this warning is different.",
    "vryzka": "https://www.marketwatch.com/story/ai-is-veering-off-course-microsoft-executive-says-why-this-warning-is-different-8a48f829?mod=mw_rss_topstories",
@@ -2460,32 +2486,6 @@
    "bg": "Златото поскъпва"
   },
   {
-   "zaglavie": "Gold: Recovery toward $5,000 expected in late 2027 - TD Securities",
-   "vryzka": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOeHROeVlnTmMyS1B5SWlRNWFjZ2ZVQ3JlQ29KNWswTGhPb05JRXFfTTB0X0JUS19LSXlXY0dhSkp4S3l1UE9DRzBnTUdRaWVhcXdSa1lOdlJRekc2SWZ0aW00dHpPcjMtdUpWYjRtZ0V2WmNLMVY1b09UdW44U1J0aVB5UFhjU2Z6S3h3YWZtdVJWOXc0aXFsYUlJODNFVEhJZWFjTkNldHlMUlNFUXZUOGJKSHFDN2FUaERaOW5PWDBTOFg4REkzMWViRQ?oc=5",
-   "izvor": "www.tmgm.com",
-   "chas": "2026-12-08T07:32:35Z",
-   "vazhnost": 2,
-   "za": "злато",
-   "emisiya": "Google злато",
-   "chas_ot_iztochnika": true,
-   "duma": "gold",
-   "zashto": "Пряко за златото.",
-   "bg": null
-  },
-  {
-   "zaglavie": "Gold remains below $3,800 as traders await Fed decision on Wednesday for rate cues",
-   "vryzka": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNc19HVDdJR3g5UG5qbWc0OXVYLTlSbGpMSFRENWZVWUFTNjV3Q01aNXBobGJ4bWROdzgwZkdDWFZzNXB3T0VKMkd1M1ZpOVdqYmEwLUtVYk1DMXI1eHJwNmlsdm9YOVktWjBmY3AwMlBqUldqdFpNUEVzbzB4MDZMVWttcm5Ib1dneGJWUnZlTFhBZkVjOTFHcVlwYUdVSkYwNFptVUtWQmdTakJ4RzNyWWpSbjFLQmxvSkNxVzVaYkkyVkk?oc=5",
-   "izvor": "FXStreet",
-   "chas": "2026-12-08T07:29:24Z",
-   "vazhnost": 3,
-   "za": "злато",
-   "emisiya": "Google злато",
-   "chas_ot_iztochnika": true,
-   "duma": "fed",
-   "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
-   "bg": "Златото преди решението на Фед за лихвата"
-  },
-  {
    "zaglavie": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
    "vryzka": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
    "izvor": "Fed",
@@ -2544,10 +2544,10 @@
    "chas": "2026-11-24T19:00:00Z",
    "vazhnost": 3,
    "za": "лихви",
-   "emisiya": "Fed политика",
+   "emisiya": "Fed всички",
    "chas_ot_iztochnika": true,
    "duma": "rate",
-   "zashto": "Решение или изявление на Фед за паричната политика — най-силният лост върху златото.",
+   "zashto": "Съобщение на Фед — лихвите и парите в САЩ стигат до златото.",
    "bg": "Протокол на Фед за сконтовия процент (лихвата по заемите за банките)"
   },
   {
@@ -2622,10 +2622,10 @@
    "chas": "2026-11-18T19:00:00Z",
    "vazhnost": 3,
    "za": "лихви",
-   "emisiya": "Fed политика",
+   "emisiya": "Fed всички",
    "chas_ot_iztochnika": true,
    "duma": "fed",
-   "zashto": "Решение или изявление на Фед за паричната политика — най-силният лост върху златото.",
+   "zashto": "Съобщение на Фед — лихвите и парите в САЩ стигат до златото.",
    "bg": "Протоколът от заседанието на Фед за лихвата (FOMC)"
   },
   {
@@ -2642,6 +2642,6 @@
    "bg": "Реч на член на Фед (Barr)"
   }
  ],
- "s_bg_red": 96,
+ "s_bg_red": 95,
  "mahnati_ezik": 0
 }
