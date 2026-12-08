@@ -1,37 +1,44 @@
 {
- "kogato": "2026-12-08T20:52:32Z",
- "sekundi": 0.61,
+ "kogato": "2026-12-08T21:03:31Z",
+ "sekundi": 9.9,
  "broi": 200,
- "novi_tozi_pyt": 2,
+ "novi_tozi_pyt": 1,
  "iztochnici_ok": [
-  "Fed всички",
-  "Investing",
-  "Fed политика",
-  "Fed речи",
   "MarketWatch",
-  "Yahoo злато",
+  "Fed речи",
+  "Fed всички",
   "Mining.com",
+  "Fed политика",
+  "Investing",
+  "Yahoo злато",
   "Yahoo долар",
-  "FT пазари",
   "CNBC",
-  "Google злато",
-  "Google Fed"
+  "FT пазари"
  ],
- "iztochnici_padnali": [],
+ "iztochnici_padnali": [
+  {
+   "ime": "Google злато",
+   "greshka": "HTTPError: HTTP Error 503: Service Unavailable"
+  },
+  {
+   "ime": "Google Fed",
+   "greshka": "HTTPError: HTTP Error 503: Service Unavailable"
+  }
+ ],
  "belezhki": [
-  "новини · CNBC · 30 бр. за 0.34с",
-  "новини · FT пазари · 25 бр. за 0.26с",
-  "новини · Fed всички · 12 бр. за 0.08с",
-  "новини · Fed политика · 15 бр. за 0.09с",
-  "новини · Fed речи · 15 бр. за 0.09с",
-  "новини · Google Fed · 40 бр. за 0.48с",
-  "новини · Google злато · 40 бр. за 0.43с",
-  "новини · Investing · 10 бр. за 0.08с",
-  "новини · MarketWatch · 10 бр. за 0.18с",
-  "новини · Mining.com · 36 бр. за 0.23с",
-  "новини · Yahoo долар · 15 бр. за 0.24с",
-  "новини · Yahoo злато · 19 бр. за 0.23с",
-  "новини · български ред: 90 от 200 · махнати по език: 0"
+  "новини · CNBC · 30 бр. за 0.12с",
+  "новини · FT пазари · 25 бр. за 0.24с",
+  "новини · Fed всички · 12 бр. за 0.04с",
+  "новини · Fed политика · 15 бр. за 0.05с",
+  "новини · Fed речи · 15 бр. за 0.03с",
+  "новини · Google Fed · ПАДНА: HTTPError: HTTP Error 503: Service Unavailable",
+  "новини · Google злато · ПАДНА: HTTPError: HTTP Error 503: Service Unavailable",
+  "новини · Investing · 10 бр. за 0.06с",
+  "новини · MarketWatch · 10 бр. за 0.01с",
+  "новини · Mining.com · 36 бр. за 0.04с",
+  "новини · Yahoo долар · 15 бр. за 0.12с",
+  "новини · Yahoo злато · 19 бр. за 0.1с",
+  "новини · български ред: 89 от 200 · махнати по език: 0"
  ],
  "novini": [
   {
@@ -2024,6 +2031,19 @@
    "bg": null
   },
   {
+   "zaglavie": "Mining Americas eyes open-pit expansion at Copperstone",
+   "vryzka": "https://www.mining.com/mining-americas-eyes-open-pit-expansion-at-copperstone/",
+   "izvor": "Mining.com",
+   "chas": "2026-12-08T13:04:00Z",
+   "vazhnost": 2,
+   "za": "злато",
+   "emisiya": "Mining.com",
+   "chas_ot_iztochnika": true,
+   "duma": "gold",
+   "zashto": "Пряко за златото.",
+   "bg": null
+  },
+  {
    "zaglavie": "Oracle bonds are too big to flail",
    "vryzka": "https://www.ft.com/content/4f5ecd17-c590-4bcc-9d8f-7762ee707d30",
    "izvor": "Financial Times",
@@ -2466,19 +2486,6 @@
    "bg": null
   },
   {
-   "zaglavie": "Fed Decision Tomorrow: Gold Prices Top $3,800. Are Silver Prices Next? | Metals Minute Phil Streible",
-   "vryzka": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPMGMzSlBQM2JSRC13aVNVaDhyNkhPVlBoWDF6YTZFVDhlZ1RYMVZ6SWRJQnlDbGw2Qm00MkxGOUxTcENFTGtwX3NwTHRWMmd4SDZTU3dHbnFHdllWYmxEVGZVQjliZnJYelNCdU95QjZvaUZLNGIzR011N3dRS3hmZDV1dU5ERDkyZzVmY2lVaEZscnU2WmpKcGk5VTA0c1d4bFRhaGc5NkRWNlJnMTdONHpnekUwU0FPcVVfa3E5R1FTOU81czUtV3FpN05VRTdKODk3VQ?oc=5",
-   "izvor": "Barchart.com",
-   "chas": "2026-12-08T12:07:57Z",
-   "vazhnost": 3,
-   "za": "злато",
-   "emisiya": "Google злато",
-   "chas_ot_iztochnika": true,
-   "duma": "fed",
-   "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
-   "bg": "Решението на Фед за лихвата"
-  },
-  {
    "zaglavie": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
    "vryzka": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
    "izvor": "Fed",
@@ -2635,6 +2642,6 @@
    "bg": "Реч на член на Фед (Barr)"
   }
  ],
- "s_bg_red": 90,
+ "s_bg_red": 89,
  "mahnati_ezik": 0
 }
