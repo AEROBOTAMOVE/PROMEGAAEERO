@@ -1,46 +1,52 @@
 {
- "kogato": "2026-12-08T02:18:50Z",
- "sekundi": 9.36,
+ "kogato": "2026-12-08T02:29:42Z",
+ "sekundi": 0.54,
  "broi": 200,
- "novi_tozi_pyt": 1,
+ "novi_tozi_pyt": 2,
  "iztochnici_ok": [
-  "MarketWatch",
-  "Fed речи",
-  "Mining.com",
   "Fed политика",
   "Fed всички",
+  "Fed речи",
+  "MarketWatch",
   "Investing",
   "Yahoo долар",
   "Yahoo злато",
+  "Mining.com",
   "FT пазари",
-  "CNBC"
+  "CNBC",
+  "Google злато",
+  "Google Fed"
  ],
- "iztochnici_padnali": [
-  {
-   "ime": "Google Fed",
-   "greshka": "HTTPError: HTTP Error 503: Service Unavailable"
-  },
-  {
-   "ime": "Google злато",
-   "greshka": "HTTPError: HTTP Error 503: Service Unavailable"
-  }
- ],
+ "iztochnici_padnali": [],
  "belezhki": [
-  "новини · CNBC · 30 бр. за 0.28с",
-  "новини · FT пазари · 25 бр. за 0.19с",
-  "новини · Fed всички · 12 бр. за 0.05с",
-  "новини · Fed политика · 15 бр. за 0.04с",
-  "новини · Fed речи · 15 бр. за 0.03с",
-  "новини · Google Fed · ПАДНА: HTTPError: HTTP Error 503: Service Unavailable",
-  "новини · Google злато · ПАДНА: HTTPError: HTTP Error 503: Service Unavailable",
-  "новини · Investing · 10 бр. за 0.06с",
-  "новини · MarketWatch · 10 бр. за 0.02с",
-  "новини · Mining.com · 36 бр. за 0.03с",
-  "новини · Yahoo долар · 12 бр. за 0.11с",
-  "новини · Yahoo злато · 17 бр. за 0.11с",
-  "новини · български ред: 107 от 200 · махнати по език: 0"
+  "новини · CNBC · 30 бр. за 0.31с",
+  "новини · FT пазари · 25 бр. за 0.3с",
+  "новини · Fed всички · 12 бр. за 0.07с",
+  "новини · Fed политика · 15 бр. за 0.06с",
+  "новини · Fed речи · 15 бр. за 0.07с",
+  "новини · Google Fed · 40 бр. за 0.41с",
+  "новини · Google злато · 40 бр. за 0.39с",
+  "новини · Investing · 10 бр. за 0.09с",
+  "новини · MarketWatch · 10 бр. за 0.08с",
+  "новини · Mining.com · 36 бр. за 0.23с",
+  "новини · Yahoo долар · 12 бр. за 0.14с",
+  "новини · Yahoo злато · 17 бр. за 0.16с",
+  "новини · български ред: 108 от 200 · махнати по език: 0"
  ],
  "novini": [
+  {
+   "zaglavie": "Lightning Minerals accelerates gold exploration with AI",
+   "vryzka": "https://finance.yahoo.com/video/lightning-minerals-accelerates-gold-exploration-021520883.html?.tsrc=rss",
+   "izvor": "Yahoo Finance",
+   "chas": "2026-12-08T02:15:20Z",
+   "vazhnost": 2,
+   "za": "злато",
+   "emisiya": "Yahoo злато",
+   "chas_ot_iztochnika": true,
+   "duma": "gold",
+   "zashto": "Пряко за златото.",
+   "bg": "Новина от минния бранш (злато)"
+  },
   {
    "zaglavie": "Northern Star rejects Gold Fields’ sweetened $25.9 bln takeover bid",
    "vryzka": "https://finance.yahoo.com/markets/stocks/articles/northern-star-rejects-gold-fields-020538742.html?.tsrc=rss",
@@ -53,6 +59,32 @@
    "duma": "gold",
    "zashto": "Пряко за златото.",
    "bg": null
+  },
+  {
+   "zaglavie": "Gold (XAUUSD), Silver, Platinum Forecasts – Gold Pulls Back As Appetite For Risk Declines",
+   "vryzka": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMDZ5R0pDSkdSMVlsRndEZTk4c2FENlA3MTcxWlpwdnZramhseGx2aFlMdi11emtnU1F6VWFjT0dnSG9zSE9EZEdSZ3lGZzRkSHhBc0QtR2hkbVhkdmhCRHF3djB6TzAwMExPYlZiQzNmY0F5WlZfUTRDNk9vR0ZheXNzNWIyNURNdXV1eTNLSVZZS0pLZmRwQnNDWDlBd2puajBKN05SVm1oYVVsbVFVWFp0VHhNcFpwakIyTy1Ec2xfb1gwRjMyS1pzdDBBaHc?oc=5",
+   "izvor": "FXEmpire",
+   "chas": "2026-12-08T02:04:51Z",
+   "vazhnost": 2,
+   "za": "злато",
+   "emisiya": "Google злато",
+   "chas_ot_iztochnika": true,
+   "duma": "gold",
+   "zashto": "Пряко за златото.",
+   "bg": null
+  },
+  {
+   "zaglavie": "Gold Rate Today in Punjab, 08 Dec 2026 - Live 18K, 22K & 24K Gold Prices",
+   "vryzka": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBZZlNxcUV3Zjd6ZHVkRTBQS0NxWG1yMjhjRm5vZDBCVnV2aXVyQUNoMUo2bUI0aEt3c0pxRjgyQXJoUnJLMWRpcy1JSWtJVFVYcTZsWmpBekVVVDVkbzVQbXBKNlRINTUxOHFfUENsSQ?oc=5",
+   "izvor": "Kotak Neo",
+   "chas": "2026-12-08T01:54:11Z",
+   "vazhnost": 3,
+   "za": "злато",
+   "emisiya": "Google злато",
+   "chas_ot_iztochnika": true,
+   "duma": "rate",
+   "zashto": "Лихвите са прекият съперник на златото: то не носи доход и поевтинява, когато другаде плащат повече.",
+   "bg": "Цената на златото днес"
   },
   {
    "zaglavie": "Gold Price Jumps $398 in 12 Days. Could AI Encryption Fears Push It to $5,000 Next Quarter?",
@@ -209,19 +241,6 @@
    "duma": "gold",
    "zashto": "Пряко за златото.",
    "bg": "Златото поевтинява"
-  },
-  {
-   "zaglavie": "Gold (XAUUSD), Silver, Platinum Forecasts – Gold Pulls Back As Appetite For Risk Declines",
-   "vryzka": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMDZ5R0pDSkdSMVlsRndEZTk4c2FENlA3MTcxWlpwdnZramhseGx2aFlMdi11emtnU1F6VWFjT0dnSG9zSE9EZEdSZ3lGZzRkSHhBc0QtR2hkbVhkdmhCRHF3djB6TzAwMExPYlZiQzNmY0F5WlZfUTRDNk9vR0ZheXNzNWIyNURNdXV1eTNLSVZZS0pLZmRwQnNDWDlBd2puajBKN05SVm1oYVVsbVFVWFp0VHhNcFpwakIyTy1Ec2xfb1gwRjMyS1pzdDBBaHc?oc=5",
-   "izvor": "FXEmpire",
-   "chas": "2026-12-08T00:48:04Z",
-   "vazhnost": 2,
-   "za": "злато",
-   "emisiya": "Google злато",
-   "chas_ot_iztochnika": true,
-   "duma": "gold",
-   "zashto": "Пряко за златото.",
-   "bg": null
   },
   {
    "zaglavie": "Is the AI Boom Fueling the Strong Dollar Now Squeezing Markets?",
@@ -822,6 +841,19 @@
    "bg": "За лихвата на Фед"
   },
   {
+   "zaglavie": "Trump renews pressure on Fed to cut interest rates",
+   "vryzka": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNdkJYbi14a05icE5iVkE0MW90MWZBTTgzTEVsS1Mwc2U1d3ZtRmthMHZFQjNZNWZhcGlBSHVDUl85c1F0WUwzT0FMNUdSbU1FZGxxMVU1R1FXWjhNeTFTY2M5bWYwUzFaOVNfTzdfOEdLVTVuVFNiTFNOcXY3dTZqYnpyVlpoN1dHS0d4R3ozSl9JZkVVUE5iSHp3c25KaW9MUEZmSGVDdzNvUzdvNE9waTVEVE90VlpnWGpQSEhIaEpDcWFtZHRITzlyWGdQQWd6QVppcVBBVkxPRkpN?oc=5",
+   "izvor": "WHP Harrisburg",
+   "chas": "2026-12-07T21:11:50Z",
+   "vazhnost": 3,
+   "za": "лихви",
+   "emisiya": "Google Fed",
+   "chas_ot_iztochnika": true,
+   "duma": "fed",
+   "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
+   "bg": "Тръмп и лихвата на Фед"
+  },
+  {
    "zaglavie": "Nvidia’s stock drops as 10-Q delay raises fresh questions for investors",
    "vryzka": "https://www.marketwatch.com/story/nvidias-stock-drops-as-10-q-delay-raises-fresh-questions-for-investors-8c674d36?mod=mw_rss_topstories",
    "izvor": "MarketWatch",
@@ -833,19 +865,6 @@
    "duma": null,
    "zashto": null,
    "bg": null
-  },
-  {
-   "zaglavie": "Trump renews pressure on Fed to cut interest rates",
-   "vryzka": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQOE9ENC05SUJRQTVSbmFaVkJPV2pPdy1GdkpRdWdtZ044elJEenUtSTlrVTQ0QVRIRktuMHpxXzhhMG5UVU1RYnBSOEZ5My1VRGNFMmtXTktfa1BZMEd0Mjg2S1lmeDVZQVNUS3BTMzY1c1VjYlBENUctNHlQR0dXUzlVMU9XeGJxcmZGVDVLc19PMHVYbVQ4VnFvdTJZOFY5N2hscl9jdklwbVk5X0RYZTd0bFUzOFBkMjdtdk5QNWVUdVRRUGRiMnFhSW8yV24yWTZXaA?oc=5",
-   "izvor": "KOKI FOX 23",
-   "chas": "2026-12-07T21:10:31Z",
-   "vazhnost": 3,
-   "za": "лихви",
-   "emisiya": "Google Fed",
-   "chas_ot_iztochnika": true,
-   "duma": "fed",
-   "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
-   "bg": "Тръмп и лихвата на Фед"
   },
   {
    "zaglavie": "Gold Price Today on December 07, 2026",
@@ -1069,19 +1088,6 @@
    "bg": null
   },
   {
-   "zaglavie": "Poland outbuys China for gold in 2026 as Russia and Turkey sell",
-   "vryzka": "https://www.intellinews.com/poland-outbuys-china-for-gold-in-2026-as-russia-and-turkey-sell/?.tsrc=rss",
-   "izvor": "Yahoo Finance",
-   "chas": "2026-12-07T19:36:34Z",
-   "vazhnost": 2,
-   "za": "злато",
-   "emisiya": "Yahoo злато",
-   "chas_ot_iztochnika": true,
-   "duma": "gold",
-   "zashto": "Пряко за златото.",
-   "bg": null
-  },
-  {
    "zaglavie": "Romania’s FX reserves climb to €61bn on borrowed money as €2.9bn debt bill falls due",
    "vryzka": "https://www.intellinews.com/romanias-fx-reserves-climb-to-e61bn-on-borrowed-money-as-e2-9bn-debt-bill-falls-due/?.tsrc=rss",
    "izvor": "Yahoo Finance",
@@ -1092,6 +1098,19 @@
    "chas_ot_iztochnika": true,
    "duma": null,
    "zashto": null,
+   "bg": null
+  },
+  {
+   "zaglavie": "Poland outbuys China for gold in 2026 as Russia and Turkey sell",
+   "vryzka": "https://www.intellinews.com/poland-outbuys-china-for-gold-in-2026-as-russia-and-turkey-sell/?.tsrc=rss",
+   "izvor": "Yahoo Finance",
+   "chas": "2026-12-07T19:36:34Z",
+   "vazhnost": 2,
+   "za": "злато",
+   "emisiya": "Yahoo злато",
+   "chas_ot_iztochnika": true,
+   "duma": "gold",
+   "zashto": "Пряко за златото.",
    "bg": null
   },
   {
@@ -2460,32 +2479,6 @@
    "bg": null
   },
   {
-   "zaglavie": "Citigroup's wealthy clients borrow against gold bars for cash as cyber fears increase - report",
-   "vryzka": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOU25tRHBKZFk1VThhWXhjdTNvLTA3WUF2NWdvWDIwQjdrWWQ2bElCd09TSFJ1V3l6VUVVZG1UVUV1VVJOeFBUcFhJRHB4dzBnWmdYcTRJZ09jV2VlVHZaTlI2TjU4eHIzSl9PVExhVG9Kamp5dE4wQ1U1ZGN0MTlLWGdjdkwtV0VsdTVKak93WFNPckNKTlJ6T21KcmxzdlpfMnp0SUo5dGR1Z1dLZHFERXM5LUhEMzN3NW1ac1dKOVR3ZWo2WmgxQkY5ZDYtcUtHMmM4aDhTelJlNUlyUkpmYWx3ZEhEaHdISGxF?oc=5",
-   "izvor": "TradingView",
-   "chas": "2026-12-07T14:12:59Z",
-   "vazhnost": 2,
-   "za": "злато",
-   "emisiya": "Google злато",
-   "chas_ot_iztochnika": true,
-   "duma": "gold",
-   "zashto": "Пряко за златото.",
-   "bg": null
-  },
-  {
-   "zaglavie": "Silver Falls More Than Gold Ahead of the Fed Meeting",
-   "vryzka": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdTJaa3BUNWo3OTBYSGw5YVA1T3psTDlFUF95SmpNb3dNMVRRcTJ6dU05Z0xnUi1PQk4ySnF1cE9sUHEyck9feWpONEdOdUI4WlF4TGExclU3SUdSYTZLbmZDZHR2R3huVlpoazhoakZTWjFkYXd2ZzBDbk9WeFlLejBna1Zkc2RsOUpvRXUxX2xVSThKd0ttaWNWUkttZw?oc=5",
-   "izvor": "GoldSilver",
-   "chas": "2026-12-07T14:11:36Z",
-   "vazhnost": 3,
-   "za": "злато",
-   "emisiya": "Google злато",
-   "chas_ot_iztochnika": true,
-   "duma": "fed",
-   "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
-   "bg": "Среброто поевтинява преди решението на Фед за лихвата"
-  },
-  {
    "zaglavie": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
    "vryzka": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
    "izvor": "Fed",
@@ -2642,6 +2635,6 @@
    "bg": "Реч на член на Фед (Barr)"
   }
  ],
- "s_bg_red": 107,
+ "s_bg_red": 108,
  "mahnati_ezik": 0
 }

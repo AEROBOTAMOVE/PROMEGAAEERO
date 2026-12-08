@@ -1,46 +1,59 @@
 {
- "kogato": "2026-12-08T02:07:51Z",
+ "kogato": "2026-12-08T02:18:50Z",
  "sekundi": 9.36,
  "broi": 200,
- "novi_tozi_pyt": 0,
+ "novi_tozi_pyt": 1,
  "iztochnici_ok": [
   "MarketWatch",
+  "Fed речи",
+  "Mining.com",
   "Fed политика",
   "Fed всички",
-  "Mining.com",
-  "Fed речи",
   "Investing",
-  "Yahoo злато",
-  "CNBC",
   "Yahoo долар",
-  "FT пазари"
+  "Yahoo злато",
+  "FT пазари",
+  "CNBC"
  ],
  "iztochnici_padnali": [
   {
-   "ime": "Google злато",
+   "ime": "Google Fed",
    "greshka": "HTTPError: HTTP Error 503: Service Unavailable"
   },
   {
-   "ime": "Google Fed",
+   "ime": "Google злато",
    "greshka": "HTTPError: HTTP Error 503: Service Unavailable"
   }
  ],
  "belezhki": [
-  "новини · CNBC · 30 бр. за 0.11с",
-  "новини · FT пазари · 25 бр. за 0.2с",
-  "новини · Fed всички · 12 бр. за 0.04с",
-  "новини · Fed политика · 15 бр. за 0.03с",
-  "новини · Fed речи · 15 бр. за 0.05с",
+  "новини · CNBC · 30 бр. за 0.28с",
+  "новини · FT пазари · 25 бр. за 0.19с",
+  "новини · Fed всички · 12 бр. за 0.05с",
+  "новини · Fed политика · 15 бр. за 0.04с",
+  "новини · Fed речи · 15 бр. за 0.03с",
   "новини · Google Fed · ПАДНА: HTTPError: HTTP Error 503: Service Unavailable",
   "новини · Google злато · ПАДНА: HTTPError: HTTP Error 503: Service Unavailable",
   "новини · Investing · 10 бр. за 0.06с",
   "новини · MarketWatch · 10 бр. за 0.02с",
-  "новини · Mining.com · 36 бр. за 0.04с",
-  "новини · Yahoo долар · 12 бр. за 0.15с",
-  "новини · Yahoo злато · 17 бр. за 0.12с",
-  "новини · български ред: 108 от 200 · махнати по език: 0"
+  "новини · Mining.com · 36 бр. за 0.03с",
+  "новини · Yahoo долар · 12 бр. за 0.11с",
+  "новини · Yahoo злато · 17 бр. за 0.11с",
+  "новини · български ред: 107 от 200 · махнати по език: 0"
  ],
  "novini": [
+  {
+   "zaglavie": "Northern Star rejects Gold Fields’ sweetened $25.9 bln takeover bid",
+   "vryzka": "https://finance.yahoo.com/markets/stocks/articles/northern-star-rejects-gold-fields-020538742.html?.tsrc=rss",
+   "izvor": "Yahoo Finance",
+   "chas": "2026-12-08T02:05:38Z",
+   "vazhnost": 2,
+   "za": "злато",
+   "emisiya": "Yahoo злато",
+   "chas_ot_iztochnika": true,
+   "duma": "gold",
+   "zashto": "Пряко за златото.",
+   "bg": null
+  },
   {
    "zaglavie": "Gold Price Jumps $398 in 12 Days. Could AI Encryption Fears Push It to $5,000 Next Quarter?",
    "vryzka": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZ084WGFnYzcweHZGYkNHY3N0MUJERFR1M2FYeWhPeU1KY0cxRWE2dXJEUDBaNWxNOU1LbEE0M1FJREMwWUczdUZxR09BN1FxSHF3NThDUXZKdXVqRUozRm90c3EzMEN6OWM3NGRFQ1A3REN6Q1hnNTdyOWtOdjE5RHlVaGVWUmtnQ3RITUk4OUxldnUzY3VnNXlEX3pSM21nNmMxMEE3bTVzczIwZUxYNmFiS1B3d2JCRmVOdUJubTZMTFVfWHpPbjB0ekoyQVg4R1k4?oc=5",
@@ -87,7 +100,7 @@
    "chas": "2026-12-08T01:34:18Z",
    "vazhnost": 3,
    "za": "злато",
-   "emisiya": "Yahoo злато",
+   "emisiya": "Yahoo долар",
    "chas_ot_iztochnika": true,
    "duma": "fed",
    "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
@@ -2473,19 +2486,6 @@
    "bg": "Среброто поевтинява преди решението на Фед за лихвата"
   },
   {
-   "zaglavie": "Fed on the Hot Seat With Likely Interest Rate Hike | National News | U.S. News",
-   "vryzka": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNjhKMmlpdGRzQnJtd0tWV1FXVjRzaFBodnQtNF9VMU5pWWNKNUxacG9QVEhCN2Z0ZFlaYUNXMHpWYXFjVWVwX1FTWWYwVVJaZUtna3dQR3RjM0RZcm9NZ29CcnpZMWpTZ0JJeUZDUlRyVXo1dS1lckpXWWdURC1NQm9rN1BLZHhsRnNWRWREcEJhY2ZRQlhoRk5URVFCX3ZiX1FGT0ZCaGY0enNGYlhwcDFB?oc=5",
-   "izvor": "U.S. News & World Report",
-   "chas": "2026-12-07T14:09:00Z",
-   "vazhnost": 3,
-   "za": "лихви",
-   "emisiya": "Google Fed",
-   "chas_ot_iztochnika": true,
-   "duma": "fed",
-   "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
-   "bg": "Очаквания за по-висока лихва от Фед"
-  },
-  {
    "zaglavie": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
    "vryzka": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
    "izvor": "Fed",
@@ -2642,6 +2642,6 @@
    "bg": "Реч на член на Фед (Barr)"
   }
  ],
- "s_bg_red": 108,
+ "s_bg_red": 107,
  "mahnati_ezik": 0
 }
