@@ -1,46 +1,65 @@
 {
- "kogato": "2026-12-08T04:49:11Z",
- "sekundi": 9.58,
+ "kogato": "2026-12-08T04:59:47Z",
+ "sekundi": 0.55,
  "broi": 200,
- "novi_tozi_pyt": 0,
+ "novi_tozi_pyt": 3,
  "iztochnici_ok": [
-  "MarketWatch",
-  "Fed политика",
-  "Fed речи",
   "Fed всички",
-  "Mining.com",
+  "Fed речи",
+  "Fed политика",
+  "MarketWatch",
   "Investing",
-  "Yahoo злато",
+  "Mining.com",
   "CNBC",
+  "FT пазари",
+  "Google злато",
   "Yahoo долар",
-  "FT пазари"
+  "Yahoo злато",
+  "Google Fed"
  ],
- "iztochnici_padnali": [
-  {
-   "ime": "Google злато",
-   "greshka": "HTTPError: HTTP Error 503: Service Unavailable"
-  },
-  {
-   "ime": "Google Fed",
-   "greshka": "HTTPError: HTTP Error 503: Service Unavailable"
-  }
- ],
+ "iztochnici_padnali": [],
  "belezhki": [
-  "новини · CNBC · 30 бр. за 0.11с",
-  "новини · FT пазари · 25 бр. за 0.21с",
-  "новини · Fed всички · 12 бр. за 0.05с",
-  "новини · Fed политика · 15 бр. за 0.04с",
-  "новини · Fed речи · 15 бр. за 0.04с",
-  "новини · Google Fed · ПАДНА: HTTPError: HTTP Error 503: Service Unavailable",
-  "новини · Google злато · ПАДНА: HTTPError: HTTP Error 503: Service Unavailable",
-  "новини · Investing · 10 бр. за 0.06с",
-  "новини · MarketWatch · 10 бр. за 0.01с",
-  "новини · Mining.com · 36 бр. за 0.04с",
-  "новини · Yahoo долар · 11 бр. за 0.12с",
-  "новини · Yahoo злато · 16 бр. за 0.11с",
-  "новини · български ред: 110 от 200 · махнати по език: 0"
+  "новини · CNBC · 30 бр. за 0.29с",
+  "новини · FT пазари · 25 бр. за 0.34с",
+  "новини · Fed всички · 12 бр. за 0.11с",
+  "новини · Fed политика · 15 бр. за 0.15с",
+  "новини · Fed речи · 15 бр. за 0.14с",
+  "новини · Google Fed · 40 бр. за 0.41с",
+  "новини · Google злато · 40 бр. за 0.44с",
+  "новини · Investing · 10 бр. за 0.16с",
+  "новини · MarketWatch · 10 бр. за 0.15с",
+  "новини · Mining.com · 36 бр. за 0.22с",
+  "новини · Yahoo долар · 11 бр. за 0.49с",
+  "новини · Yahoo злато · 16 бр. за 0.5с",
+  "новини · български ред: 109 от 200 · махнати по език: 0"
  ],
  "novini": [
+  {
+   "zaglavie": "Gold Price Jumps $398 in 12 Days. Could AI Encryption Fears Push It to $5,000 Next Quarter?",
+   "vryzka": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZ084WGFnYzcweHZGYkNHY3N0MUJERFR1M2FYeWhPeU1KY0cxRWE2dXJEUDBaNWxNOU1LbEE0M1FJREMwWUczdUZxR09BN1FxSHF3NThDUXZKdXVqRUozRm90c3EzMEN6OWM3NGRFQ1A3REN6Q1hnNTdyOWtOdjE5RHlVaGVWUmtnQ3RITUk4OUxldnUzY3VnNXlEX3pSM21nNmMxMEE3bTVzczIwZUxYNmFiS1B3d2JCRmVOdUJubTZMTFVfWHpPbjB0ekoyQVg4R1k4?oc=5",
+   "izvor": "FXEmpire",
+   "chas": "2026-12-08T04:55:07Z",
+   "vazhnost": 2,
+   "za": "злато",
+   "emisiya": "Google злато",
+   "chas_ot_iztochnika": true,
+   "duma": "gold",
+   "zashto": "Пряко за златото.",
+   "bg": "Златото поскъпва"
+  },
+  {
+   "zaglavie": "China overtakes France and Italy in gold reserves",
+   "vryzka": "https://www.intellinews.com/china-overtakes-france-and-italy-in-gold-reserves/?.tsrc=rss",
+   "izvor": "Yahoo Finance",
+   "chas": "2026-12-08T04:51:18Z",
+   "vazhnost": 2,
+   "za": "злато",
+   "emisiya": "Yahoo злато",
+   "chas_ot_iztochnika": true,
+   "duma": "gold",
+   "zashto": "Пряко за златото.",
+   "bg": null
+  },
   {
    "zaglavie": "Gold price in India: Rates on December 8",
    "vryzka": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcVBXNko0UkNBZkVYWmRNYmt5a185cGVfdURNeWlnN05CdkZtZlZxMklFTFNaTVBuZ1kxM29FUUtpc09mZjIyTExreHY0UG1rQkc0VnZXNmxya2ZRZmFBRXlMamdTYkRmdVVRazYyRWdBcWFBZGswNGNEcE5qMmlzQnZ5SHMtMThIeHU1cHlEWFhaNWh3VlUwajlGLTJlZkFzS2V1MmJ3?oc=5",
@@ -68,6 +87,32 @@
    "bg": null
   },
   {
+   "zaglavie": "Trump Administration Shines a Light on an ‘Intriguing’ Fed-Treasury Idea",
+   "vryzka": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPOVlVajRPZXByMlQzUnZ1RlRZNVk1enJVNG9YOWt0RHlMZ1RFSDdiT1M0VEMxRkl1bzZDV0VvOXpfaDBHcWZ0STJld1lLT1ZTbHR6eUhQVlIwTHJtWXg2ODZwU2VQOHl3ODVZWVE1NE5UT3hhN2VPMmplREo1eVdNWm43LWNjRlFxMnZQeDJ0OHdGd044Z2I1X3Vta3RJTTNIcmZOeVQyTW1HYkVSUHZjUnJrYnJDQ0xrZUVUdTJtVXBYZw?oc=5",
+   "izvor": "Bloomberg.com",
+   "chas": "2026-12-08T04:31:29Z",
+   "vazhnost": 3,
+   "za": "лихви",
+   "emisiya": "Google Fed",
+   "chas_ot_iztochnika": true,
+   "duma": "fed",
+   "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
+   "bg": null
+  },
+  {
+   "zaglavie": "Gold loan boom meets price plunge",
+   "vryzka": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNd2FNU0F5WG1BaDBGMnZfcTRTVEtyRkQxSWYwMXV4bnBWYWYtWExfNk94ejRVcjJsYnFTV2xfYUt5RG95MGpCTDFiM2R4UVVzWXRZbVN6MHZITXJTaHEyMTZjSGhDdFlkX1BKb2J5REdZekgwVFpmdmxKZFl2OEZEOUp3YjdUY2xtNm51aC01WG40SmdRNkxjRy1LSnNxb1JvYnVickVn?oc=5",
+   "izvor": "TradingView",
+   "chas": "2026-12-08T04:30:00Z",
+   "vazhnost": 2,
+   "za": "злато",
+   "emisiya": "Google злато",
+   "chas_ot_iztochnika": true,
+   "duma": "gold",
+   "zashto": "Пряко за златото.",
+   "bg": null
+  },
+  {
    "zaglavie": "Gold Price Forecast: US Jobs Data and Fed Rate Outlook",
    "vryzka": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbjZFX2ZMOG56VlNiUVkyZC1DYTA1ZnR5QzJZTGw3Uk51X21wRjMxUnhmMXYzM1A2UHNoV3g0QWtkYXhfSGJyZUpEa0VQeUFPVFQwU01NcnVNbnlGOXFkd2FMai1PcFJBRV85cUdkN19RbER4eHMyYTlqR0VCUExVdG1wV3ZhdXRpQ0JxWW5KN19mM2JiTFJ0bno3WWw5c2JD?oc=5",
    "izvor": "www.equiti.com",
@@ -79,6 +124,19 @@
    "duma": "fed",
    "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
    "bg": "Анализ и прогноза за златото"
+  },
+  {
+   "zaglavie": "Aussie dollar near one-year low after RBA hold, Fed looms",
+   "vryzka": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONjdNV25jVGVlRlBVeWwxVnNwN2dsdGU0WENZRHBYTmpPMl9ueUtKUC1Ob0xKaTNDemlzYW9RRnJ6cEI0YlFJMUp4TGZWS3ZBTHoxMVktaEVmcDhKWXE4TzFrY3lZZExqenJac09mYmtsUjcxeDhWeF96Umtaekppdl9adnl3S0dXT1M4eHJzNHJiay1iT3E5VjJhUk1obV9Ja2NVajZGNDc?oc=5",
+   "izvor": "Reuters",
+   "chas": "2026-12-08T04:21:51Z",
+   "vazhnost": 3,
+   "za": "долар",
+   "emisiya": "Google Fed",
+   "chas_ot_iztochnika": true,
+   "duma": "fed",
+   "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
+   "bg": "Австралийският долар и Фед"
   },
   {
    "zaglavie": "China's Central Bank Hikes Gold Reserves for 25th Straight Month",
@@ -105,19 +163,6 @@
    "duma": "gold",
    "zashto": "Пряко за златото.",
    "bg": "Новина от минния бранш (злато)"
-  },
-  {
-   "zaglavie": "Gold Price Jumps $398 in 12 Days. Could AI Encryption Fears Push It to $5,000 Next Quarter?",
-   "vryzka": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZ084WGFnYzcweHZGYkNHY3N0MUJERFR1M2FYeWhPeU1KY0cxRWE2dXJEUDBaNWxNOU1LbEE0M1FJREMwWUczdUZxR09BN1FxSHF3NThDUXZKdXVqRUozRm90c3EzMEN6OWM3NGRFQ1A3REN6Q1hnNTdyOWtOdjE5RHlVaGVWUmtnQ3RITUk4OUxldnUzY3VnNXlEX3pSM21nNmMxMEE3bTVzczIwZUxYNmFiS1B3d2JCRmVOdUJubTZMTFVfWHpPbjB0ekoyQVg4R1k4?oc=5",
-   "izvor": "FXEmpire",
-   "chas": "2026-12-08T04:00:48Z",
-   "vazhnost": 2,
-   "za": "злато",
-   "emisiya": "Google злато",
-   "chas_ot_iztochnika": true,
-   "duma": "gold",
-   "zashto": "Пряко за златото.",
-   "bg": "Златото поскъпва"
   },
   {
    "zaglavie": "Gold, silver prices today, 8 December: Check retail rates of 24K, 22K gold, 999 silver in Delhi, Mumbai and Kolkata",
@@ -321,7 +366,7 @@
    "chas": "2026-12-08T01:34:18Z",
    "vazhnost": 3,
    "za": "злато",
-   "emisiya": "Yahoo злато",
+   "emisiya": "Yahoo долар",
    "chas_ot_iztochnika": true,
    "duma": "fed",
    "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
@@ -377,19 +422,6 @@
    "chas_ot_iztochnika": true,
    "duma": "gold",
    "zashto": "Пряко за златото.",
-   "bg": null
-  },
-  {
-   "zaglavie": "Trump Administration Shines a Light on an ‘Intriguing’ Fed-Treasury Idea",
-   "vryzka": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPOVlVajRPZXByMlQzUnZ1RlRZNVk1enJVNG9YOWt0RHlMZ1RFSDdiT1M0VEMxRkl1bzZDV0VvOXpfaDBHcWZ0STJld1lLT1ZTbHR6eUhQVlIwTHJtWXg2ODZwU2VQOHl3ODVZWVE1NE5UT3hhN2VPMmplREo1eVdNWm43LWNjRlFxMnZQeDJ0OHdGd044Z2I1X3Vta3RJTTNIcmZOeVQyTW1HYkVSUHZjUnJrYnJDQ0xrZUVUdTJtVXBYZw?oc=5",
-   "izvor": "Bloomberg.com",
-   "chas": "2026-12-08T00:57:22Z",
-   "vazhnost": 3,
-   "za": "лихви",
-   "emisiya": "Google Fed",
-   "chas_ot_iztochnika": true,
-   "duma": "fed",
-   "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
    "bg": null
   },
   {
@@ -2447,45 +2479,6 @@
    "bg": null
   },
   {
-   "zaglavie": "UBS Adjusts Kinross Gold Price Target to $26 From $28, Maintains Buy Rating",
-   "vryzka": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOV3g1eHBUQjRPN3UteEhRYThXcFlQM1JiMGJDQ2ZMamhhRnJqT3ItQWZOeEtDMUk2MmlLY2t3OXRydWJwbkNSa1NFQy1GeTNucXNVUVRKWHNwUDA1ZEUyRFpKcElEVUR0Z01CVUlWc0FGd3Q0T3BoWF9oR1l4VTEycVdUS1ZTNXFZczhLT1JZVmxCOFo0dzVVWjhzS0l6bzI0eFVmcVgwRXZ6WU02LXRRZWEtbHNFTXJrWEZBc2xIOVh4UFk?oc=5",
-   "izvor": "www.marketscreener.com",
-   "chas": "2026-12-07T14:52:55Z",
-   "vazhnost": 2,
-   "za": "злато",
-   "emisiya": "Google злато",
-   "chas_ot_iztochnika": true,
-   "duma": "gold",
-   "zashto": "Пряко за златото.",
-   "bg": null
-  },
-  {
-   "zaglavie": "Suze Orman Expects a Quarter-Point Fed Rate Hike but Still Sees Stocks Rising in 2027",
-   "vryzka": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQdUZJUVlyODNBSU53ZWFaQXNMTkF3VW1qNE9WTDNpM29iOVVVRDdueGM3NEJLRmFyMEV3MEZlUENVY0hJVVR0Qlc1eUJ6bVBBRF8xYUUwbW5zUjhmbUdtdXBtRFVPYnkwbmZoeVJlQ0pxVFI3YThxME5HT3pya1d6LWJ3TEl0N3hjM3Nzak1BY0pUWW9GWlg1UUgzM2o0RFlMdDMybkdiTEllZnRPR094TmhmcWNHazlEZ091ZGVSOVE2T1BvNllOZg?oc=5",
-   "izvor": "24/7 Wall St.",
-   "chas": "2026-12-07T14:47:00Z",
-   "vazhnost": 3,
-   "za": "лихви",
-   "emisiya": "Google Fed",
-   "chas_ot_iztochnika": true,
-   "duma": "fed",
-   "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
-   "bg": "Очаквания за по-висока лихва от Фед"
-  },
-  {
-   "zaglavie": "Trump slams Fed for housing slump as rate hike looms",
-   "vryzka": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVGhsNVp1R2FkU0VFZnNuYk1QNTJfWmNJdW9nZFFpQm02VlNXcTVCQ2xEODdTVk05WHlGbXZJYzRpdXZ0UUlkSktCQzltd1IzMmZ5OGxwNk1aVGc1Sml6bVJIakRDbUVkTHFHVjYtUmk1dldiNk40TkR3OHdvYWZCcWNpVmQ2ajM1NXlzTC1LS2tsdkJNNUNmZHQ1R2d5SUdqUzN2MEprbFg0WnNsQVJBZmRKdW9TY0NNMUg0?oc=5",
-   "izvor": "Mortgage Professional America",
-   "chas": "2026-12-07T14:46:54Z",
-   "vazhnost": 3,
-   "za": "лихви",
-   "emisiya": "Google Fed",
-   "chas_ot_iztochnika": true,
-   "duma": "fed",
-   "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
-   "bg": "Тръмп и лихвата на Фед"
-  },
-  {
    "zaglavie": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
    "vryzka": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
    "izvor": "Fed",
@@ -2544,10 +2537,10 @@
    "chas": "2026-11-24T19:00:00Z",
    "vazhnost": 3,
    "za": "лихви",
-   "emisiya": "Fed политика",
+   "emisiya": "Fed всички",
    "chas_ot_iztochnika": true,
    "duma": "rate",
-   "zashto": "Решение или изявление на Фед за паричната политика — най-силният лост върху златото.",
+   "zashto": "Съобщение на Фед — лихвите и парите в САЩ стигат до златото.",
    "bg": "Протокол на Фед за сконтовия процент (лихвата по заемите за банките)"
   },
   {
@@ -2622,10 +2615,10 @@
    "chas": "2026-11-18T19:00:00Z",
    "vazhnost": 3,
    "za": "лихви",
-   "emisiya": "Fed политика",
+   "emisiya": "Fed всички",
    "chas_ot_iztochnika": true,
    "duma": "fed",
-   "zashto": "Решение или изявление на Фед за паричната политика — най-силният лост върху златото.",
+   "zashto": "Съобщение на Фед — лихвите и парите в САЩ стигат до златото.",
    "bg": "Протоколът от заседанието на Фед за лихвата (FOMC)"
   },
   {
@@ -2642,6 +2635,6 @@
    "bg": "Реч на член на Фед (Barr)"
   }
  ],
- "s_bg_red": 110,
+ "s_bg_red": 109,
  "mahnati_ezik": 0
 }
