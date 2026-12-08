@@ -1,37 +1,44 @@
 {
- "kogato": "2026-12-08T15:42:53Z",
- "sekundi": 0.76,
+ "kogato": "2026-12-08T15:53:09Z",
+ "sekundi": 8.97,
  "broi": 200,
- "novi_tozi_pyt": 5,
+ "novi_tozi_pyt": 1,
  "iztochnici_ok": [
+  "Fed речи",
   "MarketWatch",
   "Fed политика",
   "Fed всички",
-  "Fed речи",
-  "Investing",
   "Yahoo злато",
-  "Yahoo долар",
-  "CNBC",
   "Mining.com",
+  "Investing",
+  "Yahoo долар",
   "FT пазари",
-  "Google злато",
-  "Google Fed"
+  "CNBC"
  ],
- "iztochnici_padnali": [],
+ "iztochnici_padnali": [
+  {
+   "ime": "Google злато",
+   "greshka": "HTTPError: HTTP Error 503: Service Unavailable"
+  },
+  {
+   "ime": "Google Fed",
+   "greshka": "HTTPError: HTTP Error 503: Service Unavailable"
+  }
+ ],
  "belezhki": [
-  "новини · CNBC · 30 бр. за 0.28с",
-  "новини · FT пазари · 25 бр. за 0.34с",
-  "новини · Fed всички · 12 бр. за 0.16с",
-  "новини · Fed политика · 15 бр. за 0.15с",
-  "новини · Fed речи · 15 бр. за 0.16с",
-  "новини · Google Fed · 40 бр. за 0.56с",
-  "новини · Google злато · 40 бр. за 0.6с",
-  "новини · Investing · 10 бр. за 0.18с",
-  "новини · MarketWatch · 10 бр. за 0.12с",
-  "новини · Mining.com · 36 бр. за 0.3с",
-  "новини · Yahoo долар · 14 бр. за 0.23с",
-  "новини · Yahoo злато · 20 бр. за 0.2с",
-  "новини · български ред: 96 от 200 · махнати по език: 1"
+  "новини · CNBC · 30 бр. за 0.43с",
+  "новини · FT пазари · 25 бр. за 0.33с",
+  "новини · Fed всички · 12 бр. за 0.05с",
+  "новини · Fed политика · 15 бр. за 0.05с",
+  "новини · Fed речи · 15 бр. за 0.05с",
+  "новини · Google Fed · ПАДНА: HTTPError: HTTP Error 503: Service Unavailable",
+  "новини · Google злато · ПАДНА: HTTPError: HTTP Error 503: Service Unavailable",
+  "новини · Investing · 10 бр. за 0.11с",
+  "новини · MarketWatch · 10 бр. за 0.05с",
+  "новини · Mining.com · 36 бр. за 0.11с",
+  "новини · Yahoo долар · 14 бр. за 0.13с",
+  "новини · Yahoo злато · 19 бр. за 0.12с",
+  "новини · български ред: 96 от 200 · махнати по език: 0"
  ],
  "novini": [
   {
@@ -193,6 +200,19 @@
   {
    "zaglavie": "A growing share of retirees say they saved far too little — and rising costs are hitting hard",
    "vryzka": "https://www.marketwatch.com/story/standard-of-living-drops-in-retirement-as-emergency-savings-lag-and-costs-climb-a45e37da?mod=mw_rss_topstories",
+   "izvor": "MarketWatch",
+   "chas": "2026-12-08T15:00:00Z",
+   "vazhnost": 1,
+   "za": "общо",
+   "emisiya": "MarketWatch",
+   "chas_ot_iztochnika": true,
+   "duma": null,
+   "zashto": null,
+   "bg": null
+  },
+  {
+   "zaglavie": "I’m 70, on Social Security and working, but it isn’t enough. What now?",
+   "vryzka": "https://www.marketwatch.com/story/im-70-on-social-security-and-working-some-but-it-isnt-enough-what-now-e49c2074?mod=mw_rss_topstories",
    "izvor": "MarketWatch",
    "chas": "2026-12-08T15:00:00Z",
    "vazhnost": 1,
@@ -2466,19 +2486,6 @@
    "bg": "Златото преди решението на Фед за лихвата"
   },
   {
-   "zaglavie": "News by CNBC TV18 on TradingView, 2026-12-08 — cnbctv:6df48f289094b:0",
-   "vryzka": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9DY1l2N28wU3NpNUxmRUtBSVdHd014M19MeUwyZGdHeU9OaXFYZ1pOSi1UN0J4OG9teDdRVzB5QTNPMlplNmR0dkhIQkxSYnF5Nk9EeWdiTjR4QUpHWWwxaldwcjRlVEE?oc=5",
-   "izvor": "TradingView",
-   "chas": "2026-12-08T07:24:00Z",
-   "vazhnost": 1,
-   "za": "злато",
-   "emisiya": "Google злато",
-   "chas_ot_iztochnika": true,
-   "duma": null,
-   "zashto": null,
-   "bg": null
-  },
-  {
    "zaglavie": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
    "vryzka": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
    "izvor": "Fed",
@@ -2636,5 +2643,5 @@
   }
  ],
  "s_bg_red": 96,
- "mahnati_ezik": 1
+ "mahnati_ezik": 0
 }
