@@ -1,36 +1,43 @@
 {
- "kogato": "2026-12-08T04:38:10Z",
- "sekundi": 0.76,
+ "kogato": "2026-12-08T04:49:11Z",
+ "sekundi": 9.58,
  "broi": 200,
- "novi_tozi_pyt": 2,
+ "novi_tozi_pyt": 0,
  "iztochnici_ok": [
   "MarketWatch",
   "Fed политика",
-  "Fed всички",
-  "Investing",
   "Fed речи",
+  "Fed всички",
   "Mining.com",
+  "Investing",
+  "Yahoo злато",
   "CNBC",
-  "FT пазари",
-  "Google злато",
-  "Google Fed",
   "Yahoo долар",
-  "Yahoo злато"
+  "FT пазари"
  ],
- "iztochnici_padnali": [],
+ "iztochnici_padnali": [
+  {
+   "ime": "Google злато",
+   "greshka": "HTTPError: HTTP Error 503: Service Unavailable"
+  },
+  {
+   "ime": "Google Fed",
+   "greshka": "HTTPError: HTTP Error 503: Service Unavailable"
+  }
+ ],
  "belezhki": [
-  "новини · CNBC · 30 бр. за 0.24с",
-  "новини · FT пазари · 25 бр. за 0.36с",
-  "новини · Fed всички · 12 бр. за 0.1с",
-  "новини · Fed политика · 15 бр. за 0.09с",
-  "новини · Fed речи · 15 бр. за 0.12с",
-  "новини · Google Fed · 40 бр. за 0.38с",
-  "новини · Google злато · 40 бр. за 0.37с",
-  "новини · Investing · 10 бр. за 0.11с",
-  "новини · MarketWatch · 10 бр. за 0.08с",
-  "новини · Mining.com · 36 бр. за 0.24с",
-  "новини · Yahoo долар · 11 бр. за 0.7с",
-  "новини · Yahoo злато · 16 бр. за 0.72с",
+  "новини · CNBC · 30 бр. за 0.11с",
+  "новини · FT пазари · 25 бр. за 0.21с",
+  "новини · Fed всички · 12 бр. за 0.05с",
+  "новини · Fed политика · 15 бр. за 0.04с",
+  "новини · Fed речи · 15 бр. за 0.04с",
+  "новини · Google Fed · ПАДНА: HTTPError: HTTP Error 503: Service Unavailable",
+  "новини · Google злато · ПАДНА: HTTPError: HTTP Error 503: Service Unavailable",
+  "новини · Investing · 10 бр. за 0.06с",
+  "новини · MarketWatch · 10 бр. за 0.01с",
+  "новини · Mining.com · 36 бр. за 0.04с",
+  "новини · Yahoo долар · 11 бр. за 0.12с",
+  "новини · Yahoo злато · 16 бр. за 0.11с",
   "новини · български ред: 110 от 200 · махнати по език: 0"
  ],
  "novini": [
@@ -314,7 +321,7 @@
    "chas": "2026-12-08T01:34:18Z",
    "vazhnost": 3,
    "za": "злато",
-   "emisiya": "Yahoo долар",
+   "emisiya": "Yahoo злато",
    "chas_ot_iztochnika": true,
    "duma": "fed",
    "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
