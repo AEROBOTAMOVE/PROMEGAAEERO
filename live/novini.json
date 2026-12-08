@@ -1,43 +1,43 @@
 {
- "kogato": "2026-12-08T21:03:31Z",
- "sekundi": 9.9,
+ "kogato": "2026-12-08T21:13:44Z",
+ "sekundi": 8.55,
  "broi": 200,
  "novi_tozi_pyt": 1,
  "iztochnici_ok": [
   "MarketWatch",
-  "Fed речи",
-  "Fed всички",
   "Mining.com",
+  "Fed речи",
   "Fed политика",
   "Investing",
+  "Fed всички",
   "Yahoo злато",
   "Yahoo долар",
-  "CNBC",
-  "FT пазари"
+  "FT пазари",
+  "CNBC"
  ],
  "iztochnici_padnali": [
   {
-   "ime": "Google злато",
+   "ime": "Google Fed",
    "greshka": "HTTPError: HTTP Error 503: Service Unavailable"
   },
   {
-   "ime": "Google Fed",
+   "ime": "Google злато",
    "greshka": "HTTPError: HTTP Error 503: Service Unavailable"
   }
  ],
  "belezhki": [
-  "новини · CNBC · 30 бр. за 0.12с",
-  "новини · FT пазари · 25 бр. за 0.24с",
-  "новини · Fed всички · 12 бр. за 0.04с",
+  "новини · CNBC · 30 бр. за 0.24с",
+  "новини · FT пазари · 25 бр. за 0.22с",
+  "новини · Fed всички · 12 бр. за 0.08с",
   "новини · Fed политика · 15 бр. за 0.05с",
-  "новини · Fed речи · 15 бр. за 0.03с",
+  "новини · Fed речи · 15 бр. за 0.04с",
   "новини · Google Fed · ПАДНА: HTTPError: HTTP Error 503: Service Unavailable",
   "новини · Google злато · ПАДНА: HTTPError: HTTP Error 503: Service Unavailable",
   "новини · Investing · 10 бр. за 0.06с",
   "новини · MarketWatch · 10 бр. за 0.01с",
   "новини · Mining.com · 36 бр. за 0.04с",
   "новини · Yahoo долар · 15 бр. за 0.12с",
-  "новини · Yahoo злато · 19 бр. за 0.1с",
+  "новини · Yahoo злато · 19 бр. за 0.11с",
   "новини · български ред: 89 от 200 · махнати по език: 0"
  ],
  "novini": [
@@ -339,6 +339,19 @@
    "duma": "fed",
    "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
    "bg": "Преди решението на Фед за лихвата"
+  },
+  {
+   "zaglavie": "Glencore commits $282 million to Quebec’s Horne smelter",
+   "vryzka": "https://www.mining.com/glencore-commits-282-million-to-quebecs-horne-smelter/",
+   "izvor": "Mining.com",
+   "chas": "2026-12-08T18:46:00Z",
+   "vazhnost": 1,
+   "za": "злато",
+   "emisiya": "Mining.com",
+   "chas_ot_iztochnika": true,
+   "duma": null,
+   "zashto": null,
+   "bg": null
   },
   {
    "zaglavie": "Allspring Global Investments Forecasts Fed Rate Hike and Continued Volatility Through 2027",
@@ -2473,19 +2486,6 @@
    "bg": null
   },
   {
-   "zaglavie": "Can the ECB and Federal Reserve tame inflation without hurting economic growth?",
-   "vryzka": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeWRUN2FMeUJUenNWMl92NkFJaGZwLWZIdU94U2VjSlV6MGRFcGllQlkwdnBhTVFkVFBtekZzdUo0V1VFdC1JdlJ5dDhPZS1XSEpJZ3AzRzhGY1ZhOVIwckJWUmVuTXJfY2Q2WkdVSF96Yk1fZWdDYUtBM2pWTVZLWmNfM0ZtWEdGdEk3WGRZNkFYazFYRzN5VWxTUdIBmwFBVV95cUxPS0ppMHQ0cEtfODBNRGdMbVpVbkRlTWdKVEhxZHNyeG5fcDlhSWRoZndteFNOTV9hVUZPeGlJYzdnSGdlZEFZLVB4YUllb09GWWg3OWloX3I2X0piUG1aeUR2WU5fTTRLS1NlaU81QWFoNkdEcGpCYTQ5QkE4RTY0bVhmX0V6cms2cTFwaHNhYzBJWkJOMk1wRDV6NA?oc=5",
-   "izvor": "DW.com",
-   "chas": "2026-12-08T12:09:08Z",
-   "vazhnost": 3,
-   "za": "лихви",
-   "emisiya": "Google Fed",
-   "chas_ot_iztochnika": true,
-   "duma": "inflation",
-   "zashto": "Инфлацията е основната причина да се държи злато — то пази стойност, когато парите я губят.",
-   "bg": null
-  },
-  {
    "zaglavie": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
    "vryzka": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
    "izvor": "Fed",
@@ -2544,10 +2544,10 @@
    "chas": "2026-11-24T19:00:00Z",
    "vazhnost": 3,
    "za": "лихви",
-   "emisiya": "Fed всички",
+   "emisiya": "Fed политика",
    "chas_ot_iztochnika": true,
    "duma": "rate",
-   "zashto": "Съобщение на Фед — лихвите и парите в САЩ стигат до златото.",
+   "zashto": "Решение или изявление на Фед за паричната политика — най-силният лост върху златото.",
    "bg": "Протокол на Фед за сконтовия процент (лихвата по заемите за банките)"
   },
   {
@@ -2622,10 +2622,10 @@
    "chas": "2026-11-18T19:00:00Z",
    "vazhnost": 3,
    "za": "лихви",
-   "emisiya": "Fed всички",
+   "emisiya": "Fed политика",
    "chas_ot_iztochnika": true,
    "duma": "fed",
-   "zashto": "Съобщение на Фед — лихвите и парите в САЩ стигат до златото.",
+   "zashto": "Решение или изявление на Фед за паричната политика — най-силният лост върху златото.",
    "bg": "Протоколът от заседанието на Фед за лихвата (FOMC)"
   },
   {
