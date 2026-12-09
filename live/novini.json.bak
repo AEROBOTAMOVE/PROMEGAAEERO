@@ -1,37 +1,41 @@
 {
- "kogato": "2026-12-09T11:40:08Z",
- "sekundi": 0.64,
+ "kogato": "2026-12-09T11:50:14Z",
+ "sekundi": 0.44,
  "broi": 200,
- "novi_tozi_pyt": 7,
+ "novi_tozi_pyt": 2,
  "iztochnici_ok": [
-  "Investing",
-  "Fed речи",
-  "Fed политика",
-  "Fed всички",
   "MarketWatch",
-  "CNBC",
-  "Yahoo долар",
+  "Fed речи",
   "Yahoo злато",
-  "FT пазари",
+  "Yahoo долар",
+  "Investing",
+  "Fed всички",
+  "Fed политика",
   "Mining.com",
-  "Google Fed",
+  "CNBC",
+  "FT пазари",
   "Google злато"
  ],
- "iztochnici_padnali": [],
+ "iztochnici_padnali": [
+  {
+   "ime": "Google Fed",
+   "greshka": "HTTPError: HTTP Error 429: Too Many Requests"
+  }
+ ],
  "belezhki": [
-  "новини · CNBC · 30 бр. за 0.18с",
-  "новини · FT пазари · 25 бр. за 0.3с",
+  "новини · CNBC · 30 бр. за 0.23с",
+  "новини · FT пазари · 25 бр. за 0.32с",
   "новини · Fed всички · 12 бр. за 0.13с",
-  "новини · Fed политика · 15 бр. за 0.12с",
-  "новини · Fed речи · 15 бр. за 0.12с",
-  "новини · Google Fed · 40 бр. за 0.45с",
-  "новини · Google злато · 40 бр. за 0.55с",
-  "новини · Investing · 10 бр. за 0.09с",
-  "новини · MarketWatch · 10 бр. за 0.14с",
-  "новини · Mining.com · 36 бр. за 0.32с",
-  "новини · Yahoo долар · 13 бр. за 0.2с",
-  "новини · Yahoo злато · 16 бр. за 0.22с",
-  "новини · български ред: 137 от 200 · махнати по език: 1"
+  "новини · Fed политика · 15 бр. за 0.14с",
+  "новини · Fed речи · 15 бр. за 0.03с",
+  "новини · Google Fed · ПАДНА: HTTPError: HTTP Error 429: Too Many Requests",
+  "новини · Google злато · 40 бр. за 0.38с",
+  "новини · Investing · 10 бр. за 0.11с",
+  "новини · MarketWatch · 10 бр. за 0.03с",
+  "новини · Mining.com · 36 бр. за 0.19с",
+  "новини · Yahoo долар · 13 бр. за 0.08с",
+  "новини · Yahoo злато · 16 бр. за 0.08с",
+  "новини · български ред: 137 от 200 · махнати по език: 0"
  ],
  "novini": [
   {
@@ -48,6 +52,19 @@
    "bg": "Златото поскъпва преди решението на Фед за лихвата"
   },
   {
+   "zaglavie": "Stocks diverge, dollar edges up before Fed rate call",
+   "vryzka": "https://finance.yahoo.com/markets/stocks/articles/stocks-diverge-dollar-edges-fed-113057879.html?.tsrc=rss",
+   "izvor": "Yahoo Finance",
+   "chas": "2026-12-09T11:30:57Z",
+   "vazhnost": 3,
+   "za": "долар",
+   "emisiya": "Yahoo долар",
+   "chas_ot_iztochnika": true,
+   "duma": "fed",
+   "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
+   "bg": "Акциите преди решението на Фед за лихвата, на фона на движението на долара"
+  },
+  {
    "zaglavie": "GoldMining Confirms Additional Drill Holes with Broad Intervals of Gold and Copper Mineralization From Surface at the Yarumalito Project, Colombia",
    "vryzka": "https://finance.yahoo.com/markets/commodities/articles/goldmining-confirms-additional-drill-holes-113000077.html?.tsrc=rss",
    "izvor": "Yahoo Finance",
@@ -61,8 +78,8 @@
    "bg": "Новина от минния бранш (злато)"
   },
   {
-   "zaglavie": "Radisson Announces Latest Drill Results Further Extending High-Grade Gold Mineralization on O'Brien \"Trend 1\"",
-   "vryzka": "https://finance.yahoo.com/markets/commodities/articles/radisson-announces-latest-drill-results-113000524.html?.tsrc=rss",
+   "zaglavie": "Trilogy Metals Reports High-Grade Copper-Zinc-Silver-Gold-Lead Drill Results at the Arctic Project in Alaska",
+   "vryzka": "https://finance.yahoo.com/markets/commodities/articles/trilogy-metals-reports-high-grade-113000339.html?.tsrc=rss",
    "izvor": "Yahoo Finance",
    "chas": "2026-12-09T11:30:00Z",
    "vazhnost": 2,
@@ -74,8 +91,8 @@
    "bg": "Минна компания съобщава резултати от сондажи за злато"
   },
   {
-   "zaglavie": "Trilogy Metals Reports High-Grade Copper-Zinc-Silver-Gold-Lead Drill Results at the Arctic Project in Alaska",
-   "vryzka": "https://finance.yahoo.com/markets/commodities/articles/trilogy-metals-reports-high-grade-113000339.html?.tsrc=rss",
+   "zaglavie": "Radisson Announces Latest Drill Results Further Extending High-Grade Gold Mineralization on O'Brien \"Trend 1\"",
+   "vryzka": "https://finance.yahoo.com/markets/commodities/articles/radisson-announces-latest-drill-results-113000524.html?.tsrc=rss",
    "izvor": "Yahoo Finance",
    "chas": "2026-12-09T11:30:00Z",
    "vazhnost": 2,
@@ -470,7 +487,7 @@
    "chas": "2026-12-09T10:23:57Z",
    "vazhnost": 3,
    "za": "злато",
-   "emisiya": "Yahoo долар",
+   "emisiya": "Yahoo злато",
    "chas_ot_iztochnika": true,
    "duma": "rate",
    "zashto": "Лихвите са прекият съперник на златото: то не носи доход и поевтинява, когато другаде плащат повече.",
@@ -529,6 +546,19 @@
    "bg": null
   },
   {
+   "zaglavie": "Gold vs Bitcoin: Gold Leads as Fed and CPI Test BTC’s Rebound",
+   "vryzka": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTm9CVjJOVGh2ekxwVGRTTV91aUF3SzlRTUdSVE1INDRrOXluQmtfLXVHRHNRNUMzZUhHZ213NzAyWGZxcktDNW1ZaUk2QVhReG0tUGVJYkpUQi1xQzlIN3hVN0lXeGhwUzRxd1NOLWpBUUNfQ2hTcmJJRkJPUWNILWV5TjhCR3B5TWlua0lpQzFGeXduN0Y1a0dTeHc4UW5pYWpsclFaNzN1VXN1dGJr?oc=5",
+   "izvor": "FXEmpire",
+   "chas": "2026-12-09T10:08:20Z",
+   "vazhnost": 3,
+   "za": "злато",
+   "emisiya": "Google злато",
+   "chas_ot_iztochnika": true,
+   "duma": "fed",
+   "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
+   "bg": "Златото преди данните за инфлацията в САЩ (CPI), на фона на Фед"
+  },
+  {
    "zaglavie": "Melrose receives £8.8bn bid from private equity firms",
    "vryzka": "https://www.ft.com/content/8ad731f6-69cb-4303-882f-8212c6bd884a",
    "izvor": "Financial Times",
@@ -553,19 +583,6 @@
    "duma": null,
    "zashto": null,
    "bg": "Преди решението на Фед за лихвата"
-  },
-  {
-   "zaglavie": "Gold vs Bitcoin: Gold Leads as Fed and CPI Test BTC’s Rebound",
-   "vryzka": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTm9CVjJOVGh2ekxwVGRTTV91aUF3SzlRTUdSVE1INDRrOXluQmtfLXVHRHNRNUMzZUhHZ213NzAyWGZxcktDNW1ZaUk2QVhReG0tUGVJYkpUQi1xQzlIN3hVN0lXeGhwUzRxd1NOLWpBUUNfQ2hTcmJJRkJPUWNILWV5TjhCR3B5TWlua0lpQzFGeXduN0Y1a0dTeHc4UW5pYWpsclFaNzN1VXN1dGJr?oc=5",
-   "izvor": "FXEmpire",
-   "chas": "2026-12-09T10:02:17Z",
-   "vazhnost": 3,
-   "za": "злато",
-   "emisiya": "Google злато",
-   "chas_ot_iztochnika": true,
-   "duma": "fed",
-   "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
-   "bg": "Златото преди данните за инфлацията в САЩ (CPI), на фона на Фед"
   },
   {
    "zaglavie": "Kristen Wiig sells striking Pasadena home at a loss for $4.6 million",
@@ -691,7 +708,7 @@
    "chas": "2026-12-09T09:38:57Z",
    "vazhnost": 2,
    "za": "долар",
-   "emisiya": "Yahoo долар",
+   "emisiya": "Yahoo злато",
    "chas_ot_iztochnika": true,
    "duma": "dollar",
    "zashto": "Златото се мери в долари: по-силен долар обикновено значи по-евтино злато.",
@@ -1112,6 +1129,19 @@
    "duma": "rates",
    "zashto": "Лихвите са прекият съперник на златото: то не носи доход и поевтинява, когато другаде плащат повече.",
    "bg": "Очаквания за по-висока лихва от Фед"
+  },
+  {
+   "zaglavie": "Gold and Money Creation: China's Growing Role",
+   "vryzka": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1oOFMtTFZqRmVUY2tIbDJxZGtKUWhja0VDbk85aWppMWNkOUFLZk12cGZnbUFhNDhWQmtWUXBKd1oyOGZxdHBPTUc5ZTNyb24wNjgzUFZuVE9NMExzMmNBdmVBU1d6Ry1ZM0pVcUc0QWZZdXh1?oc=5",
+   "izvor": "GoldBroker",
+   "chas": "2026-12-09T06:34:21Z",
+   "vazhnost": 2,
+   "za": "злато",
+   "emisiya": "Google злато",
+   "chas_ot_iztochnika": true,
+   "duma": "gold",
+   "zashto": "Пряко за златото.",
+   "bg": null
   },
   {
    "zaglavie": "Does the Federal Reserve need a bigger balance sheet?",
@@ -2453,32 +2483,6 @@
    "bg": null
   },
   {
-   "zaglavie": "Alkane Resources drills 73.3 metres at 2.7g/t gold at Nagambie",
-   "vryzka": "https://www.proactiveinvestors.com/companies/news/1103192/alkane-resources-drills-73-3-metres-at-2-7g-t-gold-at-nagambie-1103192.html?.tsrc=rss",
-   "izvor": "Yahoo Finance",
-   "chas": "2026-12-08T23:39:00Z",
-   "vazhnost": 2,
-   "za": "злато",
-   "emisiya": "Yahoo злато",
-   "chas_ot_iztochnika": true,
-   "duma": "gold",
-   "zashto": "Пряко за златото.",
-   "bg": "Минна компания съобщава резултати от сондажи за злато"
-  },
-  {
-   "zaglavie": "Nova Minerals secures Russell index inclusion as US critical minerals strategy gathers pace",
-   "vryzka": "https://www.proactiveinvestors.com/companies/news/1103191/nova-minerals-secures-russell-index-inclusion-as-us-critical-minerals-strategy-gathers-pace-1103191.html?.tsrc=rss",
-   "izvor": "Yahoo Finance",
-   "chas": "2026-12-08T23:36:00Z",
-   "vazhnost": 1,
-   "za": "злато",
-   "emisiya": "Yahoo злато",
-   "chas_ot_iztochnika": true,
-   "duma": null,
-   "zashto": null,
-   "bg": null
-  },
-  {
    "zaglavie": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
    "vryzka": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
    "izvor": "Fed",
@@ -2537,10 +2541,10 @@
    "chas": "2026-11-24T19:00:00Z",
    "vazhnost": 3,
    "za": "лихви",
-   "emisiya": "Fed политика",
+   "emisiya": "Fed всички",
    "chas_ot_iztochnika": true,
    "duma": "rate",
-   "zashto": "Решение или изявление на Фед за паричната политика — най-силният лост върху златото.",
+   "zashto": "Съобщение на Фед — лихвите и парите в САЩ стигат до златото.",
    "bg": "Протокол на Фед за сконтовия процент (лихвата по заемите за банките)"
   },
   {
@@ -2615,10 +2619,10 @@
    "chas": "2026-11-18T19:00:00Z",
    "vazhnost": 3,
    "za": "лихви",
-   "emisiya": "Fed политика",
+   "emisiya": "Fed всички",
    "chas_ot_iztochnika": true,
    "duma": "fed",
-   "zashto": "Решение или изявление на Фед за паричната политика — най-силният лост върху златото.",
+   "zashto": "Съобщение на Фед — лихвите и парите в САЩ стигат до златото.",
    "bg": "Протоколът от заседанието на Фед за лихвата (FOMC)"
   },
   {
@@ -2636,5 +2640,5 @@
   }
  ],
  "s_bg_red": 137,
- "mahnati_ezik": 1
+ "mahnati_ezik": 0
 }
