@@ -1,46 +1,65 @@
 {
- "kogato": "2026-12-09T05:38:41Z",
- "sekundi": 6.46,
+ "kogato": "2026-12-09T05:49:31Z",
+ "sekundi": 0.94,
  "broi": 200,
- "novi_tozi_pyt": 0,
+ "novi_tozi_pyt": 4,
  "iztochnici_ok": [
+  "MarketWatch",
+  "Fed речи",
   "Fed всички",
   "Fed политика",
-  "Fed речи",
   "Investing",
-  "MarketWatch",
-  "Mining.com",
-  "Yahoo злато",
-  "Yahoo долар",
   "CNBC",
-  "FT пазари"
+  "Yahoo долар",
+  "Yahoo злато",
+  "Mining.com",
+  "FT пазари",
+  "Google злато",
+  "Google Fed"
  ],
- "iztochnici_padnali": [
-  {
-   "ime": "Google злато",
-   "greshka": "HTTPError: HTTP Error 503: Service Unavailable"
-  },
-  {
-   "ime": "Google Fed",
-   "greshka": "HTTPError: HTTP Error 503: Service Unavailable"
-  }
- ],
+ "iztochnici_padnali": [],
  "belezhki": [
-  "новини · CNBC · 30 бр. за 0.21с",
-  "новини · FT пазари · 25 бр. за 0.23с",
-  "новини · Fed всички · 12 бр. за 0.04с",
+  "новини · CNBC · 30 бр. за 0.16с",
+  "новини · FT пазари · 25 бр. за 0.35с",
+  "новини · Fed всички · 12 бр. за 0.05с",
   "новини · Fed политика · 15 бр. за 0.05с",
-  "новини · Fed речи · 15 бр. за 0.04с",
-  "новини · Google Fed · ПАДНА: HTTPError: HTTP Error 503: Service Unavailable",
-  "новини · Google злато · ПАДНА: HTTPError: HTTP Error 503: Service Unavailable",
-  "новини · Investing · 10 бр. за 0.06с",
-  "новини · MarketWatch · 10 бр. за 0.09с",
-  "новини · Mining.com · 36 бр. за 0.14с",
-  "новини · Yahoo долар · 15 бр. за 0.21с",
-  "новини · Yahoo злато · 18 бр. за 0.19с",
-  "новини · български ред: 120 от 200 · махнати по език: 0"
+  "новини · Fed речи · 15 бр. за 0.05с",
+  "новини · Google Fed · 40 бр. за 0.83с",
+  "новини · Google злато · 40 бр. за 0.48с",
+  "новини · Investing · 10 бр. за 0.1с",
+  "новини · MarketWatch · 10 бр. за 0.04с",
+  "новини · Mining.com · 36 бр. за 0.28с",
+  "новини · Yahoo долар · 15 бр. за 0.24с",
+  "новини · Yahoo злато · 18 бр. за 0.24с",
+  "новини · български ред: 121 от 200 · махнати по език: 1"
  ],
  "novini": [
+  {
+   "zaglavie": "Trump Sent Email To Federal Reserve Board Members Demanding Interest Rate Cuts, Reports Say",
+   "vryzka": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxONzdrYnFVcG51eGxzRzNjenR5MGl1WTlfd0p0cDVib1AyRE4xaGVwUVR2d1g2S3huSkplYmk4WEtuQUVOd2FRSkpKX3h1SklIT25DUkRyaEhOT1YwZDBhZkFXZWRSYVlVMjdvVE9IWFRYQnJMZWVwbDZtYm5PMl8yU01mM1FkMU1oeWk4c2xCS0ZyN0Q2SzNuRW1KX25POWdIdDJZMWVwcXNDRTVXMUZCTWVBaWdYUHVhS2xKRy1HZmY3LXJIMnN4UktmdFRzY3Zxa1VQdDB3ejI?oc=5",
+   "izvor": "Forbes",
+   "chas": "2026-12-09T05:33:43Z",
+   "vazhnost": 3,
+   "za": "лихви",
+   "emisiya": "Google Fed",
+   "chas_ot_iztochnika": true,
+   "duma": "rate",
+   "zashto": "Лихвите са прекият съперник на златото: то не носи доход и поевтинява, когато другаде плащат повече.",
+   "bg": "Тръмп и лихвата на Фед"
+  },
+  {
+   "zaglavie": "Trump reportedly emails Federal Reserve governors directly to press for lower interest rates",
+   "vryzka": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQ1hUcHpXZllBRUxNcFJOdWI0Q0pUeV8wRmRoNGg4UGtaYWxaTGxYTEx1SlhkekJIalVNeHBBVml0cmZpR1VVYmRSMTlVM3pFQ002UVFWY0FZbjUxUkx5bUk3WnBzY3JHa2ZFdHdWbTZQS21qSjQwVTdsTkMtWUFwSENsc1R1UFNNaTFsQ3ctRG8zemFUSHh0aThUaHk3OFpRblNpc3NwaW9IZE41MFpHd013UWN0LVh0Nnc2UnNPRjI?oc=5",
+   "izvor": "KTAR News 92.3 FM",
+   "chas": "2026-12-09T05:29:37Z",
+   "vazhnost": 3,
+   "za": "лихви",
+   "emisiya": "Google Fed",
+   "chas_ot_iztochnika": true,
+   "duma": "rates",
+   "zashto": "Лихвите са прекият съперник на златото: то не носи доход и поевтинява, когато другаде плащат повече.",
+   "bg": "Тръмп и лихвата на Фед"
+  },
   {
    "zaglavie": "BoJ poised to raise rates as Japan’s economy shrinks",
    "vryzka": "https://www.intellinews.com/boj-poised-to-raise-rates-as-japans-economy-shrinks/?.tsrc=rss",
@@ -94,6 +113,19 @@
    "bg": null
   },
   {
+   "zaglavie": "IT leads Indian shares higher contrasting Asia slide; Fed decision eyed",
+   "vryzka": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbV9YNjk5LUJQNVlwSEd6Q21NWkl4d3dsSDQyQW1RYV9YMng5YzVMM05tREphMWtlY3lKeFAyaXVfWjVDTF9Rd3dOMTZiVkZhNFV6dzJBQkpucmh4cFdGQ19KbE53dURqWWl2TWFLb2FHeTkxS2UyYklEd3NQVV9vd3dUUWZOaVV5dFFBY2pBWDBBNFR4bVNHdzBwanFWN0loUjFnR3RVcw?oc=5",
+   "izvor": "Reuters",
+   "chas": "2026-12-09T04:48:48Z",
+   "vazhnost": 3,
+   "za": "лихви",
+   "emisiya": "Google Fed",
+   "chas_ot_iztochnika": true,
+   "duma": "fed",
+   "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
+   "bg": "Решението на Фед за лихвата"
+  },
+  {
    "zaglavie": "Gold prices dip 0.37% - VnExpress International",
    "vryzka": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdzVWV3VpdjZqNmlBclhza3ZKYVkzVDdQcW04eGp6R1FNSjFzdGxJRHhVWlJOSURzNjdoMzJmNGI1bTRpQjNkTElJWkVZNXVsRWZwbm14clFnNjZCWHl3SDI0aTJKWG8weklNaWxHSzF4OGg0ZVdtWHhOalpPZFV4YVVnZUlEUQ?oc=5",
    "izvor": "VnExpress International",
@@ -124,6 +156,19 @@
    "vryzka": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNZkJOVUdXclZSaUJyeDhxRHBkVVpSZGpKWmxQbE9MR1ZSemlPcmlRYTZhNGpTcU9nb2VNejFiRjdXQTFyOVRwdUFHRU1mbVFlc1d4VURHcE9kdHp1dHVqTVBPUFZiSDdMejFXSmlqUm1nczdtYXVDcUcwZ2RGSTA1NGdZc2xhRkxXSkgydTJ0UmNmckhsdk9EdkJFOXBlVG9tcWZnNUpidk1KZkNMLUVQVk0wOWh4aEd1VjI0SFQ4SnRlSWZLaEYxWXd6QzBHMWIya2hWZjJuRWd5dWRvdnpUejcxaW9say1oQ0tFYjFwQi00aEZr0gH7AUFVX3lxTE9McG00WUFodFNGUWRUZzhCQ1FLS0xQNHRDckNtNHM2SFJzaGtUMGNaUGh0dVNwUGlGUXZuNUZVT0stQ3JlSVlGa0hZTHViRXMzMERrcjU5eHdXYzB3ZHYzT0F6ZFEwRlZFMXBZT0QxNUV4azhaNGtIRklGM3FVOEVrNEc0VWExdkNWY2huYTllS0lBX0otczV1d1B4NkNaakpwNkx1Q3NRX21",
    "izvor": "The Indian Express",
    "chas": "2026-12-09T04:42:10Z",
+   "vazhnost": 3,
+   "za": "злато",
+   "emisiya": "Google злато",
+   "chas_ot_iztochnika": true,
+   "duma": "rate",
+   "zashto": "Лихвите са прекият съперник на златото: то не носи доход и поевтинява, когато другаде плащат повече.",
+   "bg": "Цената на златото днес"
+  },
+  {
+   "zaglavie": "Gold rate today in Bengaluru: Check 24K, 22K and 18K gold prices on 9 December",
+   "vryzka": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNZk1OX0pLMFdKdlZPMHZRckphWm5lQ0ZJQ2FESWJodjBZUTktdV9GLV9WUTEyUmo5VVVuYjI4ZUc0QXNMNWtqUHctVnc3VEd2RkVkNUQ2Tm56STBDd0JVU3h2MUh6cnMzUlRXaUh5N3MyVXNHeHAtUVpFeWU5S1NYTzE3YzBzMXR4X2N4aG1FU0kybkY2eUhiOEdqZVdmeDk3dnN5S1BjRmlOTXNLbFY4djdsRllsZlN2VXlEZkliWEFzUk1TZXhLb1ZrcWR2QXlTZlIzbURnWHd5ZHdS?oc=5",
+   "izvor": "Livemint",
+   "chas": "2026-12-09T04:36:30Z",
    "vazhnost": 3,
    "za": "злато",
    "emisiya": "Google злато",
@@ -620,7 +665,7 @@
    "chas": "2026-12-09T02:07:38Z",
    "vazhnost": 3,
    "za": "злато",
-   "emisiya": "Yahoo злато",
+   "emisiya": "Yahoo долар",
    "chas_ot_iztochnika": true,
    "duma": "fed",
    "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
@@ -2434,58 +2479,6 @@
    "bg": null
   },
   {
-   "zaglavie": "Fed rate hikes may extend to spring",
-   "vryzka": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOS2ZCMUg0UjRQb2VQOHhtRXNFLTQ1ZzlfSDVaQjBtSFF3U2tZcWRnd2Vld3pwLU4zSDJSaGFFVHFrZGFaWHR0RjB5d0RDS1lSSE1SRE91LTQ2X0ZHcXVaNjA2bGlEdUw5NTNOMl9zbTJIMjVKeDNsMkwtS0lzelpIM0RPYUFzd1d4cE1nMkZuUjhGZ1ptLWJzRUs1amZhOFlnVmdiMA?oc=5",
-   "izvor": "Mortgage Professional America",
-   "chas": "2026-12-08T17:37:52Z",
-   "vazhnost": 3,
-   "za": "лихви",
-   "emisiya": "Google Fed",
-   "chas_ot_iztochnika": true,
-   "duma": "fed",
-   "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
-   "bg": "За вдигане на лихвата от Фед"
-  },
-  {
-   "zaglavie": "Gold Price Today | Price of Gold Per Ounce | 24 Hour Spot Chart",
-   "vryzka": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBnU2dTNUduLWh4WmxVQy1ndS1jN01abVlCeTNTMnFMbFdmS1d6TnFCekxTZVlXNGtKdnNRN3plT00yZm5LQmh6Rg?oc=5",
-   "izvor": "Kitco",
-   "chas": "2026-12-08T17:33:51Z",
-   "vazhnost": 2,
-   "za": "злато",
-   "emisiya": "Google злато",
-   "chas_ot_iztochnika": true,
-   "duma": "gold",
-   "zashto": "Пряко за златото.",
-   "bg": "Цената на златото днес"
-  },
-  {
-   "zaglavie": "Stock Market Midday, Dec. 8: Tesla Extends 10% Rout as Nasdaq Struggles Ahead of Fed Decision",
-   "vryzka": "https://www.fool.com/coverage/stock-market-today/2026/12/08/stock-market-midday-dec-8-tesla-extends-10-rout-as-nasdaq-struggles-ahead-of-fed-decision/?.tsrc=rss",
-   "izvor": "Yahoo Finance",
-   "chas": "2026-12-08T17:30:12Z",
-   "vazhnost": 3,
-   "za": "лихви",
-   "emisiya": "Yahoo злато",
-   "chas_ot_iztochnika": true,
-   "duma": "fed",
-   "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
-   "bg": "Фондовият пазар преди решението на Фед за лихвата"
-  },
-  {
-   "zaglavie": "Why the risks for a government shutdown this week are rising in Washington",
-   "vryzka": "https://www.marketwatch.com/story/why-the-risks-for-a-government-shutdown-this-week-are-rising-in-washington-ba7a7864?mod=mw_rss_topstories",
-   "izvor": "MarketWatch",
-   "chas": "2026-12-08T17:30:00Z",
-   "vazhnost": 2,
-   "za": "общо",
-   "emisiya": "MarketWatch",
-   "chas_ot_iztochnika": true,
-   "duma": "shutdown",
-   "zashto": "Спряло правителство на САЩ носи несигурност, а несигурността обикновено помага на златото.",
-   "bg": null
-  },
-  {
    "zaglavie": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
    "vryzka": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
    "izvor": "Fed",
@@ -2642,6 +2635,6 @@
    "bg": "Реч на член на Фед (Barr)"
   }
  ],
- "s_bg_red": 120,
- "mahnati_ezik": 0
+ "s_bg_red": 121,
+ "mahnati_ezik": 1
 }
