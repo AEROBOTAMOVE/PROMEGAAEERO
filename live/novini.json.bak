@@ -1,36 +1,40 @@
 {
- "kogato": "2026-12-11T12:10:23Z",
- "sekundi": 0.55,
+ "kogato": "2026-12-11T12:21:22Z",
+ "sekundi": 0.48,
  "broi": 200,
- "novi_tozi_pyt": 6,
+ "novi_tozi_pyt": 0,
  "iztochnici_ok": [
   "MarketWatch",
   "Mining.com",
   "Fed политика",
-  "Fed всички",
   "Fed речи",
+  "Fed всички",
   "Investing",
   "Yahoo долар",
   "Yahoo злато",
-  "FT пазари",
   "CNBC",
-  "Google Fed",
+  "FT пазари",
   "Google злато"
  ],
- "iztochnici_padnali": [],
+ "iztochnici_padnali": [
+  {
+   "ime": "Google Fed",
+   "greshka": "HTTPError: HTTP Error 429: Too Many Requests"
+  }
+ ],
  "belezhki": [
-  "новини · CNBC · 30 бр. за 0.41с",
-  "новини · FT пазари · 25 бр. за 0.21с",
+  "новини · CNBC · 30 бр. за 0.17с",
+  "новини · FT пазари · 25 бр. за 0.19с",
   "новини · Fed всички · 13 бр. за 0.04с",
-  "новини · Fed политика · 15 бр. за 0.04с",
-  "новини · Fed речи · 15 бр. за 0.04с",
-  "новини · Google Fed · 40 бр. за 0.48с",
-  "новини · Google злато · 40 бр. за 0.5с",
-  "новини · Investing · 10 бр. за 0.06с",
-  "новини · MarketWatch · 10 бр. за 0.02с",
+  "новини · Fed политика · 15 бр. за 0.03с",
+  "новини · Fed речи · 15 бр. за 0.03с",
+  "новини · Google Fed · ПАДНА: HTTPError: HTTP Error 429: Too Many Requests",
+  "новини · Google злато · 40 бр. за 0.43с",
+  "новини · Investing · 10 бр. за 0.05с",
+  "новини · MarketWatch · 10 бр. за 0.01с",
   "новини · Mining.com · 36 бр. за 0.03с",
-  "новини · Yahoo долар · 16 бр. за 0.11с",
-  "новини · Yahoo злато · 15 бр. за 0.12с",
+  "новини · Yahoo долар · 15 бр. за 0.11с",
+  "новини · Yahoo злато · 15 бр. за 0.11с",
   "новини · български ред: 99 от 200 · махнати по език: 0"
  ],
  "novini": [
@@ -150,6 +154,19 @@
    "duma": "recession",
    "zashto": "Свиване на икономиката обикновено значи по-ниски лихви и повече търсене на убежище.",
    "bg": null
+  },
+  {
+   "zaglavie": "Gold rises on softer oil and yields, set for weekly loss on Fed rate-hike bets",
+   "vryzka": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQakpOR0xoWXFzalREWGJKU1J6ZDc1WjU0LXlQdTl1cXBrRVc3bDJNVmFrek1rUGltRk9fVEtZdFRmazk3Skk0VlQ3cU1jQnF6aldHeUkwd3hCRWQ5cmJidm94ZXhqX0tJd2tiTVhiS25sdkZ0MzROQ0IxVXZvZ1doWUEyeVRyWWQ5ZV9LdVQxdnFXQS15MzlINjhxSmFuYjJkczIzSXNzRS0?oc=5",
+   "izvor": "Crypto Briefing",
+   "chas": "2026-12-11T11:32:24Z",
+   "vazhnost": 3,
+   "za": "злато",
+   "emisiya": "Google злато",
+   "chas_ot_iztochnika": true,
+   "duma": "fed",
+   "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
+   "bg": "Златото поскъпва на фона на очакванията за по-висока лихва от Фед и цената на петрола"
   },
   {
    "zaglavie": "Principal Financial’s stock tumbles as Wall Street wakes up to cyber incident that is locking thousands of employees from their 401(k) plans",
@@ -332,19 +349,6 @@
    "duma": "fed",
    "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
    "bg": "Златото и решенията на Фед за лихвата"
-  },
-  {
-   "zaglavie": "Gold rises on softer oil and yields, set for weekly loss on Fed rate-hike bets",
-   "vryzka": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOT3J5LWhXT01JekxvZlpHNC02VkpuS1pTTXBJbXR4Q0JnbDJyaVhiMk00X3Q3UGt4R3BpVmVaY3h6a2JrWUNnTG1MeFNkdzJSV0hucFVhM3Fhd1dHaEUydHRTajlRRVBfX0lGcTJUNWdCUkUxSkRiMUQzc0M3U0pqZU03QVV0ZUo2WHZzNEt3MnBFZnlGc1dNT2dNbnRsSXJoT3ZjaWdZQnI?oc=5",
-   "izvor": "Reuters",
-   "chas": "2026-12-11T10:11:24Z",
-   "vazhnost": 3,
-   "za": "злато",
-   "emisiya": "Google Fed",
-   "chas_ot_iztochnika": true,
-   "duma": "fed",
-   "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
-   "bg": "Златото поскъпва на фона на очакванията за по-висока лихва от Фед и цената на петрола"
   },
   {
    "zaglavie": "Gold Price Forecast: $3,635 Support Lifts XAU/USD Back Above $3,700",
