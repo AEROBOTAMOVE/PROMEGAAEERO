@@ -1,20 +1,20 @@
 {
- "kogato": "2026-12-11T00:06:40Z",
- "sekundi": 0.6,
+ "kogato": "2026-12-11T00:16:58Z",
+ "sekundi": 0.63,
  "broi": 200,
- "novi_tozi_pyt": 2,
+ "novi_tozi_pyt": 4,
  "iztochnici_ok": [
+  "Fed всички",
   "MarketWatch",
   "Fed политика",
-  "Fed всички",
   "Fed речи",
   "Investing",
   "Mining.com",
-  "Yahoo долар",
-  "Yahoo злато",
-  "CNBC",
   "FT пазари",
-  "Google Fed"
+  "CNBC",
+  "Google Fed",
+  "Yahoo долар",
+  "Yahoo злато"
  ],
  "iztochnici_padnali": [
   {
@@ -23,21 +23,47 @@
   }
  ],
  "belezhki": [
-  "новини · CNBC · 30 бр. за 0.33с",
-  "новини · FT пазари · 25 бр. за 0.4с",
-  "новини · Fed всички · 13 бр. за 0.1с",
-  "новини · Fed политика · 15 бр. за 0.09с",
-  "новини · Fed речи · 15 бр. за 0.1с",
-  "новини · Google Fed · 40 бр. за 0.5с",
+  "новини · CNBC · 30 бр. за 0.43с",
+  "новини · FT пазари · 25 бр. за 0.37с",
+  "новини · Fed всички · 13 бр. за 0.06с",
+  "новини · Fed политика · 15 бр. за 0.08с",
+  "новини · Fed речи · 15 бр. за 0.08с",
+  "новини · Google Fed · 40 бр. за 0.49с",
   "новини · Google злато · ПАДНА: HTTPError: HTTP Error 429: Too Many Requests",
-  "новини · Investing · 10 бр. за 0.17с",
-  "новини · MarketWatch · 10 бр. за 0.04с",
-  "новини · Mining.com · 36 бр. за 0.19с",
-  "новини · Yahoo долар · 14 бр. за 0.24с",
-  "новини · Yahoo злато · 18 бр. за 0.24с",
-  "новини · български ред: 113 от 200 · махнати по език: 0"
+  "новини · Investing · 10 бр. за 0.1с",
+  "новини · MarketWatch · 10 бр. за 0.06с",
+  "новини · Mining.com · 36 бр. за 0.11с",
+  "новини · Yahoo долар · 14 бр. за 0.57с",
+  "новини · Yahoo злато · 18 бр. за 0.58с",
+  "новини · български ред: 112 от 200 · махнати по език: 0"
  ],
  "novini": [
+  {
+   "zaglavie": "GameStop’s stock drops 13% after the company proposes more than doubling its share count",
+   "vryzka": "https://www.marketwatch.com/story/gamestops-stock-drops-13-after-the-company-floats-more-than-double-its-share-count-430e37df?mod=mw_rss_topstories",
+   "izvor": "MarketWatch",
+   "chas": "2026-12-11T00:16:00Z",
+   "vazhnost": 1,
+   "za": "общо",
+   "emisiya": "MarketWatch",
+   "chas_ot_iztochnika": true,
+   "duma": null,
+   "zashto": null,
+   "bg": null
+  },
+  {
+   "zaglavie": "Defense bill would extend key restriction on Fed",
+   "vryzka": "https://www.thestreet.com/crypto/policy/defense-bill-would-extend-key-restriction-on-fed?.tsrc=rss",
+   "izvor": "Yahoo Finance",
+   "chas": "2026-12-11T00:00:00Z",
+   "vazhnost": 3,
+   "za": "долар",
+   "emisiya": "Yahoo долар",
+   "chas_ot_iztochnika": true,
+   "duma": "fed",
+   "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
+   "bg": null
+  },
   {
    "zaglavie": "Market Chatter: Dollar Could Fall Faster Than After Dot-Com Bust if AI Boom Falters, Deutsche Bank Says",
    "vryzka": "https://finance.yahoo.com/markets/currencies/articles/market-chatter-dollar-could-fall-235859205.html?.tsrc=rss",
@@ -299,6 +325,19 @@
    "bg": null
   },
   {
+   "zaglavie": "Trump blames Fed for steep stock market sell-off, calls Fed interest rate policy 'insane'",
+   "vryzka": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQbjJ1bTliMkNhTktGaFdRaHE5eU45eEsxUGc4RWxfd05KRGpKNUZ3WHNQdldheXFRU3Uxbkp0UGkwbHlkUkprUk1JbzhoNG1JSVhfMDFuUUhSR3kyQUhwanRBd0FPWU1XQ0ZhQmxPaVQydndFT0pKTGtncXFDNDNNYzhFOXFwX2d2N0xadUtZeERoN2ExUU5lNkNHWFhaZElXOEE3T3ppa1FFQ2R5NUVqTVNoWEMxOXk0eTJJbUp5dl9xMmxQODg3d0hoR2hHWGFlZGlwNTI0UmVaU2c?oc=5",
+   "izvor": "Yahoo Finance",
+   "chas": "2026-12-10T22:12:59Z",
+   "vazhnost": 3,
+   "za": "лихви",
+   "emisiya": "Google Fed",
+   "chas_ot_iztochnika": true,
+   "duma": "fed",
+   "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
+   "bg": "Тръмп и лихвата на Фед"
+  },
+  {
    "zaglavie": "Federal Reserve hikes interest rates as Brian Moynihan warns of overshooting",
    "vryzka": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0zcThhQnhPM3ltbkd0d0c3bFgyTmNtOS1PRFBtdmk0S2hQTjBqQnlNS0pBR0VXaDlYcUdTWjNxYXFKc1NTa0k5REJtQ1FTQ1E4dUpiYVNicy1EYTg?oc=5",
    "izvor": "Fox Business",
@@ -388,6 +427,19 @@
    "duma": "fed",
    "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
    "bg": "Акциите и вдигането на лихвата от Фед"
+  },
+  {
+   "zaglavie": "Fed rate outlook points to higher farm borrowing costs in 2027",
+   "vryzka": "https://news.google.com/rss/articles/CBMingFBVV95cUxOOC1CZHExUDk2V2p2TzRVNEYzZlJWcHgzSEdMR2FQai1WZGtqZzBYSHZ6aFFIY0dGbkFOdC13bVB0cnRFc0dFYWhpek5Zd092eDNubGJtN3k3T0t2X19mS0lWUk1TaEJ6LVNwaFRmOW9qR3BnN3laYjBGX0ZwUnAydjZ3dW5TeTNLdmY4OWdGV0RlSnNfSXRjM1FlWEloZw?oc=5",
+   "izvor": "Brownfield Ag News",
+   "chas": "2026-12-10T21:44:53Z",
+   "vazhnost": 3,
+   "za": "лихви",
+   "emisiya": "Google Fed",
+   "chas_ot_iztochnika": true,
+   "duma": "fed",
+   "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
+   "bg": "За лихвата на Фед"
   },
   {
    "zaglavie": "Gold ends six-session rally amid wariness of Fed rate hikes (XAUUSD:CUR:Commodity)",
@@ -676,19 +728,6 @@
    "bg": "За лихвата на Фед"
   },
   {
-   "zaglavie": "Dollar Stablecoins Win EU Survey, but MiCA Rules Still Squeeze USDC",
-   "vryzka": "https://beincrypto.com/dollar-stablecoins-eu-survey-mica-usdc/?.tsrc=rss",
-   "izvor": "Yahoo Finance",
-   "chas": "2026-12-10T21:00:00Z",
-   "vazhnost": 2,
-   "za": "долар",
-   "emisiya": "Yahoo долар",
-   "chas_ot_iztochnika": true,
-   "duma": "dollar",
-   "zashto": "Златото се мери в долари: по-силен долар обикновено значи по-евтино злато.",
-   "bg": null
-  },
-  {
    "zaglavie": "Unhedged Live: Lessons from 2026",
    "vryzka": "https://www.ft.com/content/ef266edc-e234-4396-ab95-48f328b62d74?syn-25a6b1a6=1",
    "izvor": "Financial Times",
@@ -699,6 +738,19 @@
    "chas_ot_iztochnika": true,
    "duma": "war",
    "zashto": "Война значи страх, а страхът гони парите към златото.",
+   "bg": null
+  },
+  {
+   "zaglavie": "Dollar Stablecoins Win EU Survey, but MiCA Rules Still Squeeze USDC",
+   "vryzka": "https://beincrypto.com/dollar-stablecoins-eu-survey-mica-usdc/?.tsrc=rss",
+   "izvor": "Yahoo Finance",
+   "chas": "2026-12-10T21:00:00Z",
+   "vazhnost": 2,
+   "za": "долар",
+   "emisiya": "Yahoo долар",
+   "chas_ot_iztochnika": true,
+   "duma": "dollar",
+   "zashto": "Златото се мери в долари: по-силен долар обикновено значи по-евтино злато.",
    "bg": null
   },
   {
@@ -2444,68 +2496,16 @@
    "bg": "Данни за инфлацията"
   },
   {
-   "zaglavie": "Gold prices fall 1.7% as Fed rate hike: Gold futures and ETF outlook",
-   "vryzka": "https://news.google.com/rss/articles/CBMijwFBVV95cUxONEU2ZVE2MGRGWDZxSmdSWWt1SFllUFRuMmtfZGtNcGdPYWZrbDZKa2dpUVNPOFRhZnlCZ1pERVRPeGxSTUsxZ3pWQzM0LTN2LXZLcnA5U2Fnd0Z0VFUzaFhHem1DWXMzSjZ1VjEyZWpsYjRjSV9jUnBHMktNUHE2WjAtdVFpaHJBWVN6SjRCSQ?oc=5",
-   "izvor": "Beinsure",
-   "chas": "2026-12-10T13:41:03Z",
-   "vazhnost": 3,
-   "za": "злато",
-   "emisiya": "Google злато",
-   "chas_ot_iztochnika": true,
-   "duma": "fed",
-   "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
-   "bg": "Златото поевтинява на фона на решенията на Фед за лихвата"
-  },
-  {
-   "zaglavie": "Silver Price Forecast: A Break Below $44 Could Fuel More Selling",
-   "vryzka": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQc3NrZHg3TXRIeWczajZUaWxGUlBDRTZyXzRVa3pBTjhyOWttbWJybVF4MUNldTZ5VS16T01DSy05bTEyV3dPZGo4akFzMmZtdDRORUd2bDJlZGJ5MEpYU25UREdMby1zVHJtckZxM21ENlJrVzFWTGxabXBuMExQdDFxVk85UmxfOHlqQ2x4YmpseXVEa2FXSEFMQm9QQmFWd2FiaGxUTnd2VFZFX0VwcmVJRQ?oc=5",
-   "izvor": "FXEmpire",
-   "chas": "2026-12-10T13:40:17Z",
-   "vazhnost": 1,
-   "za": "злато",
-   "emisiya": "Google злато",
-   "chas_ot_iztochnika": true,
-   "duma": null,
-   "zashto": null,
-   "bg": "Анализ и прогноза за среброто"
-  },
-  {
-   "zaglavie": "5 Things Investors Need to Know About Thursday’s Markets",
-   "vryzka": "https://www.investopedia.com/5-things-to-know-stock-market-december-10-2026-12360138?.tsrc=rss",
-   "izvor": "Yahoo Finance",
-   "chas": "2026-12-10T13:39:25Z",
-   "vazhnost": 1,
-   "za": "злато",
-   "emisiya": "Yahoo злато",
-   "chas_ot_iztochnika": true,
-   "duma": null,
-   "zashto": null,
-   "bg": null
-  },
-  {
-   "zaglavie": "The Fed’s latest rate hike puts CFOs’ 2027 budgets to the test",
-   "vryzka": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOb0x4V3ZxR2lLZE9IWUtqMmxycVFSNU5jWks1Ukx2OEpQZUd3VExCMWt0SnM2WlNQandmMXhtTklObjN2NGpTMUFjMkNxc2tVSnpVZlNaOGMyYmxIRW9VWGk5QUhoNmJGd2tzNkFicUNNTzQ5MFl0WUVyeUxpVHlwN1pzcjlFTnZSb1lfN2czVEJfQ0wx?oc=5",
-   "izvor": "Fortune",
-   "chas": "2026-12-10T13:39:00Z",
-   "vazhnost": 3,
-   "za": "лихви",
-   "emisiya": "Google Fed",
-   "chas_ot_iztochnika": true,
-   "duma": "fed",
-   "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
-   "bg": "За вдигането на лихвата от Фед"
-  },
-  {
    "zaglavie": "Federal Reserve issues FOMC statement",
    "vryzka": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
    "izvor": "Fed",
    "chas": "2026-12-09T19:00:00Z",
    "vazhnost": 3,
    "za": "лихви",
-   "emisiya": "Fed политика",
+   "emisiya": "Fed всички",
    "chas_ot_iztochnika": true,
    "duma": "fomc",
-   "zashto": "Решение или изявление на Фед за паричната политика — най-силният лост върху златото.",
+   "zashto": "Съобщение на Фед — лихвите и парите в САЩ стигат до златото.",
    "bg": "Решението на Фед за лихвата (изявлението на FOMC)"
   },
   {
@@ -2515,10 +2515,10 @@
    "chas": "2026-12-09T19:00:00Z",
    "vazhnost": 3,
    "za": "лихви",
-   "emisiya": "Fed политика",
+   "emisiya": "Fed всички",
    "chas_ot_iztochnika": true,
    "duma": "fomc",
-   "zashto": "Решение или изявление на Фед за паричната политика — най-силният лост върху златото.",
+   "zashto": "Съобщение на Фед — лихвите и парите в САЩ стигат до златото.",
    "bg": "Прогнозите на Фед за икономиката и лихвата (FOMC)"
   },
   {
@@ -2580,10 +2580,10 @@
    "chas": "2026-11-24T19:00:00Z",
    "vazhnost": 3,
    "za": "лихви",
-   "emisiya": "Fed политика",
+   "emisiya": "Fed всички",
    "chas_ot_iztochnika": true,
    "duma": "rate",
-   "zashto": "Решение или изявление на Фед за паричната политика — най-силният лост върху златото.",
+   "zashto": "Съобщение на Фед — лихвите и парите в САЩ стигат до златото.",
    "bg": "Протокол на Фед за сконтовия процент (лихвата по заемите за банките)"
   },
   {
@@ -2639,6 +2639,6 @@
    "bg": "Встъпително слово на член на Фед (Waller)"
   }
  ],
- "s_bg_red": 113,
+ "s_bg_red": 112,
  "mahnati_ezik": 0
 }
