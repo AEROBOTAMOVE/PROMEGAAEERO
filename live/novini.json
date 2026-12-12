@@ -1,36 +1,43 @@
 {
- "kogato": "2026-12-12T09:33:35Z",
- "sekundi": 0.49,
+ "kogato": "2026-12-12T09:43:43Z",
+ "sekundi": 8.37,
  "broi": 200,
- "novi_tozi_pyt": 1,
+ "novi_tozi_pyt": 0,
  "iztochnici_ok": [
   "MarketWatch",
   "Fed политика",
   "Fed всички",
   "Fed речи",
   "Yahoo злато",
-  "Investing",
   "Yahoo долар",
+  "Investing",
   "Mining.com",
   "CNBC",
-  "FT пазари",
-  "Google Fed",
-  "Google злато"
+  "FT пазари"
  ],
- "iztochnici_padnali": [],
+ "iztochnici_padnali": [
+  {
+   "ime": "Google злато",
+   "greshka": "HTTPError: HTTP Error 503: Service Unavailable"
+  },
+  {
+   "ime": "Google Fed",
+   "greshka": "HTTPError: HTTP Error 503: Service Unavailable"
+  }
+ ],
  "belezhki": [
-  "новини · CNBC · 30 бр. за 0.25с",
+  "новини · CNBC · 30 бр. за 0.24с",
   "новини · FT пазари · 25 бр. за 0.27с",
   "новини · Fed всички · 12 бр. за 0.05с",
-  "новини · Fed политика · 15 бр. за 0.04с",
-  "новини · Fed речи · 15 бр. за 0.04с",
-  "новини · Google Fed · 40 бр. за 0.4с",
-  "новини · Google злато · 40 бр. за 0.44с",
-  "новини · Investing · 10 бр. за 0.1с",
+  "новини · Fed политика · 15 бр. за 0.05с",
+  "новини · Fed речи · 15 бр. за 0.05с",
+  "новини · Google Fed · ПАДНА: HTTPError: HTTP Error 503: Service Unavailable",
+  "новини · Google злато · ПАДНА: HTTPError: HTTP Error 503: Service Unavailable",
+  "новини · Investing · 10 бр. за 0.15с",
   "новини · MarketWatch · 10 бр. за 0.03с",
   "новини · Mining.com · 36 бр. за 0.16с",
-  "новини · Yahoo долар · 16 бр. за 0.12с",
-  "новини · Yahoo злато · 17 бр. за 0.09с",
+  "новини · Yahoo долар · 16 бр. за 0.1с",
+  "новини · Yahoo злато · 17 бр. за 0.08с",
   "новини · български ред: 113 от 200 · махнати по език: 0"
  ],
  "novini": [
@@ -1023,19 +1030,6 @@
    "bg": null
   },
   {
-   "zaglavie": "Texas taps rainy-day fund for $500M gold buy",
-   "vryzka": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5tdDk2d1hmU1Q3eklrLThLXzQ1azl2b3Faem9KazRFZFpydHBEQW8wSzhoTWl0dUplMlJhNEVNRndMZ0tBbDdjU2FzckFiWjdDNWdCYllrUkk2ZVd3MldaM3lxRjhmeFNReDBEaGs0SkM4amM2SXc?oc=5",
-   "izvor": "Mining.com",
-   "chas": "2026-12-11T21:32:51Z",
-   "vazhnost": 2,
-   "za": "злато",
-   "emisiya": "Google злато",
-   "chas_ot_iztochnika": true,
-   "duma": "gold",
-   "zashto": "Пряко за златото.",
-   "bg": null
-  },
-  {
    "zaglavie": "COVID cases are spiking as a new ‘perijove’ variant looks ‘primed to infect more people’",
    "vryzka": "https://www.marketwatch.com/story/covid-cases-are-rising-with-a-new-variant-thats-primed-to-infect-more-people-f2464007?mod=mw_rss_topstories",
    "izvor": "MarketWatch",
@@ -1576,6 +1570,19 @@
    "vazhnost": 2,
    "za": "злато",
    "emisiya": "Google злато",
+   "chas_ot_iztochnika": true,
+   "duma": "gold",
+   "zashto": "Пряко за златото.",
+   "bg": null
+  },
+  {
+   "zaglavie": "Texas taps rainy-day fund for $500M gold buy",
+   "vryzka": "https://www.mining.com/texas-taps-rainy-day-fund-for-500m-gold-buy/",
+   "izvor": "Mining.com",
+   "chas": "2026-12-11T19:22:00Z",
+   "vazhnost": 2,
+   "za": "злато",
+   "emisiya": "Mining.com",
    "chas_ot_iztochnika": true,
    "duma": "gold",
    "zashto": "Пряко за златото.",
