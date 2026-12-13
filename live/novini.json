@@ -1,46 +1,65 @@
 {
- "kogato": "2026-12-13T10:01:22Z",
- "sekundi": 0.63,
+ "kogato": "2026-12-13T10:12:22Z",
+ "sekundi": 0.52,
  "broi": 200,
- "novi_tozi_pyt": 0,
+ "novi_tozi_pyt": 6,
  "iztochnici_ok": [
   "Fed всички",
+  "Fed речи",
   "MarketWatch",
   "Investing",
-  "Fed речи",
   "Fed политика",
   "Mining.com",
   "Yahoo злато",
-  "Yahoo долар",
   "CNBC",
-  "FT пазари"
+  "Yahoo долар",
+  "FT пазари",
+  "Google злато",
+  "Google Fed"
  ],
- "iztochnici_padnali": [
-  {
-   "ime": "Google Fed",
-   "greshka": "HTTPError: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "ime": "Google злато",
-   "greshka": "HTTPError: HTTP Error 429: Too Many Requests"
-  }
- ],
+ "iztochnici_padnali": [],
  "belezhki": [
-  "новини · CNBC · 30 бр. за 0.24с",
-  "новини · FT пазари · 25 бр. за 0.57с",
+  "новини · CNBC · 30 бр. за 0.26с",
+  "новини · FT пазари · 25 бр. за 0.29с",
   "новини · Fed всички · 12 бр. за 0.07с",
   "новини · Fed политика · 15 бр. за 0.11с",
-  "новини · Fed речи · 15 бр. за 0.1с",
-  "новини · Google Fed · ПАДНА: HTTPError: HTTP Error 429: Too Many Requests",
-  "новини · Google злато · ПАДНА: HTTPError: HTTP Error 429: Too Many Requests",
-  "новини · Investing · 10 бр. за 0.1с",
-  "новини · MarketWatch · 10 бр. за 0.09с",
-  "новини · Mining.com · 36 бр. за 0.21с",
-  "новини · Yahoo долар · 16 бр. за 0.24с",
-  "новини · Yahoo злато · 19 бр. за 0.23с",
-  "новини · български ред: 138 от 200 · махнати по език: 0"
+  "новини · Fed речи · 15 бр. за 0.07с",
+  "новини · Google Fed · 40 бр. за 0.41с",
+  "новини · Google злато · 40 бр. за 0.43с",
+  "новини · Investing · 10 бр. за 0.09с",
+  "новини · MarketWatch · 10 бр. за 0.08с",
+  "новини · Mining.com · 36 бр. за 0.24с",
+  "новини · Yahoo долар · 16 бр. за 0.28с",
+  "новини · Yahoo злато · 19 бр. за 0.26с",
+  "новини · български ред: 140 от 200 · махнати по език: 1"
  ],
  "novini": [
+  {
+   "zaglavie": "Gold Rate Today in Kulgam (13 Dec 2026)",
+   "vryzka": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA4dHg1VFBxR1YyenFFcDQxUlVEbmVkTzFvTWwxZEFja1Q1eEp1Mm90c3JRYk5MY1Qxd1lxcmpfVGQ4UmhQal9Mb3dEVmJHcmhQZXZfNFBHakc0QWpUc082VmI5TlJ1UG5FS1YtbVhSYw?oc=5",
+   "izvor": "Kotak Neo",
+   "chas": "2026-12-13T09:30:04Z",
+   "vazhnost": 3,
+   "za": "злато",
+   "emisiya": "Google злато",
+   "chas_ot_iztochnika": true,
+   "duma": "rate",
+   "zashto": "Лихвите са прекият съперник на златото: то не носи доход и поевтинява, когато другаде плащат повече.",
+   "bg": "Цената на златото днес"
+  },
+  {
+   "zaglavie": "META_TITLE_QUOTE - Yahoo Finance",
+   "vryzka": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9LRXk3WmZ5Y1MwZVR2TUhJNEJYakk2Z3ZPbHkyWklVNkdJTnB3bjBpb0ctRzhrUzNhUmstaFJfUkJ0SVZ3VmRGTVJGS3F3aG95?oc=5",
+   "izvor": "Yahoo Finance",
+   "chas": "2026-12-13T09:24:36Z",
+   "vazhnost": 1,
+   "za": "злато",
+   "emisiya": "Google злато",
+   "chas_ot_iztochnika": true,
+   "duma": null,
+   "zashto": null,
+   "bg": null
+  },
   {
    "zaglavie": "US futures head lower as markets weigh Fed rate hike and more increases to come",
    "vryzka": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOU2k3aldnYXhtNElQOVI3UWx2SUtucWUzcWRIMllTZ0Q0VG1jNDJXX3dDUF9OLXBhcUFkZXUycUYwczU3ZExzQ0NXSlZoQkRYLUowUlp5WmoybFNteWhsNHM3eTViakJFTjZZQktkaTVLa2NjdFF1VnRScTlDdEs4M05TMUpESGM?oc=5",
@@ -92,6 +111,32 @@
    "duma": "fed",
    "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
    "bg": "Решението на Фед за лихвата"
+  },
+  {
+   "zaglavie": "Gold Rate Today in Delhi, 13 Dec 2026 - Live 18K, 22K & 24K Gold Prices",
+   "vryzka": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5tdVRSUW1ETVdwUmFXdEtjN29rY2JDUG53RmRWbGhJY2swLXpUYUVnZlpINFFKMWhjMlE2cWtxcm9KMDVGRGxtVDF4NFNuQUlUNDBrZWdXZ09NUEp4SGNUZDB6QTdCTnFVU3lLaTN3?oc=5",
+   "izvor": "Kotak Neo",
+   "chas": "2026-12-13T08:49:22Z",
+   "vazhnost": 3,
+   "za": "злато",
+   "emisiya": "Google злато",
+   "chas_ot_iztochnika": true,
+   "duma": "rate",
+   "zashto": "Лихвите са прекият съперник на златото: то не носи доход и поевтинява, когато другаде плащат повече.",
+   "bg": "Цената на златото днес"
+  },
+  {
+   "zaglavie": "Gold Rate Today in Andhra Pradesh, 13 Dec 2026 - Live 18K, 22K & 24K Gold Prices",
+   "vryzka": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBraWV6cU44ZXVkSl9GVEVrR0lHYnFfQVItdFRremJXREIxZkdEaWJMVk55bWp0ODN4LUhScU92ck1mNy0tQ1RWOWU1c19saEc4WVlOQnVZM3hDaUt6YnU5NWQzSXVFNjBBUWsxOUdUMGRnNllqR1FoajBB?oc=5",
+   "izvor": "Kotak Neo",
+   "chas": "2026-12-13T08:41:36Z",
+   "vazhnost": 3,
+   "za": "злато",
+   "emisiya": "Google злато",
+   "chas_ot_iztochnika": true,
+   "duma": "rate",
+   "zashto": "Лихвите са прекият съперник на златото: то не носи доход и поевтинява, когато другаде плащат повече.",
+   "bg": "Цената на златото днес"
   },
   {
    "zaglavie": "Gold Loans Overtakes Personal Loans To Become India's Second-largest Retail Credit Segment",
@@ -237,6 +282,32 @@
    "bg": "Доларът поскъпва"
   },
   {
+   "zaglavie": "Gold Rate Today in Cooch Behar, 13 Dec 2026 - Live 18K, 22K & 24K Gold Prices",
+   "vryzka": "https://news.google.com/rss/articles/CBMidkFVX3lxTE51SVNyaHNzbl8tbW1LTUQzRkVWMGFZOW1Yb0xnZFZWbFVVZDN5ZS1FdEEtMVdZSldyVXM2V1FXZVNLX1ptT1JwTXVrVks0cmhabWVtVFdudTAydXd5Y1otdnByVXhwY0gwM3VpS0J1SDU1XzBDWXc?oc=5",
+   "izvor": "Kotak Neo",
+   "chas": "2026-12-13T08:03:58Z",
+   "vazhnost": 3,
+   "za": "злато",
+   "emisiya": "Google злато",
+   "chas_ot_iztochnika": true,
+   "duma": "rate",
+   "zashto": "Лихвите са прекият съперник на златото: то не носи доход и поевтинява, когато другаде плащат повече.",
+   "bg": "Цената на златото днес"
+  },
+  {
+   "zaglavie": "Gold Rate Today in Pune, 13 Dec 2026 - Live 18K, 22K & 24K Gold Prices",
+   "vryzka": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8tblBfQ3RUWmtvUjZBdmNMY1hfenJaeEVXYUFWOE96Z1FVTTZfNXhibFUwYUVkYnRZR013NzhNNEp0bWo4R1B1YkNuVVBSVGZBQWNUdUtwOWtqVVdPbHZvRC1tNlBzeHBMNERuTg?oc=5",
+   "izvor": "Kotak Neo",
+   "chas": "2026-12-13T07:51:10Z",
+   "vazhnost": 3,
+   "za": "злато",
+   "emisiya": "Google злато",
+   "chas_ot_iztochnika": true,
+   "duma": "rate",
+   "zashto": "Лихвите са прекият съперник на златото: то не носи доход и поевтинява, когато другаде плащат повече.",
+   "bg": "Цената на златото днес"
+  },
+  {
    "zaglavie": "Gold prices at JD76.50 per gram in local market",
    "vryzka": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5LY0Z6VkNyUUZsNDZRRTBWdU9qTF8xUFpBdU5YYVQ0RWV2RWF6dHplNU54SF9UaEhab082cGpGSkphcW1zSm1vRlExMEQ1dw?oc=5",
    "izvor": "Ammon News",
@@ -248,19 +319,6 @@
    "duma": "gold",
    "zashto": "Пряко за златото.",
    "bg": null
-  },
-  {
-   "zaglavie": "Gold Rate Today in Pune, 13 Dec 2026 - Live 18K, 22K & 24K Gold Prices",
-   "vryzka": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8tblBfQ3RUWmtvUjZBdmNMY1hfenJaeEVXYUFWOE96Z1FVTTZfNXhibFUwYUVkYnRZR013NzhNNEp0bWo4R1B1YkNuVVBSVGZBQWNUdUtwOWtqVVdPbHZvRC1tNlBzeHBMNERuTg?oc=5",
-   "izvor": "Kotak Neo",
-   "chas": "2026-12-13T07:32:44Z",
-   "vazhnost": 3,
-   "za": "злато",
-   "emisiya": "Google злато",
-   "chas_ot_iztochnika": true,
-   "duma": "rate",
-   "zashto": "Лихвите са прекият съперник на златото: то не носи доход и поевтинява, когато другаде плащат повече.",
-   "bg": "Цената на златото днес"
   },
   {
    "zaglavie": "Gold Rate Today in Rajkot (13 Dec 2026)",
@@ -289,6 +347,19 @@
    "bg": null
   },
   {
+   "zaglavie": "Gold Rate Today in Bongaigaon (13 Dec 2026)",
+   "vryzka": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9XTUludGFXRXQ1SUI0NlBqd0E3ZGU4Q3llZ0tBR3pEVkY4eHZ0X09jYlRwRVU3cnNFdVE2a1NJVWVqbGRZVHh6azBIbXpmbElqd2F0ZGVTcXpDcndjOUxuNlYxX0ptZ0NLbWxKek5WWnAwVEJF?oc=5",
+   "izvor": "Kotak Neo",
+   "chas": "2026-12-13T07:20:49Z",
+   "vazhnost": 3,
+   "za": "злато",
+   "emisiya": "Google злато",
+   "chas_ot_iztochnika": true,
+   "duma": "rate",
+   "zashto": "Лихвите са прекият съперник на златото: то не носи доход и поевтинява, когато другаде плащат повече.",
+   "bg": "Цената на златото днес"
+  },
+  {
    "zaglavie": "Analysis: Fed signals tougher 2027 for borrowers, deals",
    "vryzka": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVkVZQ3huc0xBcEJVVlE2dkdrdlhTVlNUR1JqRjR4cFNGZzRLVEVVQkx6ZXE0dHNCUzk1LUhVc2dGbE15WHZ6MHF4NWowLUhGQkdqdm40dFNpcU12UG8xMnltT2pab0FSbjJCVHpNV1ZEcjVwMnpOeEM2aUlaV1V5ODNkMUdVa0hhSG0yT0tEemMza0RCc0lTRTdPbmk2aUJydml1TFM2NA?oc=5",
    "izvor": "Retail Customer Experience",
@@ -300,6 +371,19 @@
    "duma": "fed",
    "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
    "bg": "За лихвата на Фед"
+  },
+  {
+   "zaglavie": "Gold Rate Today in Jagatsinghpur, 13 Dec 2026 - Live 18K, 22K & 24K Gold Prices",
+   "vryzka": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBHOGEtNkdxWkZORVljV01nLUp4c0hWbjd6QlRORDR3bmdSQlJvbExoZ3FYSjloRFVOQUxFRjBVSHN5MGFWck1DR3ZSV1lFRFFrVkhqZnZsZ05DaWxfclM3TXBsMDdWQlA1WWxRY3ZYeUF6bklKdERMag?oc=5",
+   "izvor": "Kotak Neo",
+   "chas": "2026-12-13T07:17:34Z",
+   "vazhnost": 3,
+   "za": "злато",
+   "emisiya": "Google злато",
+   "chas_ot_iztochnika": true,
+   "duma": "rate",
+   "zashto": "Лихвите са прекият съперник на златото: то не носи доход и поевтинява, когато другаде плащат повече.",
+   "bg": "Цената на златото днес"
   },
   {
    "zaglavie": "Gold Rate Today in Bangalore, 13 Dec 2026 - Live 18K, 22K & 24K Gold Prices",
@@ -394,7 +478,7 @@
   },
   {
    "zaglavie": "Gold bullion on track for worst performance since 2013, price fell 31%, another 15% dip likely—What should investors do?",
-   "vryzka": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPR2loNzV3UnJaU0o5VmNabE9tcnZlTzFOWS0wZ3RrRTdoazNCV3VOVmJGSVhzMjhzLUg5VHhQVktpaU5XVWVfNExCRWVwLUJaMkk5ZFpfOXNyRVhXaFlxMkpiSHhvUURyQjVwb1FwQkIxOXNrVjNocEFIeVo0M3FFRUNmY0pwczRnbUlqZUlxMXoyOFpkY0tsZkdxSkdGbXVtMkVKMTJyci1zY08tTktoOVFORnZfOWpLbFFaeFlzTnp5bGFNanV2Nm91RUJDOXdTcEVFcmNCc2FGZW10bDNTSS13SEFRWWQ3WVBQd0RaalNTZjV0dVU4Yl8xMDhoNFJwRG81d09n0gGGAkFVX3lxTE9HaWg3NXdSclpTSjlWY1psT21ydmVPMU5ZLTBndGtFN2hrM0JXdU5WYkZJWHMyOHMtSDlUeFBWS2lpTldVZV80TEJFZXAtQloySTlkWl85c3JFWFdoWXEySmJIeG9RRHJCNXBvUXBCQjE5c2tWM2hwQUh5WjQzcUVFQ2ZjSnBzNGdtSWplSXExejI4WmRjS2x",
+   "vryzka": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQTVlDS1BVNjExZDczTFI4RXVHdmZRUnkxaF9rbWZnT040bzFWaHRJU2xuSlptRDBtaVRUemFOTmFwN1cyZFpVWENZNlBGRkl3cVdZVlYybnhkUzBXekNnWjV3SUM1RXBTOGx3S2dEOUxSLTRrN3RDRl9rR0lubE5qM05vNXV0NTRVZEluMzRSbHRqaWJyYm1KbmQ2UWVzNmo2cmYxdzZwT3k2QW1Ta0kxa2RRYkNEUS10N2ZLaDRYZDVzN1FEWkNwXzQ1dWh2TjU4Y3d1Y2dIci1KWGRuNmhkWllqTXhIT1RfRTd3dHJWZFhodTNTX3hUd0ZETEc4Umxn0gGGAkFVX3lxTE9HaWg3NXdSclpTSjlWY1psT21ydmVPMU5ZLTBndGtFN2hrM0JXdU5WYkZJWHMyOHMtSDlUeFBWS2lpTldVZV80TEJFZXAtQloySTlkWl85c3JFWFdoWXEySmJIeG9RRHJCNXBvUXBCQjE5c2tWM2hwQUh5WjQzcUVFQ2ZjSnBzNGdtSWplSXExejI4WmRjS2xmR3FKR0Z",
    "izvor": "Livemint",
    "chas": "2026-12-13T06:40:51Z",
    "vazhnost": 2,
@@ -456,19 +540,6 @@
    "duma": "gold",
    "zashto": "Пряко за златото.",
    "bg": "Златото поевтинява"
-  },
-  {
-   "zaglavie": "Gold Rate Today in Delhi, 13 Dec 2026 - Live 18K, 22K & 24K Gold Prices",
-   "vryzka": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5tdVRSUW1ETVdwUmFXdEtjN29rY2JDUG53RmRWbGhJY2swLXpUYUVnZlpINFFKMWhjMlE2cWtxcm9KMDVGRGxtVDF4NFNuQUlUNDBrZWdXZ09NUEp4SGNUZDB6QTdCTnFVU3lLaTN3?oc=5",
-   "izvor": "Kotak Neo",
-   "chas": "2026-12-13T06:17:07Z",
-   "vazhnost": 3,
-   "za": "злато",
-   "emisiya": "Google злато",
-   "chas_ot_iztochnika": true,
-   "duma": "rate",
-   "zashto": "Лихвите са прекият съперник на златото: то не носи доход и поевтинява, когато другаде плащат повече.",
-   "bg": "Цената на златото днес"
   },
   {
    "zaglavie": "Gold price outlook for 2027: can prices recover after a 16% fall through November?",
@@ -822,19 +893,6 @@
    "bg": "Цената на златото днес"
   },
   {
-   "zaglavie": "Gold Rate Today in Andhra Pradesh, 13 Dec 2026 - Live 18K, 22K & 24K Gold Prices",
-   "vryzka": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBraWV6cU44ZXVkSl9GVEVrR0lHYnFfQVItdFRremJXREIxZkdEaWJMVk55bWp0ODN4LUhScU92ck1mNy0tQ1RWOWU1c19saEc4WVlOQnVZM3hDaUt6YnU5NWQzSXVFNjBBUWsxOUdUMGRnNllqR1FoajBB?oc=5",
-   "izvor": "Kotak Neo",
-   "chas": "2026-12-13T03:05:34Z",
-   "vazhnost": 3,
-   "za": "злато",
-   "emisiya": "Google злато",
-   "chas_ot_iztochnika": true,
-   "duma": "rate",
-   "zashto": "Лихвите са прекият съперник на златото: то не носи доход и поевтинява, когато другаде плащат повече.",
-   "bg": "Цената на златото днес"
-  },
-  {
    "zaglavie": "Gold Rate Today in Jammu: 22K & 24K Gold Rates | 13 December 2026",
    "vryzka": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1sb0xPYS1wczBUazdDTVJpNnRrcmx0UXpuZzVDWWpSQVFkLWtickFHOE54c1lMNmRYS0NYRGhkQXNhR3JxNDN3QUVBQm5xazVRSXZDbE5IdmtXWmxWSWNsOWdvVjhnQ2RLa2JuemJyVnM?oc=5",
    "izvor": "NDTV Profit",
@@ -1008,6 +1066,19 @@
    "vryzka": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5jODVLLTlNWGVRVmdra1hlN1lLRE1YM2dTYnVvY3MzLUc0UzJ6UVg0RHZjWnhNZHMyclBQQ01FWE5UN0NYbkVsVTJ3UUdiYktZcDNPSXh4SjlZRDdNcWNKSXBpLUpYSXJLSVlvc1JvRHpmUGs?oc=5",
    "izvor": "Kotak Neo",
    "chas": "2026-12-13T01:11:28Z",
+   "vazhnost": 3,
+   "za": "злато",
+   "emisiya": "Google злато",
+   "chas_ot_iztochnika": true,
+   "duma": "rate",
+   "zashto": "Лихвите са прекият съперник на златото: то не носи доход и поевтинява, когато другаде плащат повече.",
+   "bg": "Цената на златото днес"
+  },
+  {
+   "zaglavie": "Gold Rate Today in Gwalior, 12 Dec 2026 - Live 18K, 22K & 24K Gold Prices",
+   "vryzka": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5XTHhBVFNkRXZHSU1aTmo1UVlZb0ZSY2o5T2piSE1PM1A3LXkxbkFmaVBxRGJNREZDYVRKR0VtNGtZYTk5QVdLYmZqQ01GSjJGOWYzQ013QjhSMXpZaXk2eENrSnE0bzBlWm5yMEwtdjU?oc=5",
+   "izvor": "Kotak Neo",
+   "chas": "2026-12-13T01:07:45Z",
    "vazhnost": 3,
    "za": "злато",
    "emisiya": "Google злато",
@@ -2447,84 +2518,6 @@
    "bg": null
   },
   {
-   "zaglavie": "Gold Rate Today in Bokaro (12 Dec 2026)",
-   "vryzka": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1UYUMtaFRnclFOTF9ENU90SHNDQTd2SjlLeURwZGxOOXJQMnYwekNZT21mTVZVLTBwbTh2ZXlSV1Q2R2J1V0pfZHpJZElQelNmSVFKeWRBcW1Ia1RhMFJZT3ptaG9ob2taSVBESkRIbw?oc=5",
-   "izvor": "Kotak Neo",
-   "chas": "2026-12-12T14:56:31Z",
-   "vazhnost": 3,
-   "za": "злато",
-   "emisiya": "Google злато",
-   "chas_ot_iztochnika": true,
-   "duma": "rate",
-   "zashto": "Лихвите са прекият съперник на златото: то не носи доход и поевтинява, когато другаде плащат повече.",
-   "bg": "Цената на златото днес"
-  },
-  {
-   "zaglavie": "Rate Bump Likely To Impact Supply Chain Issues",
-   "vryzka": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbjQ1LUpCcEZIN0JkOHhWV1RqTGxpbEV1VmZYakpGQVlidFNocTNQRWN3bkJDTVMtbDF2Z25vRXJvZ2d5djl2alRnYWFYMDNOZjRMNXphVXdhRUQ1eXdnN1h1ajgxVHFjeFpmM3ZtZUdZWHZfR2FneFJtRVpLenVHcmFjWjhFRU83a1c0TA?oc=5",
-   "izvor": "KCCR-AM",
-   "chas": "2026-12-12T14:41:08Z",
-   "vazhnost": 3,
-   "za": "лихви",
-   "emisiya": "Google Fed",
-   "chas_ot_iztochnika": true,
-   "duma": "rate",
-   "zashto": "Лихвите са прекият съперник на златото: то не носи доход и поевтинява, когато другаде плащат повече.",
-   "bg": null
-  },
-  {
-   "zaglavie": "Gold Reserve Ltd. (GRZ.V) stock price, news, quote and history",
-   "vryzka": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5zZVpLQktSLWpyaktOUWZ0Nk9OR0VGR3N5UHd2UEFPeldHT2xPbWNZdF9kZGJhZGtaNjVIdmNTai1MamRtQkd5YVdnWjRCak9nYk5V?oc=5",
-   "izvor": "Yahoo Finance Australia",
-   "chas": "2026-12-12T14:37:27Z",
-   "vazhnost": 2,
-   "za": "злато",
-   "emisiya": "Google злато",
-   "chas_ot_iztochnika": true,
-   "duma": "gold",
-   "zashto": "Пряко за златото.",
-   "bg": null
-  },
-  {
-   "zaglavie": "‘I’m tired of being gouged’: Buying an SUV could break my ‘rate lock’ and double my $1,700 car insurance. What can I do?",
-   "vryzka": "https://www.marketwatch.com/story/im-tired-of-being-gouged-buying-an-suv-could-break-my-rate-lock-and-double-my-1-700-car-insurance-what-can-i-do-1638e5f8?mod=mw_rss_topstories",
-   "izvor": "MarketWatch",
-   "chas": "2026-12-12T14:30:00Z",
-   "vazhnost": 3,
-   "za": "лихви",
-   "emisiya": "MarketWatch",
-   "chas_ot_iztochnika": true,
-   "duma": "rate",
-   "zashto": "Лихвите са прекият съперник на златото: то не носи доход и поевтинява, когато другаде плащат повече.",
-   "bg": null
-  },
-  {
-   "zaglavie": "Trump Says Fed Is Trying ‘To Kill’ US Economy After Central Bank Hikes Rates — Morningstar Expects One More Increase Before Cuts",
-   "vryzka": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeDhyMHFyRzRZaHVwRUxlTDdkUDNqYWM0cjFFbkFHNXNhZXJrVUxvNXhPUnVIcWs2eVgzcnNteGZJMmNGRURVMllKNml5QnVxd3czLTBBZXpZUEtBNmxfTXZwNFdqSWl2MFMxM2psdkZHS0swN2RUbUpVc19udTZUUjdHQjdBY2hCZmQ1TVEzS21sbkJIVk5EaTRIWElkQ21UajhRdTE2VXd6M3NyeWh5UEdCanRmZw?oc=5",
-   "izvor": "Stocktwits",
-   "chas": "2026-12-12T14:25:43Z",
-   "vazhnost": 3,
-   "za": "лихви",
-   "emisiya": "Google Fed",
-   "chas_ot_iztochnika": true,
-   "duma": "fed",
-   "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
-   "bg": "Тръмп и лихвата на Фед"
-  },
-  {
-   "zaglavie": "Gold Rate Today in Goalpara (12 Dec 2026)",
-   "vryzka": "https://news.google.com/rss/articles/CBMickFVX3lxTE1MN0pzaHluZ0ZOTW9hdzhHNndCZThpQ2FDRnBLN1pFcFVOVGt0eGg3LVhkeGVhYVRUUjZndkppenNyaXk3NksxVC10Z0dFNC1MRlA3NUt5SDJsUDFQRy10Z1NETW9pYnZSY3VSZTVKaG5TZw?oc=5",
-   "izvor": "Kotak Neo",
-   "chas": "2026-12-12T14:24:35Z",
-   "vazhnost": 3,
-   "za": "злато",
-   "emisiya": "Google злато",
-   "chas_ot_iztochnika": true,
-   "duma": "rate",
-   "zashto": "Лихвите са прекият съперник на златото: то не носи доход и поевтинява, когато другаде плащат повече.",
-   "bg": "Цената на златото днес"
-  },
-  {
    "zaglavie": "Cook, Continuous Improvement in Financial Stability Analysis",
    "vryzka": "https://www.federalreserve.gov/newsevents/speech/cook20261211a.htm",
    "izvor": "Fed",
@@ -2642,6 +2635,6 @@
    "bg": "Протокол на Фед за сконтовия процент (лихвата по заемите за банките)"
   }
  ],
- "s_bg_red": 138,
- "mahnati_ezik": 0
+ "s_bg_red": 140,
+ "mahnati_ezik": 1
 }
