@@ -1,39 +1,69 @@
 {
- "kogato": "2026-12-13T02:55:57Z",
- "sekundi": 0.63,
+ "kogato": "2026-12-13T03:06:56Z",
+ "sekundi": 0.6,
  "broi": 200,
- "novi_tozi_pyt": 4,
+ "novi_tozi_pyt": 2,
  "iztochnici_ok": [
-  "Fed политика",
-  "Fed речи",
-  "MarketWatch",
-  "Fed всички",
   "Investing",
-  "Mining.com",
+  "Fed речи",
+  "Fed политика",
+  "MarketWatch",
   "Yahoo долар",
   "Yahoo злато",
-  "FT пазари",
+  "Mining.com",
   "CNBC",
-  "Google злато",
-  "Google Fed"
+  "FT пазари",
+  "Google Fed",
+  "Google злато"
  ],
- "iztochnici_padnali": [],
+ "iztochnici_padnali": [
+  {
+   "ime": "Fed всички",
+   "greshka": "HTTPError: HTTP Error 404: Not Found"
+  }
+ ],
  "belezhki": [
-  "новини · CNBC · 30 бр. за 0.4с",
+  "новини · CNBC · 30 бр. за 0.31с",
   "новини · FT пазари · 25 бр. за 0.33с",
-  "новини · Fed всички · 12 бр. за 0.19с",
+  "новини · Fed всички · ПАДНА: HTTPError: HTTP Error 404: Not Found",
   "новини · Fed политика · 15 бр. за 0.11с",
-  "новини · Fed речи · 15 бр. за 0.12с",
+  "новини · Fed речи · 15 бр. за 0.1с",
   "новини · Google Fed · 40 бр. за 0.46с",
-  "новини · Google злато · 40 бр. за 0.54с",
-  "новини · Investing · 10 бр. за 0.21с",
-  "новини · MarketWatch · 10 бр. за 0.12с",
-  "новини · Mining.com · 36 бр. за 0.23с",
-  "новини · Yahoo долар · 16 бр. за 0.24с",
-  "новини · Yahoo злато · 19 бр. за 0.29с",
+  "новини · Google злато · 40 бр. за 0.53с",
+  "новини · Investing · 10 бр. за 0.09с",
+  "новини · MarketWatch · 10 бр. за 0.13с",
+  "новини · Mining.com · 36 бр. за 0.3с",
+  "новини · Yahoo долар · 16 бр. за 0.18с",
+  "новини · Yahoo злато · 19 бр. за 0.23с",
   "новини · български ред: 124 от 200 · махнати по език: 2"
  ],
  "novini": [
+  {
+   "zaglavie": "Stocks slide as Fed raises rates and AI worries deepens: Weekly Market Recap",
+   "vryzka": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE50dlllRFlHbDNLOHJDYm5HS0ljWl83MnZ3dmJ3QTV1TGpOZHJFOWNyU0laWC1RalQ3UFFka2UwOTJUOHlkZ3I2UkF3WnM4VHN6WGhkcHdiekxOSUtKam40YzFR?oc=5",
+   "izvor": "Beansprout",
+   "chas": "2026-12-13T02:57:27Z",
+   "vazhnost": 3,
+   "za": "лихви",
+   "emisiya": "Google Fed",
+   "chas_ot_iztochnika": true,
+   "duma": "fed",
+   "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
+   "bg": "Акциите падат на фона на вдигането на лихвата от Фед"
+  },
+  {
+   "zaglavie": "Gold Rate Today, December 13 In Maharashtra Cities: Check 24K, 22K, 18K Prices In Mumbai, Thane, Pune, Shirdi, Nagpur, And More",
+   "vryzka": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNTHhkY0JYRFdOSTZjMEk4QlpnWmZseC1Vc0k3ZlFKaXVqZEJ4Mk54Z1B0NHpaT2RaNEUtRUhkU2M0d2NkalluZ041QWx6WTV2YXNobjBndmVmdFE1aFdlQnJzTUhCSXBaZXNtbzBvbks0NzJ2T1ZpejRva3RxeG9iZVp0cWppM2V4blpzT2N0UDItSHcwZjc3NnZEZU5rY2FxZ244eVh5REhlaVppR05HRllnMTdiOTY1WDJiaUM5bFA5a0FJVDJlT2E1NXNzUWtCT2dHTm1QZlpyaXE2b2t1Z1g3UEg3VDc0aU5sRWVOa1h6UjZq0gH8AUFVX3lxTE90RC11ZFBLR1JubWlNdU1ZM0VUQkdqODhzNXc5Mmh3QkhQRmtrQ3RwZUJfSFR0cWZ2TzJsVUVha0w4bThKcy1NcjhRbFJrWkhVVTBqYS1WYWlPRHQ2R0IxQWM4TnZ0X0lrSUE0MzVGbmt3dFF5blQ1UGFxakRac0JzRFQtSWFVVzlRSU5MRzItTDBOdklHWllVd3g2TVpOZTlWNC0waU0tcnd",
+   "izvor": "NDTV Profit",
+   "chas": "2026-12-13T02:51:52Z",
+   "vazhnost": 3,
+   "za": "злато",
+   "emisiya": "Google злато",
+   "chas_ot_iztochnika": true,
+   "duma": "rate",
+   "zashto": "Лихвите са прекият съперник на златото: то не носи доход и поевтинява, когато другаде плащат повече.",
+   "bg": "Цената на златото днес"
+  },
   {
    "zaglavie": "Gold, silver prices today, 13 December: Check retail rates of 24K, 22K gold, 999 silver in Delhi, Mumbai and Kolkata",
    "vryzka": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQYVRxWXhocDJ0cnBJcnlpMUJCeDZ1SkJaOWhPUER5M08tcGkya3ZsUEJ4aE5tUDlCc1Z0Zlp2ajJxVzQ1emJwdDJXWE5jZkh3bXEzLWVDT3JWczNVZFhGVDRqYWF5SVNYd2tYZGM2cnBtX3RJcDR3WmN3WDViNzA4YlhpQ3ZiLVF2V2NLd1VrWkRSLVlqWXlrN1NQNXFXek84ZW9famUtV0V0ZkFLdm95ZHo1cHBaUWlDSmNZcENMQjhScG54eUExQ21JQU9jcWFwZXZVOWhUM0QzekRTZFNXdEFqVkJ2YzVmalRzek5nN1Q2ZFU?oc=5",
@@ -1400,19 +1430,6 @@
    "bg": null
   },
   {
-   "zaglavie": "Gold prices up but still lacking earlier luster",
-   "vryzka": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNYmJmcE5ScnFFTG1KR1hYQnVKallieTBSbVItRXFDMUxkUnVBYUlJOVFwc2tpOXlHVVBRVnFmSHJuTndldnlEb2hYeVo3OTNBMWZDcTlpNUc3Y01rM2k2UVBQWHFPSmJpMUROTFJmNXBlSUF6ckt6N1RxNnFDWXVvR00xV3E5dVpQR1NXRWdfckdDT2F2RExYNkRiZTJCV0E?oc=5",
-   "izvor": "Elko Daily Free Press",
-   "chas": "2026-12-12T15:00:00Z",
-   "vazhnost": 2,
-   "za": "злато",
-   "emisiya": "Google злато",
-   "chas_ot_iztochnika": true,
-   "duma": "gold",
-   "zashto": "Пряко за златото.",
-   "bg": "Златото поскъпва"
-  },
-  {
    "zaglavie": "A 'Darwinian market' is coming, and Fed is the reason",
    "vryzka": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMUZESTJ0UnVXOVN3YkdZdWp4R2EyY05vUGlRRUNydl91VGE3bWhZM3lqRi14clpqSjhNMFdFRTNrYkU5bWoyd1dwVEphUE9VM2FKZC1nSDNCSnRVUmVCZmdLaFdtQWlfdl92Z0NSQ3RwODd0anhwTGk5dUR6aGM4ck5PWkF2aG96WnRNbzVRdjQyWkgwZm80aVlR?oc=5",
    "izvor": "CoinDesk",
@@ -2503,19 +2520,6 @@
    "duma": "gold",
    "zashto": "Пряко за златото.",
    "bg": "Златото поевтинява"
-  },
-  {
-   "zaglavie": "Gold Mine Permitting: Why Timelines Vary By Region",
-   "vryzka": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeFBxeXVGbm0wc3JweVNvbXZpVWhleFdBNmFMZDdIMUFHR1MwVjJyanBMUk5XM0d4LVcwUlRZNjFQbjV0NE1mRko4aU9INnBtVF9LWXpfTGJIWmpLYkhmM1ZibXNHRGZzNm9YXy1PRXdvd3JVR0RQTXRkaWNGbDlVVllhSFRvRnMyQlhkX216WU9Ja1NS?oc=5",
-   "izvor": "Seeking Alpha",
-   "chas": "2026-12-12T07:20:00Z",
-   "vazhnost": 2,
-   "za": "злато",
-   "emisiya": "Google злато",
-   "chas_ot_iztochnika": true,
-   "duma": "gold",
-   "zashto": "Пряко за златото.",
-   "bg": "Новина от минния бранш (злато)"
   },
   {
    "zaglavie": "Cook, Continuous Improvement in Financial Stability Analysis",
