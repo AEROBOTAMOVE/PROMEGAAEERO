@@ -1,39 +1,59 @@
 {
- "kogato": "2026-12-14T14:51:32Z",
- "sekundi": 0.59,
+ "kogato": "2026-12-14T15:01:38Z",
+ "sekundi": 0.5,
  "broi": 200,
- "novi_tozi_pyt": 7,
+ "novi_tozi_pyt": 1,
  "iztochnici_ok": [
-  "Fed речи",
-  "Fed политика",
-  "Fed всички",
   "MarketWatch",
+  "Fed политика",
+  "Fed речи",
+  "Fed всички",
+  "Yahoo злато",
   "Yahoo долар",
   "Investing",
-  "Yahoo злато",
-  "CNBC",
   "Mining.com",
   "FT пазари",
-  "Google злато",
-  "Google Fed"
+  "CNBC"
  ],
- "iztochnici_padnali": [],
+ "iztochnici_padnali": [
+  {
+   "ime": "Google злато",
+   "greshka": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "ime": "Google Fed",
+   "greshka": "HTTPError: HTTP Error 429: Too Many Requests"
+  }
+ ],
  "belezhki": [
-  "новини · CNBC · 30 бр. за 0.29с",
-  "новини · FT пазари · 25 бр. за 0.33с",
-  "новини · Fed всички · 12 бр. за 0.08с",
-  "новини · Fed политика · 15 бр. за 0.08с",
-  "новини · Fed речи · 15 бр. за 0.07с",
-  "новини · Google Fed · 40 бр. за 0.46с",
-  "новини · Google злато · 40 бр. за 0.5с",
-  "новини · Investing · 10 бр. за 0.12с",
-  "новини · MarketWatch · 10 бр. за 0.09с",
-  "новини · Mining.com · 36 бр. за 0.3с",
-  "новини · Yahoo долар · 16 бр. за 0.11с",
-  "новини · Yahoo злато · 19 бр. за 0.16с",
-  "новини · български ред: 120 от 200 · махнати по език: 1"
+  "новини · CNBC · 30 бр. за 0.3с",
+  "новини · FT пазари · 25 бр. за 0.28с",
+  "новини · Fed всички · 12 бр. за 0.05с",
+  "новини · Fed политика · 15 бр. за 0.05с",
+  "новини · Fed речи · 15 бр. за 0.04с",
+  "новини · Google Fed · ПАДНА: HTTPError: HTTP Error 429: Too Many Requests",
+  "новини · Google злато · ПАДНА: HTTPError: HTTP Error 429: Too Many Requests",
+  "новини · Investing · 10 бр. за 0.09с",
+  "новини · MarketWatch · 10 бр. за 0.03с",
+  "новини · Mining.com · 36 бр. за 0.15с",
+  "новини · Yahoo долар · 15 бр. за 0.1с",
+  "новини · Yahoo злато · 18 бр. за 0.09с",
+  "новини · български ред: 119 от 200 · махнати по език: 0"
  ],
  "novini": [
+  {
+   "zaglavie": "Inside Marc Benioff’s race to save Salesforce from existential software doom",
+   "vryzka": "https://www.marketwatch.com/story/inside-marc-benioffs-race-to-save-salesforce-from-existential-software-doom-822cb488?mod=mw_rss_topstories",
+   "izvor": "MarketWatch",
+   "chas": "2026-12-14T14:55:00Z",
+   "vazhnost": 1,
+   "za": "общо",
+   "emisiya": "MarketWatch",
+   "chas_ot_iztochnika": true,
+   "duma": null,
+   "zashto": null,
+   "bg": null
+  },
   {
    "zaglavie": "Stocks rise as traders hold out hope for ‘Santa rally’",
    "vryzka": "https://www.ft.com/content/aa064e99-6c4b-4173-bdac-d3c1f9fa7070?syn-25a6b1a6=1",
@@ -932,19 +952,6 @@
    "bg": null
   },
   {
-   "zaglavie": "TNR Gold NSR Royalty Update - Los Azules Receives Strategic Project Status from the European Union",
-   "vryzka": "https://finance.yahoo.com/markets/commodities/articles/tnr-gold-nsr-royalty-los-120000877.html?.tsrc=rss",
-   "izvor": "Yahoo Finance",
-   "chas": "2026-12-14T12:00:00Z",
-   "vazhnost": 2,
-   "za": "злато",
-   "emisiya": "Yahoo злато",
-   "chas_ot_iztochnika": true,
-   "duma": "gold",
-   "zashto": "Пряко за златото.",
-   "bg": "Новина от минния бранш (злато)"
-  },
-  {
    "zaglavie": "Kalo Gold Returns 41.40 g/t Au at Wainikoro, Its Highest-Grade Surface Sample at Vatu Aurum, Fiji",
    "vryzka": "https://finance.yahoo.com/markets/commodities/articles/kalo-gold-returns-41-40-120000749.html?.tsrc=rss",
    "izvor": "Yahoo Finance",
@@ -982,6 +989,19 @@
    "duma": null,
    "zashto": null,
    "bg": null
+  },
+  {
+   "zaglavie": "TNR Gold NSR Royalty Update - Los Azules Receives Strategic Project Status from the European Union",
+   "vryzka": "https://finance.yahoo.com/markets/commodities/articles/tnr-gold-nsr-royalty-los-120000877.html?.tsrc=rss",
+   "izvor": "Yahoo Finance",
+   "chas": "2026-12-14T12:00:00Z",
+   "vazhnost": 2,
+   "za": "злато",
+   "emisiya": "Yahoo злато",
+   "chas_ot_iztochnika": true,
+   "duma": "gold",
+   "zashto": "Пряко за златото.",
+   "bg": "Новина от минния бранш (злато)"
   },
   {
    "zaglavie": "Gold price outlook 2027: Upside potential outweighs downside risks, World Gold Council says",
@@ -2505,19 +2525,6 @@
    "bg": null
   },
   {
-   "zaglavie": "$3,700: Gold retreats as Fed rate-hike bets and USD strength continue to limit upside",
-   "vryzka": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNVEw2ZjF1Vk5oYnB2aEI5YkVmcTVoTkNRQTItRFNrR0JVZDZsa2ZLczAwMVBtOWFHMnBSQUdVZWpxWUVDODZGSXMzSlVuQXRwWDFseFhDeFFyaF9YanlobTFHbVhfeHRzWGZOVXZsNzFBYWdsMGFsSXc0YW8wanJibmRkbnVFY2pIS19LQVBlTlF1MVg0V2o3S2ZUR2tDakJxNFJXU2RkSFNqZUxKYlhHdHBhWllhZlo3RFdWY1Jzd0h2bE16T0ZuTjZiWWNhYVVReVRvTk1KRHhPbHlaRHFZcWpR?oc=5",
-   "izvor": "www.tmgm.com",
-   "chas": "2026-12-14T05:12:22Z",
-   "vazhnost": 3,
-   "za": "злато",
-   "emisiya": "Google злато",
-   "chas_ot_iztochnika": true,
-   "duma": "fed",
-   "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
-   "bg": "Златото поевтинява на фона на очакванията за по-висока лихва от Фед и движението на долара"
-  },
-  {
    "zaglavie": "Cook, Continuous Improvement in Financial Stability Analysis",
    "vryzka": "https://www.federalreserve.gov/newsevents/speech/cook20261211a.htm",
    "izvor": "Fed",
@@ -2635,6 +2642,6 @@
    "bg": "Протокол на Фед за сконтовия процент (лихвата по заемите за банките)"
   }
  ],
- "s_bg_red": 120,
- "mahnati_ezik": 1
+ "s_bg_red": 119,
+ "mahnati_ezik": 0
 }
