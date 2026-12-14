@@ -1,39 +1,59 @@
 {
- "kogato": "2026-12-14T19:33:13Z",
- "sekundi": 0.6,
+ "kogato": "2026-12-14T19:43:30Z",
+ "sekundi": 8.25,
  "broi": 200,
- "novi_tozi_pyt": 4,
+ "novi_tozi_pyt": 2,
  "iztochnici_ok": [
-  "Fed всички",
-  "Fed политика",
   "MarketWatch",
-  "Investing",
   "Mining.com",
-  "Yahoo злато",
+  "Fed всички",
   "Fed речи",
-  "Yahoo долар",
+  "Fed политика",
+  "Investing",
   "CNBC",
-  "FT пазари",
-  "Google злато",
-  "Google Fed"
+  "Yahoo долар",
+  "Yahoo злато",
+  "FT пазари"
  ],
- "iztochnici_padnali": [],
+ "iztochnici_padnali": [
+  {
+   "ime": "Google злато",
+   "greshka": "HTTPError: HTTP Error 503: Service Unavailable"
+  },
+  {
+   "ime": "Google Fed",
+   "greshka": "HTTPError: HTTP Error 503: Service Unavailable"
+  }
+ ],
  "belezhki": [
-  "новини · CNBC · 30 бр. за 0.33с",
-  "новини · FT пазари · 25 бр. за 0.4с",
-  "новини · Fed всички · 12 бр. за 0.17с",
-  "новини · Fed политика · 15 бр. за 0.18с",
-  "новини · Fed речи · 15 бр. за 0.23с",
-  "новини · Google Fed · 40 бр. за 0.39с",
-  "новини · Google злато · 40 бр. за 0.52с",
-  "новини · Investing · 10 бр. за 0.18с",
-  "новини · MarketWatch · 10 бр. за 0.18с",
-  "новини · Mining.com · 36 бр. за 0.2с",
-  "новини · Yahoo долар · 16 бр. за 0.24с",
-  "новини · Yahoo злато · 16 бр. за 0.22с",
-  "новини · български ред: 99 от 200 · махнати по език: 1"
+  "новини · CNBC · 30 бр. за 0.09с",
+  "новини · FT пазари · 25 бр. за 0.33с",
+  "новини · Fed всички · 12 бр. за 0.05с",
+  "новини · Fed политика · 15 бр. за 0.06с",
+  "новини · Fed речи · 15 бр. за 0.05с",
+  "новини · Google Fed · ПАДНА: HTTPError: HTTP Error 503: Service Unavailable",
+  "новини · Google злато · ПАДНА: HTTPError: HTTP Error 503: Service Unavailable",
+  "новини · Investing · 10 бр. за 0.06с",
+  "новини · MarketWatch · 10 бр. за 0.02с",
+  "новини · Mining.com · 36 бр. за 0.04с",
+  "новини · Yahoo долар · 16 бр. за 0.11с",
+  "новини · Yahoo злато · 16 бр. за 0.13с",
+  "новини · български ред: 98 от 200 · махнати по език: 0"
  ],
  "novini": [
+  {
+   "zaglavie": "Senators push for an immediate halt of Nvidia AI chip sales to China and Southeast Asia",
+   "vryzka": "https://www.marketwatch.com/story/senators-push-for-an-immediate-halt-of-nvidia-ai-chip-sales-to-china-and-southeast-asia-66c2ec36?mod=mw_rss_topstories",
+   "izvor": "MarketWatch",
+   "chas": "2026-12-14T19:37:00Z",
+   "vazhnost": 1,
+   "za": "общо",
+   "emisiya": "MarketWatch",
+   "chas_ot_iztochnika": true,
+   "duma": null,
+   "zashto": null,
+   "bg": null
+  },
   {
    "zaglavie": "Federal Reserve Interest Rates Now at 4%–4.25% After the December Hike",
    "vryzka": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMHh4b3Y3aFY3aE9ncndwekVNOVItLXI2RG5pVUl1RG9tSHFsY1kxTU9aV2prdjlraWZFR2dCRERuT0gwa0h2cWpCb0NKVUgwbjF6VjNNOVJwbnQ4OXhZQTZ3MEdQU1VQblU0MnFHU0J4SDg1ZFMxaHhTU0xyWVVtOUlnNG53SG85VXNLajJHOWFYdmxfUlVRRzk4MTJ2eTNTdnVDM1ZLYjl6djVwcmlqOXNwOGdiU0k?oc=5",
@@ -185,6 +205,19 @@
    "vazhnost": 1,
    "za": "общо",
    "emisiya": "MarketWatch",
+   "chas_ot_iztochnika": true,
+   "duma": null,
+   "zashto": null,
+   "bg": null
+  },
+  {
+   "zaglavie": "Wall Street banks bullish on Anthropic as quiet period ends",
+   "vryzka": "https://www.ft.com/content/4a3c8979-9f9e-4fe6-9953-5224e02bf491?syn-25a6b1a6=1",
+   "izvor": "Financial Times",
+   "chas": "2026-12-14T18:30:36Z",
+   "vazhnost": 1,
+   "za": "общо",
+   "emisiya": "FT пазари",
    "chas_ot_iztochnika": true,
    "duma": null,
    "zashto": null,
@@ -1211,7 +1244,7 @@
    "chas": "2026-12-14T14:34:00Z",
    "vazhnost": 2,
    "za": "злато",
-   "emisiya": "Yahoo злато",
+   "emisiya": "Yahoo долар",
    "chas_ot_iztochnika": true,
    "duma": "gold",
    "zashto": "Пряко за златото.",
@@ -2492,32 +2525,6 @@
    "bg": null
   },
   {
-   "zaglavie": "Editorial: Credit Fed Chair Kevin Warsh for defying Donald Trump’s interest-rate bluster",
-   "vryzka": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcTZDUnM4TmVKZHZZSEpjSHFiQ1dRd1BHZl85YTdSTm1BTzg3MFlTMmFETDdCeHdkRy0wcG0yOUpxWEwyY205WGpnWjhwcG5HTHl1eVVZWjBqVGlLZ2RrcGhKNFZHMjRLajNDY3VzeHNfVk5icVNQdEJ3YzF5VVBia0NsYmZERzFTQWwzaFdKX3AzdlUyLUdQVlVVNHp1UGwyS0lpY2JlWnk?oc=5",
-   "izvor": "Chicago Tribune",
-   "chas": "2026-12-14T11:00:15Z",
-   "vazhnost": 3,
-   "za": "лихви",
-   "emisiya": "Google Fed",
-   "chas_ot_iztochnika": true,
-   "duma": "fed",
-   "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
-   "bg": "За лихвата на Фед"
-  },
-  {
-   "zaglavie": "Can Trump’s Bid to Fire the Fed’s Lisa Cook Succeed?",
-   "vryzka": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZWJMTnNCRmhBRXB6RFBmWWkzSW56MkN3RW9ENGVtNU14ZjYxQUd5SkNHanhwWmI0dElUUUx2QzA3bHJQMmR4Ql9Fdkd2Y0dMMTJubVFsUXlZdndxNnMwM09ZWVNPbUdqaUxCangyMXY5MU5veHR5YmR3ZFpxaHlTZU5QSFVQdzJfNmhZRG5BVVdBTnBBekR4YVk0TVFaS1pxbHNKR1J6X2N1UUtPdWVNUVgxc0w0OURUdkFZ?oc=5",
-   "izvor": "Bloomberg",
-   "chas": "2026-12-14T11:00:00Z",
-   "vazhnost": 3,
-   "za": "лихви",
-   "emisiya": "Google Fed",
-   "chas_ot_iztochnika": true,
-   "duma": "fed",
-   "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
-   "bg": null
-  },
-  {
    "zaglavie": "Cook, Continuous Improvement in Financial Stability Analysis",
    "vryzka": "https://www.federalreserve.gov/newsevents/speech/cook20261211a.htm",
    "izvor": "Fed",
@@ -2635,6 +2642,6 @@
    "bg": "Протокол на Фед за сконтовия процент (лихвата по заемите за банките)"
   }
  ],
- "s_bg_red": 99,
- "mahnati_ezik": 1
+ "s_bg_red": 98,
+ "mahnati_ezik": 0
 }
