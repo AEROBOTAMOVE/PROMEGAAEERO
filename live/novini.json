@@ -1,39 +1,56 @@
 {
- "kogato": "2026-12-15T04:07:20Z",
- "sekundi": 0.65,
+ "kogato": "2026-12-15T04:17:23Z",
+ "sekundi": 0.62,
  "broi": 200,
- "novi_tozi_pyt": 3,
+ "novi_tozi_pyt": 2,
  "iztochnici_ok": [
-  "Fed речи",
-  "Fed всички",
-  "Fed политика",
-  "Investing",
   "MarketWatch",
+  "Google злато",
+  "Investing",
+  "Mining.com",
+  "CNBC",
   "Yahoo злато",
   "Yahoo долар",
-  "CNBC",
-  "Mining.com",
+  "Fed политика",
+  "Fed речи",
   "FT пазари",
-  "Google злато",
   "Google Fed"
  ],
- "iztochnici_padnali": [],
+ "iztochnici_padnali": [
+  {
+   "ime": "Fed всички",
+   "greshka": "HTTPError: HTTP Error 404: Not Found"
+  }
+ ],
  "belezhki": [
-  "новини · CNBC · 30 бр. за 0.27с",
-  "новини · FT пазари · 25 бр. за 0.42с",
-  "новини · Fed всички · 12 бр. за 0.11с",
-  "новини · Fed политика · 15 бр. за 0.11с",
-  "новини · Fed речи · 15 бр. за 0.1с",
-  "новини · Google Fed · 40 бр. за 0.5с",
-  "новини · Google злато · 40 бр. за 0.47с",
-  "новини · Investing · 10 бр. за 0.19с",
-  "новини · MarketWatch · 10 бр. за 0.19с",
-  "новини · Mining.com · 36 бр. за 0.28с",
-  "новини · Yahoo долар · 13 бр. за 0.22с",
-  "новини · Yahoo злато · 17 бр. за 0.22с",
-  "новини · български ред: 94 от 200 · махнати по език: 0"
+  "новини · CNBC · 30 бр. за 0.18с",
+  "новини · FT пазари · 25 бр. за 0.3с",
+  "новини · Fed всички · ПАДНА: HTTPError: HTTP Error 404: Not Found",
+  "новини · Fed политика · 15 бр. за 0.28с",
+  "новини · Fed речи · 15 бр. за 0.27с",
+  "новини · Google Fed · 40 бр. за 0.51с",
+  "новини · Google злато · 40 бр. за 0.07с",
+  "новини · Investing · 10 бр. за 0.14с",
+  "новини · MarketWatch · 10 бр. за 0.04с",
+  "новини · Mining.com · 36 бр. за 0.17с",
+  "новини · Yahoo долар · 13 бр. за 0.26с",
+  "новини · Yahoo злато · 17 бр. за 0.26с",
+  "новини · български ред: 95 от 200 · махнати по език: 0"
  ],
  "novini": [
+  {
+   "zaglavie": "Gold Prices: Sharp Swings in 2026 Set the Scene for 2027",
+   "vryzka": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZTJFYmFiN0tPa1lUYkFwU2preFhqRXJuLXFPTUIxVVA1WVFaWmR0aVluWGd4Y1pOb1JaUkhIM1dRdWtMY3JfTkd6eVk5SGh2UmRIb01Vd0g3OTRLSHdUNV9xa0tpaHU2VElpSUVQYlp6b2UyZnBEY2UxaFFmMjhKag?oc=5",
+   "izvor": "www.tmgm.com",
+   "chas": "2026-12-15T04:11:49Z",
+   "vazhnost": 2,
+   "za": "злато",
+   "emisiya": "Google злато",
+   "chas_ot_iztochnika": true,
+   "duma": "gold",
+   "zashto": "Пряко за златото.",
+   "bg": null
+  },
   {
    "zaglavie": "2026 Gold Price Turbulence: The Outlook for 2027",
    "vryzka": "https://news.google.com/rss/articles/CBMifkFVX3lxTE15cWhYeVJydm51UElxWUd5QklxN19MTGE5S0JRTmZCUkFQOVV4aHJFRENsb0o3Yzh2VVFzLVFtc0J0SmhDanBDR1hkQVVuZFZuSThjNWt6QnNVanljV2daWHQ0bGJjd25oYmd2Q1dJSi1LV2ZQeHp6WGpkcVc0UQ?oc=5",
@@ -384,6 +401,19 @@
    "duma": "rate",
    "zashto": "Лихвите са прекият съперник на златото: то не носи доход и поевтинява, когато другаде плащат повече.",
    "bg": "Фед вдигна лихвата"
+  },
+  {
+   "zaglavie": "Gold Rate Today in Chennai (15 Dec 2026)",
+   "vryzka": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8zLWtxY08zRGM1VGY2NXhVNEVtcHlpT1B6RlZpUmpYTllUQWpRSnVST1NFeXpKcGNrMG93VTRRdFhRbkRKdlNFbS1yNjhMaXltVVZxQmNYd01oWkMtMnpOQTE1QzR5RDI2OGUyV2trV1k?oc=5",
+   "izvor": "Kotak Neo",
+   "chas": "2026-12-15T01:08:16Z",
+   "vazhnost": 3,
+   "za": "злато",
+   "emisiya": "Google злато",
+   "chas_ot_iztochnika": true,
+   "duma": "rate",
+   "zashto": "Лихвите са прекият съперник на златото: то не носи доход и поевтинява, когато другаде плащат повече.",
+   "bg": "Цената на златото днес"
   },
   {
    "zaglavie": "Fed Chair Kevin Warsh Just Defied President Donald Trump -- and It Likely Won't Be the Last Time",
@@ -906,19 +936,6 @@
    "bg": "Доларът е на най-високото си ниво от месеци на фона на очакванията за по-висока лихва от Фед"
   },
   {
-   "zaglavie": "Silvercorp Provides an Update on the Construction Plan and Schedule for the Development of the Chaarat ZAAV Project",
-   "vryzka": "https://finance.yahoo.com/markets/commodities/articles/silvercorp-provides-construction-plan-schedule-220500693.html?.tsrc=rss",
-   "izvor": "Yahoo Finance",
-   "chas": "2026-12-14T22:05:00Z",
-   "vazhnost": 1,
-   "za": "злато",
-   "emisiya": "Yahoo злато",
-   "chas_ot_iztochnika": true,
-   "duma": null,
-   "zashto": null,
-   "bg": null
-  },
-  {
    "zaglavie": "Santacruz lifts Bolivian reserve tonnage by 65%",
    "vryzka": "https://www.mining.com/santacruz-lifts-bolivian-reserve-tonnage-by-65/",
    "izvor": "Mining.com",
@@ -926,6 +943,19 @@
    "vazhnost": 1,
    "za": "злато",
    "emisiya": "Mining.com",
+   "chas_ot_iztochnika": true,
+   "duma": null,
+   "zashto": null,
+   "bg": null
+  },
+  {
+   "zaglavie": "Silvercorp Provides an Update on the Construction Plan and Schedule for the Development of the Chaarat ZAAV Project",
+   "vryzka": "https://finance.yahoo.com/markets/commodities/articles/silvercorp-provides-construction-plan-schedule-220500693.html?.tsrc=rss",
+   "izvor": "Yahoo Finance",
+   "chas": "2026-12-14T22:05:00Z",
+   "vazhnost": 1,
+   "za": "злато",
+   "emisiya": "Yahoo злато",
    "chas_ot_iztochnika": true,
    "duma": null,
    "zashto": null,
@@ -2492,32 +2522,6 @@
    "bg": "Анализ и прогноза за златото"
   },
   {
-   "zaglavie": "Gold Price Over the Last 10 Years: The Moves That Shaped the Chart",
-   "vryzka": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbzZvb1lhSG1idUJCSTFxa1JJcmdmajdvbVVMcjJ1c2VjZ2RqTGN2TDZWXzNZeXlBXzZNbUc3SWxOSExtYk53dEZWUkZGOUE1eVhHNXdFa0ZjeG5FUnA3RlAxa044Qy1TYkt0enhMZTE1cEE3UC13TGZyajV0eGlQcG1qLUZtZw?oc=5",
-   "izvor": "GoldSilver",
-   "chas": "2026-12-14T15:08:34Z",
-   "vazhnost": 2,
-   "za": "злато",
-   "emisiya": "Google злато",
-   "chas_ot_iztochnika": true,
-   "duma": "gold",
-   "zashto": "Пряко за златото.",
-   "bg": null
-  },
-  {
-   "zaglavie": "Lead dust fears derail Australia’s biggest silver project",
-   "vryzka": "https://www.mining.com/lead-dust-fears-derail-australias-biggest-silver-project/",
-   "izvor": "Mining.com",
-   "chas": "2026-12-14T15:08:00Z",
-   "vazhnost": 1,
-   "za": "злато",
-   "emisiya": "Mining.com",
-   "chas_ot_iztochnika": true,
-   "duma": null,
-   "zashto": null,
-   "bg": null
-  },
-  {
    "zaglavie": "Cook, Continuous Improvement in Financial Stability Analysis",
    "vryzka": "https://www.federalreserve.gov/newsevents/speech/cook20261211a.htm",
    "izvor": "Fed",
@@ -2550,10 +2554,10 @@
    "chas": "2026-12-09T19:00:00Z",
    "vazhnost": 3,
    "za": "лихви",
-   "emisiya": "Fed всички",
+   "emisiya": "Fed политика",
    "chas_ot_iztochnika": true,
    "duma": "fomc",
-   "zashto": "Съобщение на Фед — лихвите и парите в САЩ стигат до златото.",
+   "zashto": "Решение или изявление на Фед за паричната политика — най-силният лост върху златото.",
    "bg": "Решението на Фед за лихвата (изявлението на FOMC)"
   },
   {
@@ -2563,10 +2567,10 @@
    "chas": "2026-12-09T19:00:00Z",
    "vazhnost": 3,
    "za": "лихви",
-   "emisiya": "Fed всички",
+   "emisiya": "Fed политика",
    "chas_ot_iztochnika": true,
    "duma": "fomc",
-   "zashto": "Съобщение на Фед — лихвите и парите в САЩ стигат до златото.",
+   "zashto": "Решение или изявление на Фед за паричната политика — най-силният лост върху златото.",
    "bg": "Прогнозите на Фед за икономиката и лихвата (FOMC)"
   },
   {
@@ -2628,13 +2632,13 @@
    "chas": "2026-11-24T19:00:00Z",
    "vazhnost": 3,
    "za": "лихви",
-   "emisiya": "Fed всички",
+   "emisiya": "Fed политика",
    "chas_ot_iztochnika": true,
    "duma": "rate",
-   "zashto": "Съобщение на Фед — лихвите и парите в САЩ стигат до златото.",
+   "zashto": "Решение или изявление на Фед за паричната политика — най-силният лост върху златото.",
    "bg": "Протокол на Фед за сконтовия процент (лихвата по заемите за банките)"
   }
  ],
- "s_bg_red": 94,
+ "s_bg_red": 95,
  "mahnati_ezik": 0
 }
