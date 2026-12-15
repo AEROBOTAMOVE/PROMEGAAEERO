@@ -1,39 +1,69 @@
 {
- "kogato": "2026-12-15T22:15:25Z",
- "sekundi": 1.09,
+ "kogato": "2026-12-15T22:26:21Z",
+ "sekundi": 0.63,
  "broi": 200,
- "novi_tozi_pyt": 3,
+ "novi_tozi_pyt": 2,
  "iztochnici_ok": [
   "MarketWatch",
-  "Fed всички",
   "Fed речи",
+  "Fed всички",
   "Fed политика",
+  "Investing",
   "Yahoo злато",
   "Yahoo долар",
-  "Investing",
   "Mining.com",
   "FT пазари",
-  "Google злато",
-  "Google Fed",
-  "CNBC"
+  "CNBC",
+  "Google злато"
  ],
- "iztochnici_padnali": [],
+ "iztochnici_padnali": [
+  {
+   "ime": "Google Fed",
+   "greshka": "HTTPError: HTTP Error 429: Too Many Requests"
+  }
+ ],
  "belezhki": [
-  "новини · CNBC · 30 бр. за 1.02с",
-  "новини · FT пазари · 25 бр. за 0.5с",
-  "новини · Fed всички · 12 бр. за 0.14с",
-  "новини · Fed политика · 15 бр. за 0.14с",
-  "новини · Fed речи · 15 бр. за 0.13с",
-  "новини · Google Fed · 40 бр. за 0.47с",
-  "новини · Google злато · 40 бр. за 0.51с",
-  "новини · Investing · 10 бр. за 0.19с",
-  "новини · MarketWatch · 10 бр. за 0.12с",
-  "новини · Mining.com · 36 бр. за 0.27с",
+  "новини · CNBC · 30 бр. за 0.33с",
+  "новини · FT пазари · 25 бр. за 0.32с",
+  "новини · Fed всички · 12 бр. за 0.08с",
+  "новини · Fed политика · 15 бр. за 0.09с",
+  "новини · Fed речи · 15 бр. за 0.06с",
+  "новини · Google Fed · ПАДНА: HTTPError: HTTP Error 429: Too Many Requests",
+  "новини · Google злато · 40 бр. за 0.58с",
+  "новини · Investing · 10 бр. за 0.14с",
+  "новини · MarketWatch · 10 бр. за 0.06с",
+  "новини · Mining.com · 36 бр. за 0.3с",
   "новини · Yahoo долар · 11 бр. за 0.2с",
   "новини · Yahoo злато · 16 бр. за 0.2с",
-  "новини · български ред: 105 от 200 · махнати по език: 0"
+  "новини · български ред: 106 от 200 · махнати по език: 0"
  ],
  "novini": [
+  {
+   "zaglavie": "UK regulator ditches £9.1bn car finance compensation scheme",
+   "vryzka": "https://www.ft.com/content/564f67c9-1b47-464a-a7f4-4f64daa6fe71?syn-25a6b1a6=1",
+   "izvor": "Financial Times",
+   "chas": "2026-12-15T22:21:59Z",
+   "vazhnost": 1,
+   "za": "общо",
+   "emisiya": "FT пазари",
+   "chas_ot_iztochnika": true,
+   "duma": null,
+   "zashto": null,
+   "bg": null
+  },
+  {
+   "zaglavie": "Nvidia’s stock has officially shed 50% in less than 50 trading days: ‘We think it will be hard for a while’",
+   "vryzka": "https://www.marketwatch.com/story/nvidias-stock-has-officially-shed-50-in-less-than-50-trading-days-we-think-it-will-be-hard-for-a-while-781ee437?mod=mw_rss_topstories",
+   "izvor": "MarketWatch",
+   "chas": "2026-12-15T22:20:00Z",
+   "vazhnost": 3,
+   "za": "общо",
+   "emisiya": "MarketWatch",
+   "chas_ot_iztochnika": true,
+   "duma": "war",
+   "zashto": "Война значи страх, а страхът гони парите към златото.",
+   "bg": null
+  },
   {
    "zaglavie": "Crypto Prices Today, Dec. 15: Bitcoin Slides Toward $45,000 as Sticky Inflation Fuels Rate Hike Fears and a Stronger Dollar",
    "vryzka": "https://www.fool.com/coverage/stock-market-today/2026/12/15/crypto-prices-today-dec-15-bitcoin-slides-toward-usd45-000-as-sticky-inflation-fuels-rate-hike-fears-and-a-stronger-dollar/?.tsrc=rss",
@@ -689,6 +719,19 @@
    "vryzka": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA4d1FDNEQ2dlFBQTlDNWJ2Tnlza1NwdTFxLUgtak56bE1QT055NzdCTFV6U2ZmdmZTQmFMSThJQVdZOVMyTVVqNDNFN3J1T2xtOWk4MjkzNXlNRVlTY0VkbzhKWHZCdmxqUUNDcEhYY3pTZlVC?oc=5",
    "izvor": "Kotak Neo",
    "chas": "2026-12-15T18:34:19Z",
+   "vazhnost": 3,
+   "za": "злато",
+   "emisiya": "Google злато",
+   "chas_ot_iztochnika": true,
+   "duma": "rate",
+   "zashto": "Лихвите са прекият съперник на златото: то не носи доход и поевтинява, когато другаде плащат повече.",
+   "bg": "Цената на златото днес"
+  },
+  {
+   "zaglavie": "Gold Rate Today in Korba, 15 Dec 2026 - Live 18K, 22K & 24K Gold Prices",
+   "vryzka": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1nTXQ0SHVIRnRfMW1RbnlSbjZuX2VTdFY2REpTcEx6YUZKR2ZOODRscTJjUS1fTmpEaFJxQXhpYTdVNTIzYmNhZVBMb01ZZ1RnTXRGWHFUdVIxMG5JSDRCcGVOUmRQc1AtNlAweW1n?oc=5",
+   "izvor": "Kotak Neo",
+   "chas": "2026-12-15T18:31:37Z",
    "vazhnost": 3,
    "za": "злато",
    "emisiya": "Google злато",
@@ -1699,19 +1742,6 @@
    "bg": "Анализ и прогноза за златото"
   },
   {
-   "zaglavie": "UK regulator ditches £9.1bn car finance compensation scheme",
-   "vryzka": "https://www.ft.com/content/564f67c9-1b47-464a-a7f4-4f64daa6fe71?syn-25a6b1a6=1",
-   "izvor": "Financial Times",
-   "chas": "2026-12-15T14:26:08Z",
-   "vazhnost": 1,
-   "za": "общо",
-   "emisiya": "FT пазари",
-   "chas_ot_iztochnika": true,
-   "duma": null,
-   "zashto": null,
-   "bg": null
-  },
-  {
    "zaglavie": "Federal Reserve: Markets see two hikes in first half of 2027 - BNY",
    "vryzka": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOY1JMYjBJbnpNZkhUT042SVl2YzB1ZnRQdElDUTBnVzJCRlFOTUlZVVFpUnU2QWxIYTJZOUY3dksxbkZKclhWRklwVThnQXkzTTh4dXBNWjlaeW9DQ1RSblM1OTJ1dzYwNDJ5aWlzMlpFeE5ZYzVHQWxSajdzeExZbHpGZTRRUTZpU3VUM0R3X0taRHdGbG1DMEdkVnZKdE9kRUp2dUwxalRIdw?oc=5",
    "izvor": "FXStreet",
@@ -2492,32 +2522,6 @@
    "bg": null
   },
   {
-   "zaglavie": "If You Own Silver, Here’s Why Metal Is Leaving New York’s Vaults",
-   "vryzka": "https://www.investing.com/analysis/if-you-own-silver-heres-why-metal-is-leaving-new-yorks-vaults-200693617",
-   "izvor": "Investing.com",
-   "chas": "2026-12-15T12:29:00Z",
-   "vazhnost": 1,
-   "za": "злато",
-   "emisiya": "Investing",
-   "chas_ot_iztochnika": true,
-   "duma": null,
-   "zashto": null,
-   "bg": null
-  },
-  {
-   "zaglavie": "Barrick Mining Corporation (ABX.TO) Stock Price, News, Quote & History",
-   "vryzka": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1KaFRKd2R1MkR1cVVFRkJiRXhRSGhfQTNyNFZaYlowQWdkelJ1d3JET3gxRnhlQ2pIWTROWW1RMTVkcGZMSkY4VE91WmVfWTRhanpOdw?oc=5",
-   "izvor": "Yahoo! Finance Canada",
-   "chas": "2026-12-15T12:27:13Z",
-   "vazhnost": 1,
-   "za": "злато",
-   "emisiya": "Google злато",
-   "chas_ot_iztochnika": true,
-   "duma": null,
-   "zashto": null,
-   "bg": null
-  },
-  {
    "zaglavie": "Bowman, Introductory Remarks",
    "vryzka": "https://www.federalreserve.gov/newsevents/speech/bowman20261215a.htm",
    "izvor": "Fed",
@@ -2635,6 +2639,6 @@
    "bg": "Реч на член на Фед (Bowman) за банките"
   }
  ],
- "s_bg_red": 105,
+ "s_bg_red": 106,
  "mahnati_ezik": 0
 }
