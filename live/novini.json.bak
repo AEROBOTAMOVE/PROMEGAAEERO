@@ -1,39 +1,56 @@
 {
- "kogato": "2026-12-15T10:50:51Z",
- "sekundi": 0.6,
+ "kogato": "2026-12-15T11:01:48Z",
+ "sekundi": 0.63,
  "broi": 200,
- "novi_tozi_pyt": 7,
+ "novi_tozi_pyt": 2,
  "iztochnici_ok": [
   "Fed всички",
-  "Fed политика",
-  "MarketWatch",
   "Fed речи",
   "Investing",
-  "CNBC",
-  "Mining.com",
-  "Yahoo злато",
+  "Fed политика",
+  "MarketWatch",
   "Yahoo долар",
+  "Yahoo злато",
+  "Mining.com",
+  "CNBC",
   "FT пазари",
-  "Google злато",
   "Google Fed"
  ],
- "iztochnici_padnali": [],
+ "iztochnici_padnali": [
+  {
+   "ime": "Google злато",
+   "greshka": "HTTPError: HTTP Error 429: Too Many Requests"
+  }
+ ],
  "belezhki": [
-  "новини · CNBC · 30 бр. за 0.16с",
-  "новини · FT пазари · 25 бр. за 0.31с",
-  "новини · Fed всички · 12 бр. за 0.08с",
-  "новини · Fed политика · 15 бр. за 0.08с",
-  "новини · Fed речи · 15 бр. за 0.11с",
-  "новини · Google Fed · 40 бр. за 0.48с",
-  "новини · Google злато · 40 бр. за 0.45с",
-  "новини · Investing · 10 бр. за 0.14с",
+  "новини · CNBC · 30 бр. за 0.24с",
+  "новини · FT пазари · 25 бр. за 0.37с",
+  "новини · Fed всички · 12 бр. за 0.06с",
+  "новини · Fed политика · 15 бр. за 0.11с",
+  "новини · Fed речи · 15 бр. за 0.09с",
+  "новини · Google Fed · 40 бр. за 0.5с",
+  "новини · Google злато · ПАДНА: HTTPError: HTTP Error 429: Too Many Requests",
+  "новини · Investing · 10 бр. за 0.09с",
   "новини · MarketWatch · 10 бр. за 0.11с",
-  "новини · Mining.com · 36 бр. за 0.18с",
-  "новини · Yahoo долар · 10 бр. за 0.21с",
-  "новини · Yahoo злато · 14 бр. за 0.21с",
+  "новини · Mining.com · 36 бр. за 0.23с",
+  "новини · Yahoo долар · 10 бр. за 0.18с",
+  "новини · Yahoo злато · 14 бр. за 0.22с",
   "новини · български ред: 95 от 200 · махнати по език: 0"
  ],
  "novini": [
+  {
+   "zaglavie": "Charles Barkley says he was an 'idiot' for owning 3 or 4 luxury cars when he got rich",
+   "vryzka": "https://finance.yahoo.com/markets/articles/charles-barkley-says-idiot-owning-094500941.html?.tsrc=rss",
+   "izvor": "Yahoo Finance",
+   "chas": "2026-12-15T10:50:00Z",
+   "vazhnost": 1,
+   "za": "злато",
+   "emisiya": "Yahoo злато",
+   "chas_ot_iztochnika": true,
+   "duma": null,
+   "zashto": null,
+   "bg": null
+  },
   {
    "zaglavie": "Gold rises as oil eases ahead of U.S. inflation gauge",
    "vryzka": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOck1iUGJMd2lMdkFhTEgxYUx6aUFQcWhpTFkyZnBkQms4SWNSWkpvSHdfV2hodkd6MnZNLXFvVVUwd01rX3owcktMdVdqb1VWOWFkczBWc3NUaXZiRlpoS0Ytb1ViOVJIR0pBYTVKWV9KcFhMNVJ1NVFNbW1KS2hqcWItOW42Z0pNaGN6U2tmRTVmbzBSTWFNWElLVWNuNzk0Z01ET1NtamF1YzhNU2s5R0RwUXhGSlFoSjZ4UzNVakx5RV9xeVc0?oc=5",
@@ -46,6 +63,19 @@
    "duma": "inflation",
    "zashto": "Инфлацията е основната причина да се държи злато — то пази стойност, когато парите я губят.",
    "bg": "Златото поскъпва на фона на цената на петрола"
+  },
+  {
+   "zaglavie": "Bitcoin Dips to $44K as Strong Dollar and Central Bank Week Weigh on Crypto",
+   "vryzka": "https://decrypt.co/385126/bitcoin-dips-to-44k-as-strong-dollar-and-central-bank-week-weigh-on-crypto?.tsrc=rss",
+   "izvor": "Yahoo Finance",
+   "chas": "2026-12-15T10:40:27Z",
+   "vazhnost": 3,
+   "za": "долар",
+   "emisiya": "Yahoo долар",
+   "chas_ot_iztochnika": true,
+   "duma": "fed",
+   "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
+   "bg": "Биткойн поевтинява на фона на движението на долара"
   },
   {
    "zaglavie": "Kotak Neo Names Its Gold 'Buying Zone'. And It's Just Below Today's Price",
@@ -184,7 +214,7 @@
    "chas": "2026-12-15T10:11:27Z",
    "vazhnost": 3,
    "za": "злато",
-   "emisiya": "Yahoo злато",
+   "emisiya": "Yahoo долар",
    "chas_ot_iztochnika": true,
    "duma": "inflation",
    "zashto": "Инфлацията е основната причина да се държи злато — то пази стойност, когато парите я губят.",
@@ -217,19 +247,6 @@
    "bg": "Очаквания за по-висока лихва от Фед"
   },
   {
-   "zaglavie": "The Federal Reserve Just Raised Rates For the Second Time in 2026, and It Expects 2 More Hikes in 2027. Here’s What History Says Happens Next.",
-   "vryzka": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYjJ2NlRhMEQxcUhmODZGMm4xZ216OTFtbDVuZUJYX1pFVU1lcVdjV05BRGFXYXoxbFJGS0RSbUpkVHNRZTFKSElzdWdiT2JnT2dWM1doSjdwN0dDamJkand2Si1scURpQVdiRWNVcE9OeldmMXlEQTk4SXBwMmdwM205SVlJNFZ6U3pWUTFtLUJNbC02bHBWeG5PMS1hVFlSWmpoMVpXdFFxSFcyQnE1UG9YSHRFNUQ1QXdoZWt3?oc=5",
-   "izvor": "Nasdaq",
-   "chas": "2026-12-15T09:55:00Z",
-   "vazhnost": 3,
-   "za": "лихви",
-   "emisiya": "Google Fed",
-   "chas_ot_iztochnika": true,
-   "duma": "rates",
-   "zashto": "Лихвите са прекият съперник на златото: то не носи доход и поевтинява, когато другаде плащат повече.",
-   "bg": "Фед вдигна лихвата"
-  },
-  {
    "zaglavie": "Gold Rebounds As Yields Fall Across The Curve",
    "vryzka": "https://news.google.com/rss/articles/CBMiekFVX3lxTE16ajVYZXFyYVByQzJLUXU2eVZodDVaTzRQNjNHSV9uREJvYWg4NU9JWndhY2ZpYlNhbmFWck5QWFI4WG9ONVFLTk5xSFdUY0JOWDZndWhKRHhxZllXTkdKTWtKSy1IRXFsb2lKLXlJZ3pUY2pHR0pqV05n?oc=5",
    "izvor": "Nasdaq",
@@ -254,6 +271,19 @@
    "duma": "gold",
    "zashto": "Пряко за златото.",
    "bg": null
+  },
+  {
+   "zaglavie": "The Federal Reserve Just Raised Rates For the Second Time in 2026, and It Expects 2 More Hikes in 2027. Here’s What History Says Happens Next.",
+   "vryzka": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNZ012Ni1YRWM5T3NRbXkzQXREVXpLdjNEZDdGTi1UanUtb2NHMUF4TzBxdVhBcjJvbU1scGgwdlVKT3hXWThWcmJETGRQbG14aklJbXBFenpoSTI2Ry1BZVp1b1ZVMzFBRUU3cUZkSzliU1V1WXEya2RIMU4tM1JwUDNFNUY4M3Q3LVNUUTlVenFnUHh2QktNd25zTDJrRk4tOW5hYmV2cXNEX0JGd0JySjRwYnNlTFR0ZGhQMi1IdEFLWFc5ZHJwWWRvZXVKdXhvSlQ0cFlpcUgxSGRjSmhiS3hwblhVaE0zamdXYUNqbFEwa0xJYmZ5c0lzdEJKeEhPSXhBOGR1VXN3SnhPQnc?oc=5",
+   "izvor": "The Motley Fool",
+   "chas": "2026-12-15T09:35:02Z",
+   "vazhnost": 3,
+   "za": "лихви",
+   "emisiya": "Google Fed",
+   "chas_ot_iztochnika": true,
+   "duma": "rates",
+   "zashto": "Лихвите са прекият съперник на златото: то не носи доход и поевтинява, когато другаде плащат повече.",
+   "bg": "Фед вдигна лихвата"
   },
   {
    "zaglavie": "Why Oracle’s earnings beat could bring good news for the AI trade",
@@ -990,7 +1020,7 @@
    "chas": "2026-12-15T05:12:37Z",
    "vazhnost": 3,
    "za": "злато",
-   "emisiya": "Yahoo злато",
+   "emisiya": "Yahoo долар",
    "chas_ot_iztochnika": true,
    "duma": "inflation",
    "zashto": "Инфлацията е основната причина да се държи злато — то пази стойност, когато парите я губят.",
@@ -1432,7 +1462,7 @@
    "chas": "2026-12-15T03:06:00Z",
    "vazhnost": 3,
    "za": "злато",
-   "emisiya": "Google злато",
+   "emisiya": "Google Fed",
    "chas_ot_iztochnika": true,
    "duma": "inflation",
    "zashto": "Инфлацията е основната причина да се държи злато — то пази стойност, когато парите я губят.",
@@ -2490,32 +2520,6 @@
    "duma": "fed",
    "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
    "bg": "Доходността на американските облигации и очакванията за по-висока лихва от Фед"
-  },
-  {
-   "zaglavie": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
-   "vryzka": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
-   "izvor": "MarketWatch",
-   "chas": "2026-12-14T21:01:00Z",
-   "vazhnost": 1,
-   "za": "общо",
-   "emisiya": "MarketWatch",
-   "chas_ot_iztochnika": true,
-   "duma": null,
-   "zashto": null,
-   "bg": null
-  },
-  {
-   "zaglavie": "The Fed Is Raising Rates Again. Here’s What That Means for Your Estate Plan",
-   "vryzka": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcVFsNDhuOVNwQkZralVEaG5FY09ST2tsRFFfYzg4d194RkRyeXplTDhCbnZrSjB3TmgtbmZVZVJVWVVzNm9LdXhqeU1ndGIySzBJLU04ampveXNEUEZaN09aWWpCZ2JTcnFldTVrSC1YTFg4SzlKT1BYb2hMM0tldTZiVGFzTldKTVNicWtzYUQ3bkxCZzd0RV9lOWdRcjhFbkZ1bTdkSXoxSFZ4STlFSGdxbEFJRDAtc2ZJMXVfTDdyRW5LX3BzWA?oc=5",
-   "izvor": "Forbes",
-   "chas": "2026-12-14T20:53:29Z",
-   "vazhnost": 3,
-   "za": "лихви",
-   "emisiya": "Google Fed",
-   "chas_ot_iztochnika": true,
-   "duma": "fed",
-   "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
-   "bg": "Какво значи вдигане на лихвата от Фед"
   },
   {
    "zaglavie": "Cook, Continuous Improvement in Financial Stability Analysis",
