@@ -1,43 +1,65 @@
 {
- "kogato": "2026-12-15T05:39:41Z",
- "sekundi": 0.5,
+ "kogato": "2026-12-15T05:50:40Z",
+ "sekundi": 0.63,
  "broi": 200,
- "novi_tozi_pyt": 1,
+ "novi_tozi_pyt": 3,
  "iztochnici_ok": [
+  "Google злато",
+  "Fed всички",
   "Fed политика",
+  "Fed речи",
+  "Yahoo злато",
   "MarketWatch",
   "Yahoo долар",
-  "Yahoo злато",
   "Investing",
-  "Fed речи",
   "Mining.com",
   "CNBC",
-  "FT пазари",
-  "Google злато",
-  "Google Fed"
+  "Google Fed",
+  "FT пазари"
  ],
- "iztochnici_padnali": [
-  {
-   "ime": "Fed всички",
-   "greshka": "HTTPError: HTTP Error 404: Not Found"
-  }
- ],
+ "iztochnici_padnali": [],
  "belezhki": [
-  "новини · CNBC · 30 бр. за 0.37с",
-  "новини · FT пазари · 25 бр. за 0.42с",
-  "новини · Fed всички · ПАДНА: HTTPError: HTTP Error 404: Not Found",
+  "новини · CNBC · 30 бр. за 0.4с",
+  "новини · FT пазари · 25 бр. за 0.57с",
+  "новини · Fed всички · 12 бр. за 0.07с",
   "новини · Fed политика · 15 бр. за 0.07с",
-  "новини · Fed речи · 15 бр. за 0.14с",
-  "новини · Google Fed · 40 бр. за 0.38с",
-  "новини · Google злато · 40 бр. за 0.43с",
+  "новини · Fed речи · 15 бр. за 0.07с",
+  "новини · Google Fed · 40 бр. за 0.45с",
+  "новини · Google злато · 40 бр. за 0.05с",
   "новини · Investing · 10 бр. за 0.11с",
   "новини · MarketWatch · 10 бр. за 0.1с",
-  "новини · Mining.com · 36 бр. за 0.27с",
-  "новини · Yahoo долар · 13 бр. за 0.1с",
-  "новини · Yahoo злато · 18 бр. за 0.11с",
-  "новини · български ред: 90 от 200 · махнати по език: 0"
+  "новини · Mining.com · 36 бр. за 0.28с",
+  "новини · Yahoo долар · 13 бр. за 0.11с",
+  "новини · Yahoo злато · 19 бр. за 0.1с",
+  "новини · български ред: 89 от 200 · махнати по език: 0"
  ],
  "novini": [
+  {
+   "zaglavie": "Pilbara Gold targets Mt York 2027 growth with $40m raise",
+   "vryzka": "https://finance.yahoo.com/video/pilbara-gold-targets-mt-york-054523986.html?.tsrc=rss",
+   "izvor": "Yahoo Finance",
+   "chas": "2026-12-15T05:45:23Z",
+   "vazhnost": 2,
+   "za": "злато",
+   "emisiya": "Yahoo злато",
+   "chas_ot_iztochnika": true,
+   "duma": "gold",
+   "zashto": "Пряко за златото.",
+   "bg": null
+  },
+  {
+   "zaglavie": "In Depth: Federal Reserve signals more rate hikes as inflation remains a concern",
+   "vryzka": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONjZNSVVSTW9mNlRkdEgtSFRyMGF5N2Q0c194OHAwdlhCZ2ZicHBpcWlsdUlZc1JwekVHVmVyTzdITmtZakVvUFoyd3ZhTHAydjNraFpYMWZMb0NaRTlDX1NNOHJvbTBUQWEyZnVSSklINnZGbEkteWRoYTlMc2VYMHRQRDB5cXJHdHgyM2VTZ3BGaXZZdTlGcGFiVUNhM2E0TG5xYWtrTlNaVHdDdndPdg?oc=5",
+   "izvor": "KOKI FOX 23",
+   "chas": "2026-12-15T05:42:15Z",
+   "vazhnost": 3,
+   "za": "лихви",
+   "emisiya": "Google Fed",
+   "chas_ot_iztochnika": true,
+   "duma": "rate",
+   "zashto": "Лихвите са прекият съперник на златото: то не носи доход и поевтинява, когато другаде плащат повече.",
+   "bg": "Очаквания за по-висока лихва от Фед"
+  },
   {
    "zaglavie": "Year in review: Resolution Minerals eyes major US milestones in 2027",
    "vryzka": "https://finance.yahoo.com/video/review-resolution-minerals-eyes-major-051547353.html?.tsrc=rss",
@@ -58,7 +80,7 @@
    "chas": "2026-12-15T05:12:37Z",
    "vazhnost": 3,
    "za": "злато",
-   "emisiya": "Yahoo долар",
+   "emisiya": "Yahoo злато",
    "chas_ot_iztochnika": true,
    "duma": "inflation",
    "zashto": "Инфлацията е основната причина да се държи злато — то пази стойност, когато парите я губят.",
@@ -89,6 +111,19 @@
    "duma": "gold",
    "zashto": "Пряко за златото.",
    "bg": null
+  },
+  {
+   "zaglavie": "Gold Rate Today, December 15: Check 18, 22 and 24 carat gold prices in Chennai, Mumbai, Delhi, Kolkata and other cities",
+   "vryzka": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNdXZrNF8zN2xYT1dhdFRTd09BbTZjaGRqdUc2UGg4SUowRFVHaU1oZlZaRUlMeEIwcFVRaVRmVGJPMjVGQlE4T1NBTEl1ZUdUN1JjSUlnOWstS3c5bTR4NDhBZTlCS0ktVGxTaE9rckxUNk5qQnNtRGVhdW52TElfM3N0RzlPWkFtODZQaEh6YlpDR1lOOW80OFlSSWlTQ3JrUHZKdVRkNG9mdlhEOGhXaGphV0dlZWNnV1RKcDNRTUZzQUR2Z0g5MjFYRmtLT1I1S2dhbzFaNk9Mb052M1pJLTh6SU5icjJraFo3ZVNKWXNOMFVzTGfSAfwBQVVfeXFMTk5YUEE0eWZ1NWkzNDMxT3UxU29LcGlFVTNwS2RZNGdPT29LYTdtQkM4U1FkVUlGWUtrZnpVYW5OZ1kzUnZBZ2ZrU0pDQlJmdnoxekYwTkxBRjhTUkVkckpnMC1UWDRDVFdBWUx3b1dycTVGMGZNS1U1WUlyYy13LWJMWDBvVTQwMXd3VHFjSDNuWVhDTnJQakExcGl3MnJiS2RSbHlXM1c",
+   "izvor": "The Indian Express",
+   "chas": "2026-12-15T04:49:49Z",
+   "vazhnost": 3,
+   "za": "злато",
+   "emisiya": "Google злато",
+   "chas_ot_iztochnika": true,
+   "duma": "rate",
+   "zashto": "Лихвите са прекият съперник на златото: то не носи доход и поевтинява, когато другаде плащат повече.",
+   "bg": "Цената на златото днес"
   },
   {
    "zaglavie": "Gold price in India: Rates on December 15",
@@ -136,7 +171,7 @@
    "chas": "2026-12-15T04:12:25Z",
    "vazhnost": 3,
    "za": "долар",
-   "emisiya": "Yahoo долар",
+   "emisiya": "Yahoo злато",
    "chas_ot_iztochnika": true,
    "duma": "rate",
    "zashto": "Лихвите са прекият съперник на златото: то не носи доход и поевтинява, когато другаде плащат повече.",
@@ -364,19 +399,6 @@
    "bg": "Цената на златото днес"
   },
   {
-   "zaglavie": "Why Did Australia's Central Bank Sell Nearly Half Its Gold, and Who Is Buying?",
-   "vryzka": "https://beincrypto.com/why-australia-central-bank-sold-gold/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
-   "izvor": "Yahoo Finance",
-   "chas": "2026-12-15T02:37:28Z",
-   "vazhnost": 2,
-   "za": "злато",
-   "emisiya": "Yahoo злато",
-   "chas_ot_iztochnika": true,
-   "duma": "gold",
-   "zashto": "Пряко за златото.",
-   "bg": "Централни банки продават злато"
-  },
-  {
    "zaglavie": "November Low May Be Back in Play for Gold Price As DXY Hits 21-Month High",
    "vryzka": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8yZ3FoMnJPNUhIblhUaVowSWRhaWY0bW9PcFR0QVZaOGFiUWJHRGpCZUNXUlJIOUEwMW40VGtnRHFUamdGdVRMU0swUTdKalFhN1QwT0R6aUZtLVI0YVpsT3FSMjFMSWZYTEh3?oc=5",
    "izvor": "BeInCrypto",
@@ -388,6 +410,19 @@
    "duma": "gold",
    "zashto": "Пряко за златото.",
    "bg": null
+  },
+  {
+   "zaglavie": "Why Did Australia's Central Bank Sell Nearly Half Its Gold, and Who Is Buying?",
+   "vryzka": "https://beincrypto.com/why-australia-central-bank-sold-gold/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+   "izvor": "Yahoo Finance",
+   "chas": "2026-12-15T02:37:28Z",
+   "vazhnost": 2,
+   "za": "злато",
+   "emisiya": "Yahoo злато",
+   "chas_ot_iztochnika": true,
+   "duma": "gold",
+   "zashto": "Пряко за златото.",
+   "bg": "Централни банки продават злато"
   },
   {
    "zaglavie": "Gold, Silver Rate Today, December 15: Check 24K, 18K, 22K Gold Prices In Mumbai, Hyderabad, Chennai, Bengaluru, Kolkata And Other Cities",
@@ -754,19 +789,6 @@
    "bg": null
   },
   {
-   "zaglavie": "Convinced the Dollar Can’t Be Trusted, He Claims Social Security at 62 and Turns Every Check Into Gold. If He Dies First, That Early Claim Costs His Widow $239,040 in Checks She Never Gets Back",
-   "vryzka": "https://247wallst.com/personal-finance/social-security/2026/12/14/convinced-the-dollar-cant-be-trusted-he-claims-social-security-at-62-and-turns-every-check-into-gold-if-he-dies-first-that-early-claim-costs-his-widow-239040-in-checks-she-never-gets-back/?.tsrc=rss",
-   "izvor": "Yahoo Finance",
-   "chas": "2026-12-15T00:01:09Z",
-   "vazhnost": 2,
-   "za": "злато",
-   "emisiya": "Yahoo долар",
-   "chas_ot_iztochnika": true,
-   "duma": "dollar",
-   "zashto": "Златото се мери в долари: по-силен долар обикновено значи по-евтино злато.",
-   "bg": null
-  },
-  {
    "zaglavie": "RBA Sold About 36 Tons of Gold, Nearly Half Its Holdings, Kept Proceeds in Foreign Currency",
    "vryzka": "https://finance.yahoo.com/markets/currencies/articles/rba-sold-36-tons-gold-000109553.html?.tsrc=rss",
    "izvor": "Yahoo Finance",
@@ -777,6 +799,19 @@
    "chas_ot_iztochnika": true,
    "duma": "gold",
    "zashto": "Пряко за златото.",
+   "bg": null
+  },
+  {
+   "zaglavie": "Convinced the Dollar Can’t Be Trusted, He Claims Social Security at 62 and Turns Every Check Into Gold. If He Dies First, That Early Claim Costs His Widow $239,040 in Checks She Never Gets Back",
+   "vryzka": "https://247wallst.com/personal-finance/social-security/2026/12/14/convinced-the-dollar-cant-be-trusted-he-claims-social-security-at-62-and-turns-every-check-into-gold-if-he-dies-first-that-early-claim-costs-his-widow-239040-in-checks-she-never-gets-back/?.tsrc=rss",
+   "izvor": "Yahoo Finance",
+   "chas": "2026-12-15T00:01:09Z",
+   "vazhnost": 2,
+   "za": "злато",
+   "emisiya": "Yahoo долар",
+   "chas_ot_iztochnika": true,
+   "duma": "dollar",
+   "zashto": "Златото се мери в долари: по-силен долар обикновено значи по-евтино злато.",
    "bg": null
   },
   {
@@ -2483,45 +2518,6 @@
    "bg": null
   },
   {
-   "zaglavie": "The price of gold today, Dec. 14, 2026 — and the best places to buy",
-   "vryzka": "https://news.google.com/rss/articles/CBMickFVX3lxTE9zUHQxY2htRzBmMDR3N3Bwb2x3RV9hR0ttNHFVVjZCOWczTGFTTnNfM0ZtekRGLW1VM3hLVUViaWJSa05vVkpyU2Z1bjlzVElNYTFhM3RnN1pXUnpjdHYwaUJpeVZ5aGl4RThLc3BfSVFqd9IBd0FVX3lxTE1qWW53QVNPWmo0bTY0NWV1RXo5Y2w3dFpacHRIbEw0bDNDZGRUbFdWc19FdXROOENKbG1mRnFuLW95bl8tNGxJai1lUzdtTXM3b0tBejdsMTBjbEIwMTlabWFia3VDOWxicWhpMDh5RGlSbHljMkpv?oc=5",
-   "izvor": "CNBC",
-   "chas": "2026-12-14T16:08:28Z",
-   "vazhnost": 2,
-   "za": "злато",
-   "emisiya": "Google злато",
-   "chas_ot_iztochnika": true,
-   "duma": "gold",
-   "zashto": "Пряко за златото.",
-   "bg": "Цената на златото днес"
-  },
-  {
-   "zaglavie": "Amid the recent Fed rate hike, this is the No. 1 CD of December 2026",
-   "vryzka": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUDNsV0Fmd0NhWjFvWVhKQWl4bTNVc0pJdVZNdWphbHoyUXhpNlV0Z0NrcHlyYVBWc2xIMjJBd1gyNHAwSDJwQmdneWwxTDJBaFZkYzNlMVY1Q09jT2NYZURab2UwTE5wVEllS016aTlPcER4VG0yYkhYVDdXOUdWWmt0bnFKa0NYTGVmZlJGbTU3Qk52Z0YzcjRNUW1HXzNEY2RDSXhEVlZzcTFSN1dYT0FVYnA?oc=5",
-   "izvor": "MarketWatch",
-   "chas": "2026-12-14T16:02:00Z",
-   "vazhnost": 3,
-   "za": "лихви",
-   "emisiya": "Google Fed",
-   "chas_ot_iztochnika": true,
-   "duma": "fed",
-   "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
-   "bg": "За вдигането на лихвата от Фед"
-  },
-  {
-   "zaglavie": "Jeff Sica warns two Fed rate hikes in 2027 will 'completely annihilate commercial real estate'",
-   "vryzka": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBDQTlFS1BqbTNFN1Rfek8ycHJaUmpOOGlYeXlOUEl5OWc2bnNwZHVJQ1Vlajk0MmFkOVBlVk5yaldCQ3ZId2d5anNSV0lmRGdHQ19vLWlISUpwWEk?oc=5",
-   "izvor": "Fox Business",
-   "chas": "2026-12-14T16:01:45Z",
-   "vazhnost": 3,
-   "za": "лихви",
-   "emisiya": "Google Fed",
-   "chas_ot_iztochnika": true,
-   "duma": "fed",
-   "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
-   "bg": "За вдигане на лихвата от Фед"
-  },
-  {
    "zaglavie": "Cook, Continuous Improvement in Financial Stability Analysis",
    "vryzka": "https://www.federalreserve.gov/newsevents/speech/cook20261211a.htm",
    "izvor": "Fed",
@@ -2554,10 +2550,10 @@
    "chas": "2026-12-09T19:00:00Z",
    "vazhnost": 3,
    "za": "лихви",
-   "emisiya": "Fed политика",
+   "emisiya": "Fed всички",
    "chas_ot_iztochnika": true,
    "duma": "fomc",
-   "zashto": "Решение или изявление на Фед за паричната политика — най-силният лост върху златото.",
+   "zashto": "Съобщение на Фед — лихвите и парите в САЩ стигат до златото.",
    "bg": "Решението на Фед за лихвата (изявлението на FOMC)"
   },
   {
@@ -2567,10 +2563,10 @@
    "chas": "2026-12-09T19:00:00Z",
    "vazhnost": 3,
    "za": "лихви",
-   "emisiya": "Fed политика",
+   "emisiya": "Fed всички",
    "chas_ot_iztochnika": true,
    "duma": "fomc",
-   "zashto": "Решение или изявление на Фед за паричната политика — най-силният лост върху златото.",
+   "zashto": "Съобщение на Фед — лихвите и парите в САЩ стигат до златото.",
    "bg": "Прогнозите на Фед за икономиката и лихвата (FOMC)"
   },
   {
@@ -2632,13 +2628,13 @@
    "chas": "2026-11-24T19:00:00Z",
    "vazhnost": 3,
    "za": "лихви",
-   "emisiya": "Fed политика",
+   "emisiya": "Fed всички",
    "chas_ot_iztochnika": true,
    "duma": "rate",
-   "zashto": "Решение или изявление на Фед за паричната политика — най-силният лост върху златото.",
+   "zashto": "Съобщение на Фед — лихвите и парите в САЩ стигат до златото.",
    "bg": "Протокол на Фед за сконтовия процент (лихвата по заемите за банките)"
   }
  ],
- "s_bg_red": 90,
+ "s_bg_red": 89,
  "mahnati_ezik": 0
 }
