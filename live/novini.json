@@ -1,43 +1,117 @@
 {
- "kogato": "2026-12-15T22:26:21Z",
- "sekundi": 0.63,
+ "kogato": "2026-12-15T22:37:19Z",
+ "sekundi": 0.58,
  "broi": 200,
- "novi_tozi_pyt": 2,
+ "novi_tozi_pyt": 6,
  "iztochnici_ok": [
   "MarketWatch",
-  "Fed речи",
   "Fed всички",
   "Fed политика",
+  "Fed речи",
   "Investing",
+  "Mining.com",
   "Yahoo злато",
   "Yahoo долар",
-  "Mining.com",
-  "FT пазари",
   "CNBC",
+  "FT пазари",
+  "Google Fed",
   "Google злато"
  ],
- "iztochnici_padnali": [
-  {
-   "ime": "Google Fed",
-   "greshka": "HTTPError: HTTP Error 429: Too Many Requests"
-  }
- ],
+ "iztochnici_padnali": [],
  "belezhki": [
-  "новини · CNBC · 30 бр. за 0.33с",
-  "новини · FT пазари · 25 бр. за 0.32с",
+  "новини · CNBC · 30 бр. за 0.31с",
+  "новини · FT пазари · 25 бр. за 0.4с",
   "новини · Fed всички · 12 бр. за 0.08с",
   "новини · Fed политика · 15 бр. за 0.09с",
-  "новини · Fed речи · 15 бр. за 0.06с",
-  "новини · Google Fed · ПАДНА: HTTPError: HTTP Error 429: Too Many Requests",
-  "новини · Google злато · 40 бр. за 0.58с",
-  "новини · Investing · 10 бр. за 0.14с",
-  "новини · MarketWatch · 10 бр. за 0.06с",
-  "новини · Mining.com · 36 бр. за 0.3с",
-  "новини · Yahoo долар · 11 бр. за 0.2с",
-  "новини · Yahoo злато · 16 бр. за 0.2с",
-  "новини · български ред: 106 от 200 · махнати по език: 0"
+  "новини · Fed речи · 15 бр. за 0.09с",
+  "новини · Google Fed · 40 бр. за 0.45с",
+  "новини · Google злато · 40 бр. за 0.53с",
+  "новини · Investing · 10 бр. за 0.16с",
+  "новини · MarketWatch · 10 бр. за 0.04с",
+  "новини · Mining.com · 36 бр. за 0.2с",
+  "новини · Yahoo долар · 11 бр. за 0.27с",
+  "новини · Yahoo злато · 16 бр. за 0.25с",
+  "новини · български ред: 109 от 200 · махнати по език: 1"
  ],
  "novini": [
+  {
+   "zaglavie": "Principal Financial’s 401(k) plans are back online following cybersecurity outage",
+   "vryzka": "https://www.marketwatch.com/story/principal-financials-401-k-plans-are-back-online-following-cybersecurity-outage-e7fa4735?mod=mw_rss_topstories",
+   "izvor": "MarketWatch",
+   "chas": "2026-12-15T22:30:00Z",
+   "vazhnost": 1,
+   "za": "общо",
+   "emisiya": "MarketWatch",
+   "chas_ot_iztochnika": true,
+   "duma": null,
+   "zashto": null,
+   "bg": null
+  },
+  {
+   "zaglavie": "Q-Gold Resources Becomes a Signatory to the International Cyanide Management Code",
+   "vryzka": "https://finance.yahoo.com/markets/commodities/articles/q-gold-resources-becomes-signatory-223000748.html?.tsrc=rss",
+   "izvor": "Yahoo Finance",
+   "chas": "2026-12-15T22:30:00Z",
+   "vazhnost": 2,
+   "za": "злато",
+   "emisiya": "Yahoo злато",
+   "chas_ot_iztochnika": true,
+   "duma": "gold",
+   "zashto": "Пряко за златото.",
+   "bg": null
+  },
+  {
+   "zaglavie": "Gold price rebounds despite PPI data showing inflation concerns",
+   "vryzka": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBWdlIzLXE3cTc1TXZBSWowQXljQXJxRmVUWlBxYUY5VzJXLXMwSFU2T3RMWWhZb3RweFBfcTk1ckE1bkV3SXZDQWVYQksxdWhudTFCNGktRER6TWxNSGFFNXNrOUpOMjg1YVk2LQ?oc=5",
+   "izvor": "Mining.com.au",
+   "chas": "2026-12-15T22:30:00Z",
+   "vazhnost": 3,
+   "za": "злато",
+   "emisiya": "Google злато",
+   "chas_ot_iztochnika": true,
+   "duma": "inflation",
+   "zashto": "Инфлацията е основната причина да се държи злато — то пази стойност, когато парите я губят.",
+   "bg": "Златото се връща нагоре на фона на данните за цените на производител (PPI)"
+  },
+  {
+   "zaglavie": "Gold (XAU/USD) Price Forecast: Bearish Wedge Breakdown Puts Recovery at Risk",
+   "vryzka": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQM0NFc01ud0t5LVFza19ZUFQ0d1BXWHJqM1hZd05fV1VTZXo4cmFRdnVvZ05LYmlUNVZmWENLTDgwa09FQTdzSE1Td1Z6QWljNkVCSUMzWkRNYmdrOV94Z2w3OWo4RkZaaUFOYTlmWkt0LTUtVFhiOGlCb0U0TVF5RnVoZ0F0a2doSGdSaGhzTWw3elpHNkZ1d1Q5dEhDVW92REpJLTVtNm5DdU1qNld5UG51VTVRMDdnWXpweW1LN085dw?oc=5",
+   "izvor": "FXEmpire",
+   "chas": "2026-12-15T22:29:30Z",
+   "vazhnost": 2,
+   "za": "злато",
+   "emisiya": "Google злато",
+   "chas_ot_iztochnika": true,
+   "duma": "gold",
+   "zashto": "Пряко за златото.",
+   "bg": "Анализ и прогноза за златото"
+  },
+  {
+   "zaglavie": "Millennium Silver Appoints Jeff Toohey to Board of Directors",
+   "vryzka": "https://finance.yahoo.com/markets/stocks/articles/millennium-silver-appoints-jeff-toohey-222800755.html?.tsrc=rss",
+   "izvor": "Yahoo Finance",
+   "chas": "2026-12-15T22:28:00Z",
+   "vazhnost": 1,
+   "za": "злато",
+   "emisiya": "Yahoo злато",
+   "chas_ot_iztochnika": true,
+   "duma": null,
+   "zashto": null,
+   "bg": null
+  },
+  {
+   "zaglavie": "Trump says economy would be better if Fed cut rates",
+   "vryzka": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOakpTU0ozVlg3b1hQMWFSYlVPaXBsQWE1dTNKa0kyeUVjSVh5aF9YbFBkN0VFamJVQnJIYXhuemY0NWVtWUFCTjF1MW14UWpzb0hCMk5tWnR1dkpQT2tBVkk3UnY1Q2RHbl9hbkJpRkRkY3dvWUdmMGI2VmVzY2VqQ2JQUDNTQ2RWcUZ6NU1PbE4wcVhoQ2NLQlJxYXE?oc=5",
+   "izvor": "Breakingthenews.net",
+   "chas": "2026-12-15T22:25:00Z",
+   "vazhnost": 3,
+   "za": "лихви",
+   "emisiya": "Google Fed",
+   "chas_ot_iztochnika": true,
+   "duma": "fed",
+   "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
+   "bg": "Тръмп и лихвата на Фед"
+  },
   {
    "zaglavie": "UK regulator ditches £9.1bn car finance compensation scheme",
    "vryzka": "https://www.ft.com/content/564f67c9-1b47-464a-a7f4-4f64daa6fe71?syn-25a6b1a6=1",
@@ -102,6 +176,19 @@
    "duma": "gold",
    "zashto": "Пряко за златото.",
    "bg": null
+  },
+  {
+   "zaglavie": "Amid the Fed’s recent rate hike, here are the 10 best savings accounts — earn up to 4.6%",
+   "vryzka": "https://news.google.com/rss/articles/CBMixAFBVV95cUxORXJrSlVLOUEtRkNINjdWcHpwc0kwLUFvVjBkbFQybkQ1bGFWMXNBQ1ZwUTVzOHRRR0VVSXNuR0loM3FTV2FxX1h6OE8wSjJnWEItNGUxU2lmVDRUY281Tld3RmRVV3FyOFJFb1lEX2xvYXZnQ19KMERsRTJYTFo2SjFpVTdTLXJJY1FiUk5OZXBaOERHbjNfOEV5XzZfS1NOU1d1YXlCbWg5S0g3NG8yWWt5cHBXeFREX0ZpM19GT2ZaXzU4?oc=5",
+   "izvor": "MarketWatch",
+   "chas": "2026-12-15T21:47:00Z",
+   "vazhnost": 3,
+   "za": "лихви",
+   "emisiya": "Google Fed",
+   "chas_ot_iztochnika": true,
+   "duma": "fed",
+   "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
+   "bg": "За вдигането на лихвата от Фед"
   },
   {
    "zaglavie": "Rand Paul’s new proposal: No Social Security for the children of rich people",
@@ -299,6 +386,19 @@
    "bg": null
   },
   {
+   "zaglavie": "New York Fed’s Williams Sees More Tightening Next Year, 2% Inflation in 2029",
+   "vryzka": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9YNXlwR25PZHUtdXBKM1dyQTZtNl9ZVDlUN2pGaTBQdHBtV2ZURy1ab2RST0hxRmJFRi1mcTk5d0NNWmpZb0tsLW15YjJzY2ttaDNhemFFUlZCaU9tU2hEVGxXV1RrR3NCRWI5ejRVSHFHZDZTMmc2VWE3cw?oc=5",
+   "izvor": "Bitcoin Magazine",
+   "chas": "2026-12-15T20:59:53Z",
+   "vazhnost": 3,
+   "za": "лихви",
+   "emisiya": "Google Fed",
+   "chas_ot_iztochnika": true,
+   "duma": "fed",
+   "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
+   "bg": "Изказване на член на Фед (Williams) за вдигане на лихвата и инфлацията"
+  },
+  {
    "zaglavie": "NY Fed’s Williams Sees More Rate Hikes Next Year",
    "vryzka": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9YNXlwR25PZHUtdXBKM1dyQTZtNl9ZVDlUN2pGaTBQdHBtV2ZURy1ab2RST0hxRmJFRi1mcTk5d0NNWmpZb0tsLW15YjJzY2ttaDNhemFFUlZCaU9tU2hEVGxXV1RrR3NCRWI5ejRVSHFHZDZTMmc2VWE3cw?oc=5",
    "izvor": "Bitcoin Magazine",
@@ -336,19 +436,6 @@
    "duma": "fed",
    "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
    "bg": "За лихвата на Фед"
-  },
-  {
-   "zaglavie": "Amid the Fed’s recent rate hike, here are the 10 best savings accounts — earn up to 4.6%",
-   "vryzka": "https://news.google.com/rss/articles/CBMixAFBVV95cUxORXJrSlVLOUEtRkNINjdWcHpwc0kwLUFvVjBkbFQybkQ1bGFWMXNBQ1ZwUTVzOHRRR0VVSXNuR0loM3FTV2FxX1h6OE8wSjJnWEItNGUxU2lmVDRUY281Tld3RmRVV3FyOFJFb1lEX2xvYXZnQ19KMERsRTJYTFo2SjFpVTdTLXJJY1FiUk5OZXBaOERHbjNfOEV5XzZfS1NOU1d1YXlCbWg5S0g3NG8yWWt5cHBXeFREX0ZpM19GT2ZaXzU4?oc=5",
-   "izvor": "MarketWatch",
-   "chas": "2026-12-15T20:51:00Z",
-   "vazhnost": 3,
-   "za": "лихви",
-   "emisiya": "Google Fed",
-   "chas_ot_iztochnika": true,
-   "duma": "fed",
-   "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
-   "bg": "За вдигането на лихвата от Фед"
   },
   {
    "zaglavie": "Gold Rate Today in India, 16 Dec 2026 - Live 18K, 22K & 24K Gold Prices",
@@ -630,7 +717,7 @@
    "chas": "2026-12-15T19:19:22Z",
    "vazhnost": 3,
    "za": "злато",
-   "emisiya": "Google злато",
+   "emisiya": "Google Fed",
    "chas_ot_iztochnika": true,
    "duma": "inflation",
    "zashto": "Инфлацията е основната причина да се държи злато — то пази стойност, когато парите я губят.",
@@ -767,6 +854,19 @@
    "bg": "Изказване на член на Фед (Williams) за вдигане на лихвата"
   },
   {
+   "zaglavie": "Fed’s Williams calls for more rate hikes to tame inflation",
+   "vryzka": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcnp5UWY2Xy1nTXZVSkVjM2pLM3N6Q0ZqMU9LTkF4R2JXems2Y01UNmhJeXNsTFZpSVc1bklRZHQ5YVl0WHQ1eHJsN0pVcEo3cGFxSjgwYVBuOEl4RHFFYWVWa0tDWG9DRndabmdYRktpUjh6U1J3c3hhakF2UTMyX05kbl81MFdfc1QyOE56TUdnTlZCTE5xbFEwSUNSM0hwWHBjemdsYzhPSVNNa3c?oc=5",
+   "izvor": "Investing.com",
+   "chas": "2026-12-15T18:30:05Z",
+   "vazhnost": 3,
+   "za": "лихви",
+   "emisiya": "Google Fed",
+   "chas_ot_iztochnika": true,
+   "duma": "fed",
+   "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
+   "bg": "Изказване на член на Фед (Williams) за вдигане на лихвата и инфлацията"
+  },
+  {
    "zaglavie": "Gold Rate Today in Delhi, 15 Dec 2026 - Live 18K, 22K & 24K Gold Prices",
    "vryzka": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5tdVRSUW1ETVdwUmFXdEtjN29rY2JDUG53RmRWbGhJY2swLXpUYUVnZlpINFFKMWhjMlE2cWtxcm9KMDVGRGxtVDF4NFNuQUlUNDBrZWdXZ09NUEp4SGNUZDB6QTdCTnFVU3lLaTN3?oc=5",
    "izvor": "Kotak Neo",
@@ -791,19 +891,6 @@
    "duma": "dollar",
    "zashto": "Златото се мери в долари: по-силен долар обикновено значи по-евтино злато.",
    "bg": "Доларът поскъпва"
-  },
-  {
-   "zaglavie": "Fed’s Williams calls for more rate hikes to tame inflation",
-   "vryzka": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcnp5UWY2Xy1nTXZVSkVjM2pLM3N6Q0ZqMU9LTkF4R2JXems2Y01UNmhJeXNsTFZpSVc1bklRZHQ5YVl0WHQ1eHJsN0pVcEo3cGFxSjgwYVBuOEl4RHFFYWVWa0tDWG9DRndabmdYRktpUjh6U1J3c3hhakF2UTMyX05kbl81MFdfc1QyOE56TUdnTlZCTE5xbFEwSUNSM0hwWHBjemdsYzhPSVNNa3c?oc=5",
-   "izvor": "Investing.com",
-   "chas": "2026-12-15T18:22:30Z",
-   "vazhnost": 3,
-   "za": "лихви",
-   "emisiya": "Google Fed",
-   "chas_ot_iztochnika": true,
-   "duma": "fed",
-   "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
-   "bg": "Изказване на член на Фед (Williams) за вдигане на лихвата и инфлацията"
   },
   {
    "zaglavie": "Gold outlook 2027: Gold remains the ultimate diversifier, but investors need patience – Robert Gottlieb",
@@ -1118,19 +1205,6 @@
    "bg": null
   },
   {
-   "zaglavie": "Gold price rebounds despite PPI data showing inflation concerns",
-   "vryzka": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBWdlIzLXE3cTc1TXZBSWowQXljQXJxRmVUWlBxYUY5VzJXLXMwSFU2T3RMWWhZb3RweFBfcTk1ckE1bkV3SXZDQWVYQksxdWhudTFCNGktRER6TWxNSGFFNXNrOUpOMjg1YVk2LQ?oc=5",
-   "izvor": "Mining.com.au",
-   "chas": "2026-12-15T16:57:53Z",
-   "vazhnost": 3,
-   "za": "злато",
-   "emisiya": "Google злато",
-   "chas_ot_iztochnika": true,
-   "duma": "inflation",
-   "zashto": "Инфлацията е основната причина да се държи злато — то пази стойност, когато парите я губят.",
-   "bg": "Златото се връща нагоре на фона на данните за цените на производител (PPI)"
-  },
-  {
    "zaglavie": "Fed's January Rate Path in Focus as Markets Price 80% Odds of Another Hike to 4.5%",
    "vryzka": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9kOHQyRUgxejlnOGY4bHRmY2VzUm9zRGZFQ1NaaU9KWXlYRy1rY3FGc2p4eXBiQ18yb1NyMVNOdllDbFBHNUxSVFN0UVIyZ0FkRnVJNFJTSVItYTNlXy1SMDBoYWtpVUh0blBtVDB3N1dZMm50bGc?oc=5",
    "izvor": "BigGo Finance",
@@ -1313,19 +1387,6 @@
    "bg": null
   },
   {
-   "zaglavie": "Principal Financial’s 401(k) plans are back online following cybersecurity outage",
-   "vryzka": "https://www.marketwatch.com/story/principal-financials-401-k-plans-are-back-online-following-cybersecurity-outage-e7fa4735?mod=mw_rss_topstories",
-   "izvor": "MarketWatch",
-   "chas": "2026-12-15T15:47:00Z",
-   "vazhnost": 1,
-   "za": "общо",
-   "emisiya": "MarketWatch",
-   "chas_ot_iztochnika": true,
-   "duma": null,
-   "zashto": null,
-   "bg": null
-  },
-  {
    "zaglavie": "Australia central bank sells almost half its gold",
    "vryzka": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNYjFVbWd2RlduYTZxbVhpZmd4WTVBWF9QNXhpNlJVRTl5ZkxvM0s3OE5xczk0Sy1SVDBvTWMzWlV2RGg0Y3lYdmxBakRaZEs3Qi1PUzhHNTJvcEx4aHlRSEduT0M3T0JxMlU3eHJ2X1luZUc5OTNoX0RDNVlFV0gya3djbVVDb1Vha29TUEVIQkstOWJSUUhtendfLTE?oc=5",
    "izvor": "The Northern Miner",
@@ -1415,6 +1476,19 @@
    "duma": "dollar",
    "zashto": "Златото се мери в долари: по-силен долар обикновено значи по-евтино злато.",
    "bg": null
+  },
+  {
+   "zaglavie": "PPI: Hotter-than-expected wholesale inflation keeps Fed rate hike in play for January",
+   "vryzka": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPeDlZUDczVVhOZTE3MTFmSmIwNTlhVkwxVExKbS1qWDFCVnBHUnFqVFFTX3l3WnNBQkNSQ2UycEZqclktOC1pTmNjRjZJeV9udktpeFB6TTZEaDFVWnVySUxnZTliOTFFd2N4cEx3bXk5WFJEZGpzaEgwUjkzcU00TmVBd2h2UGZfRXJGNjg5UkdFSkEyNkZfMHpST3hrUUJnYTFqMUNPUDBPREtsejZ1Y0piOGhxMkJZT0RFa2lsdV9KcTJtWFR5RjlYUGVtT0pMSTkxRTNCYWJFMy1YM2tueGp3?oc=5",
+   "izvor": "Yahoo Finance",
+   "chas": "2026-12-15T15:29:42Z",
+   "vazhnost": 3,
+   "za": "лихви",
+   "emisiya": "Google Fed",
+   "chas_ot_iztochnika": true,
+   "duma": "inflation",
+   "zashto": "Инфлацията е основната причина да се държи злато — то пази стойност, когато парите я губят.",
+   "bg": "Данни за цените на производител в САЩ (PPI)"
   },
   {
    "zaglavie": "Broadcom’s stock is this analyst’s top chip pick as Anthropic and OpenAI spend enormous amounts",
@@ -1561,12 +1635,12 @@
   },
   {
    "zaglavie": "What a Gold Dealer’s “Spread” Is, and Why It Decides Whether a Retiree Ever Breaks Even",
-   "vryzka": "https://247wallst.com/personal-finance/2026/12/15/what-a-gold-dealers-spread-is-and-why-it-decides-whether-a-retiree-ever-breaks-even/?.tsrc=rss",
-   "izvor": "Yahoo Finance",
-   "chas": "2026-12-15T15:00:48Z",
+   "vryzka": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNcjVnTlFZNHdKS3Jic19zcGhXTjdNZFlhZ1lFZUVJWFdHNXZPbmxYS1Brck1Mb180RTltTnZPN2tpaExhQ01uMS1GMENGVjVqZElJRUZWVk96TmxpSHdWWDhKWm9XOEdLcEJ5UU1lemE2VWhhd25CZ3lnRlZ2ajVxUGVwc2Y4OEdjUjhKeHRVcUtCWGU0eDQyUVhOWm5UZVBHdVEtaEt6WTlWX0hfUmsxVXkxSGZYSnc4ZUgtMnhPblEyZFhINWpvNERFRjJjM1E?oc=5",
+   "izvor": "24/7 Wall St.",
+   "chas": "2026-12-15T15:00:00Z",
    "vazhnost": 2,
    "za": "злато",
-   "emisiya": "Yahoo злато",
+   "emisiya": "Google злато",
    "chas_ot_iztochnika": true,
    "duma": "gold",
    "zashto": "Пряко за златото.",
@@ -2444,84 +2518,6 @@
    "bg": "За вдигане на лихвата от Фед"
   },
   {
-   "zaglavie": "Stocks are in correction. A recession signal is close.",
-   "vryzka": "https://www.marketwatch.com/story/stocks-are-in-correction-a-recession-signal-is-close-138362f9?mod=mw_rss_topstories",
-   "izvor": "MarketWatch",
-   "chas": "2026-12-15T12:31:00Z",
-   "vazhnost": 3,
-   "za": "лихви",
-   "emisiya": "MarketWatch",
-   "chas_ot_iztochnika": true,
-   "duma": "fed",
-   "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
-   "bg": null
-  },
-  {
-   "zaglavie": "Federal Reserve independence triumphs over Donald Trump",
-   "vryzka": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUC1oVE9XaE9YRUJnNjV6dlJYc2FEeWV2bmNYNWE1ZWhGeHhsZmlubEYzaDBWMEpING82Z3VUS1gwZmt0OWFOdnBvODEtMlotMU8tRHpRWXJNdE91VERXYUFiaHQtWElhNnpDRnJkb2FQRzRXalNjU1hXUWFPUGplamlQMUk?oc=5",
-   "izvor": "Financial Times",
-   "chas": "2026-12-15T12:30:08Z",
-   "vazhnost": 1,
-   "za": "лихви",
-   "emisiya": "Google Fed",
-   "chas_ot_iztochnika": true,
-   "duma": null,
-   "zashto": null,
-   "bg": null
-  },
-  {
-   "zaglavie": "Mortgage Rates Forecast For 2027: Experts Predict Whether Interest Rates Will Drop",
-   "vryzka": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9kMlJHRWhRY2owbnpsZWhWOHVVZFR1ZmM3NzhqTUVEVnpHR2xlMHp0QnR2eXFwV2wzQ2FMbXZTN3lTLUJ5OHgxdnk0S3Z2Q3hEQ2pEYW9xcWhrRktVS3B0RXB0NkdnM0hPMzBReG5neWZ1TTdvVWs4bWgxdWFNUkk?oc=5",
-   "izvor": "Forbes",
-   "chas": "2026-12-15T12:30:00Z",
-   "vazhnost": 3,
-   "za": "лихви",
-   "emisiya": "Google Fed",
-   "chas_ot_iztochnika": true,
-   "duma": "rates",
-   "zashto": "Лихвите са прекият съперник на златото: то не носи доход и поевтинява, когато другаде плащат повече.",
-   "bg": null
-  },
-  {
-   "zaglavie": "Gold and bitcoin buckled in 2026 as bond yields rose. Here is how the ‘store of value’ debate is shifting.",
-   "vryzka": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPOUpYS0FvTzRCWDBOVHoyXzR6LUs2S2R2cjZrMU80eDhuYjJvWnFFUk00RmhXUFhZY3pTaEw2RzdfOE5wZERiaUVTTVEzZjAzMmU1R2Q1aFVKLWhReVJMMDlnWkp4Q0FkejhPbTktdFZmb01paVBvc1prdUNlaHlRa19pU3huLUg5QVhSV1ZPVzhlTGdhRlBiaEVUOFZJdUJEdVJEVGt2SUprQ3Z1alp0V25SQmxMZVRlXzBjQmpOSnpMTi1URldLS0FOdHBOMF8tUXluYnNEelJUN0tWS3c?oc=5",
-   "izvor": "MarketWatch",
-   "chas": "2026-12-15T12:30:00Z",
-   "vazhnost": 2,
-   "za": "злато",
-   "emisiya": "Google злато",
-   "chas_ot_iztochnika": true,
-   "duma": "gold",
-   "zashto": "Пряко за златото.",
-   "bg": "Златото и доходността на облигациите"
-  },
-  {
-   "zaglavie": "Midland Continues to Identify New Gold-Bearing Boulders on the Caniapisc Au Project",
-   "vryzka": "https://finance.yahoo.com/markets/commodities/articles/midland-continues-identify-gold-bearing-123000625.html?.tsrc=rss",
-   "izvor": "Yahoo Finance",
-   "chas": "2026-12-15T12:30:00Z",
-   "vazhnost": 2,
-   "za": "злато",
-   "emisiya": "Yahoo злато",
-   "chas_ot_iztochnika": true,
-   "duma": "gold",
-   "zashto": "Пряко за златото.",
-   "bg": null
-  },
-  {
-   "zaglavie": "Stock-market selloff is nearing a critical breaking point, as analysts see few signs of imminent rebound ahead",
-   "vryzka": "https://www.marketwatch.com/story/stock-market-selloff-is-nearing-a-critical-breaking-point-as-analysts-see-few-signs-of-imminent-rebound-ahead-b7e7ef52?mod=mw_rss_topstories",
-   "izvor": "MarketWatch",
-   "chas": "2026-12-15T12:30:00Z",
-   "vazhnost": 1,
-   "za": "общо",
-   "emisiya": "MarketWatch",
-   "chas_ot_iztochnika": true,
-   "duma": null,
-   "zashto": null,
-   "bg": null
-  },
-  {
    "zaglavie": "Bowman, Introductory Remarks",
    "vryzka": "https://www.federalreserve.gov/newsevents/speech/bowman20261215a.htm",
    "izvor": "Fed",
@@ -2639,6 +2635,6 @@
    "bg": "Реч на член на Фед (Bowman) за банките"
   }
  ],
- "s_bg_red": 106,
- "mahnati_ezik": 0
+ "s_bg_red": 109,
+ "mahnati_ezik": 1
 }
