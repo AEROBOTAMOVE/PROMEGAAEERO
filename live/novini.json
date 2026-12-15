@@ -1,43 +1,52 @@
 {
- "kogato": "2026-12-15T04:17:23Z",
- "sekundi": 0.62,
+ "kogato": "2026-12-15T04:27:24Z",
+ "sekundi": 0.68,
  "broi": 200,
  "novi_tozi_pyt": 2,
  "iztochnici_ok": [
   "MarketWatch",
-  "Google злато",
+  "Fed речи",
+  "Fed политика",
+  "Fed всички",
   "Investing",
   "Mining.com",
-  "CNBC",
   "Yahoo злато",
   "Yahoo долар",
-  "Fed политика",
-  "Fed речи",
-  "FT пазари",
-  "Google Fed"
+  "CNBC",
+  "Google злато",
+  "Google Fed",
+  "FT пазари"
  ],
- "iztochnici_padnali": [
-  {
-   "ime": "Fed всички",
-   "greshka": "HTTPError: HTTP Error 404: Not Found"
-  }
- ],
+ "iztochnici_padnali": [],
  "belezhki": [
-  "новини · CNBC · 30 бр. за 0.18с",
-  "новини · FT пазари · 25 бр. за 0.3с",
-  "новини · Fed всички · ПАДНА: HTTPError: HTTP Error 404: Not Found",
-  "новини · Fed политика · 15 бр. за 0.28с",
-  "новини · Fed речи · 15 бр. за 0.27с",
-  "новини · Google Fed · 40 бр. за 0.51с",
-  "новини · Google злато · 40 бр. за 0.07с",
-  "новини · Investing · 10 бр. за 0.14с",
-  "новини · MarketWatch · 10 бр. за 0.04с",
-  "новини · Mining.com · 36 бр. за 0.17с",
-  "новини · Yahoo долар · 13 бр. за 0.26с",
-  "новини · Yahoo злато · 17 бр. за 0.26с",
+  "новини · CNBC · 30 бр. за 0.21с",
+  "новини · FT пазари · 25 бр. за 0.6с",
+  "новини · Fed всички · 12 бр. за 0.07с",
+  "новини · Fed политика · 15 бр. за 0.06с",
+  "новини · Fed речи · 15 бр. за 0.05с",
+  "новини · Google Fed · 40 бр. за 0.48с",
+  "новини · Google злато · 40 бр. за 0.47с",
+  "новини · Investing · 10 бр. за 0.13с",
+  "новини · MarketWatch · 10 бр. за 0.03с",
+  "новини · Mining.com · 36 бр. за 0.15с",
+  "новини · Yahoo долар · 13 бр. за 0.19с",
+  "новини · Yahoo злато · 17 бр. за 0.18с",
   "новини · български ред: 95 от 200 · махнати по език: 0"
  ],
  "novini": [
+  {
+   "zaglavie": "Bitcoin’s performance during past rate-hike cycles analysed",
+   "vryzka": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-performance-during-past-rate-041225212.html?.tsrc=rss",
+   "izvor": "Yahoo Finance",
+   "chas": "2026-12-15T04:12:25Z",
+   "vazhnost": 3,
+   "za": "долар",
+   "emisiya": "Yahoo злато",
+   "chas_ot_iztochnika": true,
+   "duma": "rate",
+   "zashto": "Лихвите са прекият съперник на златото: то не носи доход и поевтинява, когато другаде плащат повече.",
+   "bg": null
+  },
   {
    "zaglavie": "Gold Prices: Sharp Swings in 2026 Set the Scene for 2027",
    "vryzka": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZTJFYmFiN0tPa1lUYkFwU2preFhqRXJuLXFPTUIxVVA1WVFaWmR0aVluWGd4Y1pOb1JaUkhIM1dRdWtMY3JfTkd6eVk5SGh2UmRIb01Vd0g3OTRLSHdUNV9xa0tpaHU2VElpSUVQYlp6b2UyZnBEY2UxaFFmMjhKag?oc=5",
@@ -104,6 +113,19 @@
    "bg": "Анализ и прогноза за златото"
   },
   {
+   "zaglavie": "Gold drifts higher, US inflation data on radar",
+   "vryzka": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdjlDZGVwQXNYcTZPSVZkSldjRnhHclgtQ3FJOWJTTjdkUndZU1NDdUZ3SUxkUXNmUnREM0VlWjU5M1ctV3lRWDRtcldLMm5PSmVCVnhETTItZlFBTGx0b3ByYzU1WHRzZldCRlhva2tlMUZyRFh0QktjaWwtY0dSS1Jmdm9VclFnWE13Nm1uRDNaUnFh?oc=5",
+   "izvor": "Reuters",
+   "chas": "2026-12-15T03:32:53Z",
+   "vazhnost": 3,
+   "za": "злато",
+   "emisiya": "Google злато",
+   "chas_ot_iztochnika": true,
+   "duma": "inflation",
+   "zashto": "Инфлацията е основната причина да се държи злато — то пази стойност, когато парите я губят.",
+   "bg": "Златото леко поскъпва на фона на данните за инфлацията в САЩ"
+  },
+  {
    "zaglavie": "China's economy shows continued weakness in November as key economic indicators disappoint",
    "vryzka": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html",
    "izvor": "CNBC",
@@ -162,7 +184,7 @@
    "chas": "2026-12-15T03:06:00Z",
    "vazhnost": 3,
    "za": "злато",
-   "emisiya": "Google злато",
+   "emisiya": "Google Fed",
    "chas_ot_iztochnika": true,
    "duma": "inflation",
    "zashto": "Инфлацията е основната причина да се държи злато — то пази стойност, когато парите я губят.",
@@ -2494,32 +2516,6 @@
    "duma": "fed",
    "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
    "bg": "Изказване на член на Фед (Musalem) за вдигане на лихвата"
-  },
-  {
-   "zaglavie": "Vale screens 5,000 suppliers for potential links to Brazilian gangs: report",
-   "vryzka": "https://www.mining.com/vale-screens-5000-suppliers-for-potential-links-to-brazilian-gangs-report/",
-   "izvor": "Mining.com",
-   "chas": "2026-12-14T15:19:45Z",
-   "vazhnost": 1,
-   "za": "злато",
-   "emisiya": "Mining.com",
-   "chas_ot_iztochnika": true,
-   "duma": null,
-   "zashto": null,
-   "bg": null
-  },
-  {
-   "zaglavie": "Gold price outlook: will another pullback come before the recovery?",
-   "vryzka": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPX3B3Wm9RSXZxU0dWMXRpWkFkUHd1VTd3NHpBMWE4MDNEWkhrRm9ReUZHX0hDa19KRzdMRWNuMDFhNTh6OFN3U3pQM2ItUmJfRWhuUkJQWTFnLU12c3h5aDJnWHJlejNWaW1DclJwdXdjeXF0dkMwX1lKT3pMa1hIQ2pXbGpKTVNsbEN2TW9YUU9ZUjZCWVNZTWlNMA?oc=5",
-   "izvor": "Kitco",
-   "chas": "2026-12-14T15:12:45Z",
-   "vazhnost": 2,
-   "za": "злато",
-   "emisiya": "Google злато",
-   "chas_ot_iztochnika": true,
-   "duma": "gold",
-   "zashto": "Пряко за златото.",
-   "bg": "Анализ и прогноза за златото"
   },
   {
    "zaglavie": "Cook, Continuous Improvement in Financial Stability Analysis",
