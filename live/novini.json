@@ -1,39 +1,85 @@
 {
- "kogato": "2026-12-14T23:59:43Z",
- "sekundi": 0.47,
+ "kogato": "2026-12-15T00:10:20Z",
+ "sekundi": 8.66,
  "broi": 200,
- "novi_tozi_pyt": 2,
+ "novi_tozi_pyt": 4,
  "iztochnici_ok": [
   "MarketWatch",
   "Fed политика",
   "Fed всички",
-  "Fed речи",
   "Mining.com",
+  "Fed речи",
   "Investing",
-  "Yahoo долар",
-  "Yahoo злато",
   "CNBC",
-  "FT пазари",
-  "Google Fed",
-  "Google злато"
+  "Yahoo злато",
+  "Yahoo долар",
+  "FT пазари"
  ],
- "iztochnici_padnali": [],
+ "iztochnici_padnali": [
+  {
+   "ime": "Google Fed",
+   "greshka": "HTTPError: HTTP Error 503: Service Unavailable"
+  },
+  {
+   "ime": "Google злато",
+   "greshka": "HTTPError: HTTP Error 503: Service Unavailable"
+  }
+ ],
  "belezhki": [
-  "новини · CNBC · 30 бр. за 0.14с",
-  "новини · FT пазари · 25 бр. за 0.23с",
+  "новини · CNBC · 30 бр. за 0.1с",
+  "новини · FT пазари · 25 бр. за 0.19с",
   "новини · Fed всички · 12 бр. за 0.04с",
   "новини · Fed политика · 15 бр. за 0.04с",
-  "новини · Fed речи · 15 бр. за 0.04с",
-  "новини · Google Fed · 40 бр. за 0.39с",
-  "новини · Google злато · 40 бр. за 0.41с",
-  "новини · Investing · 10 бр. за 0.08с",
+  "новини · Fed речи · 15 бр. за 0.05с",
+  "новини · Google Fed · ПАДНА: HTTPError: HTTP Error 503: Service Unavailable",
+  "новини · Google злато · ПАДНА: HTTPError: HTTP Error 503: Service Unavailable",
+  "новини · Investing · 10 бр. за 0.06с",
   "новини · MarketWatch · 10 бр. за 0.02с",
-  "новини · Mining.com · 36 бр. за 0.06с",
-  "новини · Yahoo долар · 17 бр. за 0.11с",
-  "новини · Yahoo злато · 16 бр. за 0.11с",
-  "новини · български ред: 94 от 200 · махнати по език: 0"
+  "новини · Mining.com · 36 бр. за 0.04с",
+  "новини · Yahoo долар · 17 бр. за 0.13с",
+  "новини · Yahoo злато · 17 бр. за 0.13с",
+  "новини · български ред: 92 от 200 · махнати по език: 0"
  ],
  "novini": [
+  {
+   "zaglavie": "Why Oracle’s earnings beat could bring good news for the AI trade",
+   "vryzka": "https://www.marketwatch.com/story/why-oracles-earnings-beat-could-bring-good-news-for-the-ai-trade-43988288?mod=mw_rss_topstories",
+   "izvor": "MarketWatch",
+   "chas": "2026-12-15T00:07:00Z",
+   "vazhnost": 1,
+   "za": "общо",
+   "emisiya": "MarketWatch",
+   "chas_ot_iztochnika": true,
+   "duma": null,
+   "zashto": null,
+   "bg": null
+  },
+  {
+   "zaglavie": "RBA sold 36 tonnes of gold as part of reserve overhaul",
+   "vryzka": "https://finance.yahoo.com/markets/commodities/articles/rba-sold-36-tonnes-gold-000252788.html?.tsrc=rss",
+   "izvor": "Yahoo Finance",
+   "chas": "2026-12-15T00:02:52Z",
+   "vazhnost": 2,
+   "za": "злато",
+   "emisiya": "Yahoo злато",
+   "chas_ot_iztochnika": true,
+   "duma": "gold",
+   "zashto": "Пряко за златото.",
+   "bg": null
+  },
+  {
+   "zaglavie": "Convinced the Dollar Can’t Be Trusted, He Claims Social Security at 62 and Turns Every Check Into Gold. If He Dies First, That Early Claim Costs His Widow $239,040 in Checks She Never Gets Back",
+   "vryzka": "https://247wallst.com/personal-finance/social-security/2026/12/14/convinced-the-dollar-cant-be-trusted-he-claims-social-security-at-62-and-turns-every-check-into-gold-if-he-dies-first-that-early-claim-costs-his-widow-239040-in-checks-she-never-gets-back/?.tsrc=rss",
+   "izvor": "Yahoo Finance",
+   "chas": "2026-12-15T00:01:09Z",
+   "vazhnost": 2,
+   "za": "злато",
+   "emisiya": "Yahoo долар",
+   "chas_ot_iztochnika": true,
+   "duma": "dollar",
+   "zashto": "Златото се мери в долари: по-силен долар обикновено значи по-евтино злато.",
+   "bg": null
+  },
   {
    "zaglavie": "The Q1 2027 Gold and Silver Calendar",
    "vryzka": "https://news.google.com/rss/articles/CBMif0FVX3lxTE43Q2dZRVBGci1tbGdjODBabXpOSmJoY0FpN0FCVnJJeHNDUmhZZzdHQnZHTmZibXdCaFpKTHVSeWE2RmQyMnN4QThOaHN1Y1FrN2RYbklwWlhyNVdhZFc0RTRxX3VTZkFVbGlLa3VVX05jQkhySDE1ZHFjRUNPQk0?oc=5",
@@ -98,19 +144,6 @@
    "duma": "fed",
    "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
    "bg": "Златото поевтинява на фона на очакванията за по-висока лихва от Фед, преди данните за цените на производител в САЩ (PPI)"
-  },
-  {
-   "zaglavie": "OceanaGold targets rare earth recovery from South Carolina mine water",
-   "vryzka": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPN0FvVmtLdkVaQWNsdXBkRHNLNVhGME9VVlpWN0VtaW9EOWRRbXdGT3VoeDVKaFJrMk9WZ2FBdHdRMGJOeDBxY1pCYmlsNGJEM21HdUZ1NVVlRkNtb0dkYm5taGtyMm41bWpkTUVqeThMTWw0QTBRcFV5elgwT2NlVzVscGJNeEF3VnN5SWh1d1ZQNUdNTkxrQw?oc=5",
-   "izvor": "Mining.com",
-   "chas": "2026-12-14T23:26:29Z",
-   "vazhnost": 1,
-   "za": "злато",
-   "emisiya": "Google злато",
-   "chas_ot_iztochnika": true,
-   "duma": null,
-   "zashto": null,
-   "bg": null
   },
   {
    "zaglavie": "Ron Johnson traces inflation to government spending after Fed's latest rate hike",
@@ -345,6 +378,19 @@
    "duma": "fed",
    "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
    "bg": "Доларът е на най-високото си ниво от месеци на фона на очакванията за по-висока лихва от Фед"
+  },
+  {
+   "zaglavie": "Santacruz lifts Bolivian reserve tonnage by 65%",
+   "vryzka": "https://www.mining.com/santacruz-lifts-bolivian-reserve-tonnage-by-65/",
+   "izvor": "Mining.com",
+   "chas": "2026-12-14T22:05:00Z",
+   "vazhnost": 1,
+   "za": "злато",
+   "emisiya": "Mining.com",
+   "chas_ot_iztochnika": true,
+   "duma": null,
+   "zashto": null,
+   "bg": null
   },
   {
    "zaglavie": "Silvercorp Provides an Update on the Construction Plan and Schedule for the Development of the Chaarat ZAAV Project",
@@ -841,6 +887,19 @@
    "bg": null
   },
   {
+   "zaglavie": "OceanaGold targets rare earth recovery from South Carolina mine water",
+   "vryzka": "https://www.mining.com/oceanagold-targets-rare-earth-recovery-from-south-carolina-mine-water/",
+   "izvor": "Mining.com",
+   "chas": "2026-12-14T20:21:19Z",
+   "vazhnost": 2,
+   "za": "злато",
+   "emisiya": "Mining.com",
+   "chas_ot_iztochnika": true,
+   "duma": "gold",
+   "zashto": "Пряко за златото.",
+   "bg": null
+  },
+  {
    "zaglavie": "What the Fed's Half-Point Rate Cut Means for Real Estate Investors, According to Brandon Gilkey",
    "vryzka": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQOWQ0WGpTOVpWTXktNHpfZWxUUlRTcjV4RU9yUnpoX29JenFMamRFcEl5dUVGMEJvTVBKSnVqS2FaN1VFVWtKRElrLXdtNGlQclZpRFBjZW8xeERyVnNpTGR0WVMzMzAwdkJtc0JzOWtEbm1TNDhkTHJMQ1lwUGVDc3dfYlZjZ09sX0Zpb292Y3NWWGt3ZzZEd1piVWJWZ0pDYUpKM3hzYk5qT19wV2hYUnRPakk0VTcyVGU4UjhRTDhEQ0hDbTM1WXhLR2hqTWJKNThpWlZxcTNVQXZZMkREMUQxeUJ1OEwzOVNfMFZR?oc=5",
    "izvor": "finchannel",
@@ -860,7 +919,7 @@
    "chas": "2026-12-14T20:17:08Z",
    "vazhnost": 2,
    "za": "злато",
-   "emisiya": "Yahoo долар",
+   "emisiya": "Yahoo злато",
    "chas_ot_iztochnika": true,
    "duma": "gold",
    "zashto": "Пряко за златото.",
@@ -2466,58 +2525,6 @@
    "bg": null
   },
   {
-   "zaglavie": "Renforth Resources finds new surface gold at Parbec as 2026 field season wraps",
-   "vryzka": "https://www.proactiveinvestors.com/companies/news/1103493/renforth-resources-finds-new-surface-gold-at-parbec-as-2026-field-season-wraps-1103493.html?.tsrc=rss",
-   "izvor": "Yahoo Finance",
-   "chas": "2026-12-14T13:58:00Z",
-   "vazhnost": 2,
-   "za": "злато",
-   "emisiya": "Yahoo злато",
-   "chas_ot_iztochnika": true,
-   "duma": "gold",
-   "zashto": "Пряко за златото.",
-   "bg": null
-  },
-  {
-   "zaglavie": "Bitcoin Weakens as Strong Dollar, Fed Rate Bets Pressure Crypto -- Update",
-   "vryzka": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMnBIMDc5TmNtZ0kwR0dhZ2xJRVhFOGJxZDRFUzZoS1IwMlc1aU1iNkpDTGZrYk1fM3I1RjhWX0hrOThmYjVhNWVwX2RQaHQyeWVPVDVzellUTG9ZbzlzeFN5V2Z4YlhmU2V5Y0ZCN2NvVFptdENiVzlSR1hhU2tFX2YzWFlEaXNoczZRR05pbkVsbHlhcTRJY19NRmQxVzdXVHNIR2NzU2hPdUJ0dFlsUjhRSkZQOXltdVhubFFOOA?oc=5",
-   "izvor": "marketscreener.com",
-   "chas": "2026-12-14T13:57:23Z",
-   "vazhnost": 3,
-   "za": "долар",
-   "emisiya": "Google Fed",
-   "chas_ot_iztochnika": true,
-   "duma": "fed",
-   "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
-   "bg": "Биткойн поевтинява на фона на очакванията за лихвата на Фед и движението на долара"
-  },
-  {
-   "zaglavie": "Kore Potash sale gets lifeline from Congo government",
-   "vryzka": "https://www.mining.com/kore-potash-sale-gets-lifeline-from-congo-government/",
-   "izvor": "Mining.com",
-   "chas": "2026-12-14T13:57:00Z",
-   "vazhnost": 1,
-   "za": "злато",
-   "emisiya": "Mining.com",
-   "chas_ot_iztochnika": true,
-   "duma": null,
-   "zashto": null,
-   "bg": null
-  },
-  {
-   "zaglavie": "Gold and silver slide as renewed Middle East attacks boost oil, fuel inflation concerns – Kitco AM Report",
-   "vryzka": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSjV2Sm9weUNfUy1NOUVyRFRVN1pDVmo4QlkxZHoxU0hYY1dzaU5vT0N1VlVUUTJsUTB3LTNjVXlBdHBicWQtZWR5MXExZWpobDRyZTgtLW1wbXlCMC1XcHNLVm4xb3Y2Si1WTDJwMlZQRnRHZGJSRFUxQkY3ZUsyM3hUQmJiZ2RHN2ZiMVhMUFdTMl9KNmVBa2s2YWtWdWNnTldnemxKZHlmNUhDcHBEdE5lRWhJY0FVUzhNQg?oc=5",
-   "izvor": "Kitco",
-   "chas": "2026-12-14T13:55:45Z",
-   "vazhnost": 3,
-   "za": "злато",
-   "emisiya": "Google злато",
-   "chas_ot_iztochnika": true,
-   "duma": "inflation",
-   "zashto": "Инфлацията е основната причина да се държи злато — то пази стойност, когато парите я губят.",
-   "bg": "Златото и среброто поевтиняват на фона на напрежението в Близкия изток и цената на петрола"
-  },
-  {
    "zaglavie": "Cook, Continuous Improvement in Financial Stability Analysis",
    "vryzka": "https://www.federalreserve.gov/newsevents/speech/cook20261211a.htm",
    "izvor": "Fed",
@@ -2635,6 +2642,6 @@
    "bg": "Протокол на Фед за сконтовия процент (лихвата по заемите за банките)"
   }
  ],
- "s_bg_red": 94,
+ "s_bg_red": 92,
  "mahnati_ezik": 0
 }
