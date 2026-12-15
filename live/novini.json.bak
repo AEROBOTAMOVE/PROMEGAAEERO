@@ -1,44 +1,61 @@
 {
- "kogato": "2026-12-15T00:50:26Z",
+ "kogato": "2026-12-15T01:01:23Z",
  "sekundi": 0.56,
  "broi": 200,
- "novi_tozi_pyt": 2,
+ "novi_tozi_pyt": 0,
  "iztochnici_ok": [
+  "Fed всички",
+  "Fed речи",
   "MarketWatch",
   "Fed политика",
-  "Fed речи",
-  "Fed всички",
   "Investing",
   "Yahoo злато",
-  "Mining.com",
-  "CNBC",
   "Yahoo долар",
   "FT пазари",
-  "Google злато",
+  "CNBC",
+  "Mining.com",
   "Google Fed"
  ],
- "iztochnici_padnali": [],
+ "iztochnici_padnali": [
+  {
+   "ime": "Google злато",
+   "greshka": "HTTPError: HTTP Error 429: Too Many Requests"
+  }
+ ],
  "belezhki": [
-  "новини · CNBC · 30 бр. за 0.18с",
-  "новини · FT пазари · 25 бр. за 0.31с",
-  "новини · Fed всички · 12 бр. за 0.08с",
-  "новини · Fed политика · 15 бр. за 0.06с",
-  "новини · Fed речи · 15 бр. за 0.06с",
+  "новини · CNBC · 30 бр. за 0.34с",
+  "новини · FT пазари · 25 бр. за 0.28с",
+  "новини · Fed всички · 12 бр. за 0.07с",
+  "новини · Fed политика · 15 бр. за 0.08с",
+  "новини · Fed речи · 15 бр. за 0.07с",
   "новини · Google Fed · 40 бр. за 0.45с",
-  "новини · Google злато · 40 бр. за 0.45с",
-  "новини · Investing · 10 бр. за 0.08с",
-  "новини · MarketWatch · 10 бр. за 0.05с",
-  "новини · Mining.com · 36 бр. за 0.16с",
-  "новини · Yahoo долар · 16 бр. за 0.2с",
-  "новини · Yahoo злато · 17 бр. за 0.16с",
+  "новини · Google злато · ПАДНА: HTTPError: HTTP Error 429: Too Many Requests",
+  "новини · Investing · 10 бр. за 0.07с",
+  "новини · MarketWatch · 10 бр. за 0.07с",
+  "новини · Mining.com · 36 бр. за 0.41с",
+  "новини · Yahoo долар · 14 бр. за 0.15с",
+  "новини · Yahoo злато · 17 бр. за 0.14с",
   "новини · български ред: 94 от 200 · махнати по език: 1"
  ],
  "novini": [
   {
+   "zaglavie": "Warren Buffett left 99% of his estate to charity, but that’s not the most surprising part",
+   "vryzka": "https://www.marketwatch.com/story/warren-buffett-left-99-of-his-estate-to-charity-but-thats-not-the-most-surprising-part-2a0eff6b?mod=mw_rss_topstories",
+   "izvor": "MarketWatch",
+   "chas": "2026-12-15T01:00:00Z",
+   "vazhnost": 1,
+   "za": "общо",
+   "emisiya": "MarketWatch",
+   "chas_ot_iztochnika": true,
+   "duma": null,
+   "zashto": null,
+   "bg": null
+  },
+  {
    "zaglavie": "Fed raises rates despite Trump’s calls for cuts",
    "vryzka": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBTVlVtSEJmVGNfWHN3RFpJTEFPTElMblJMSUVqZXV1R0JSUkd4VC1ST2tSNjJpY3lSWHFVYXhTZ2tkSkg3eW1ySkdpODlLemgtUWJSVzQ5TGdUUFJxNFJwcF9pNEthUkYyQ3BHVU83czRramtEb28tVU9La3Qyck0?oc=5",
    "izvor": "Crypto Briefing",
-   "chas": "2026-12-15T00:46:32Z",
+   "chas": "2026-12-15T00:49:37Z",
    "vazhnost": 3,
    "za": "лихви",
    "emisiya": "Google Fed",
@@ -243,19 +260,6 @@
    "bg": "Златото поевтинява на фона на очакванията за по-висока лихва от Фед, преди данните за цените на производител в САЩ (PPI)"
   },
   {
-   "zaglavie": "OceanaGold targets rare earth recovery from South Carolina mine water",
-   "vryzka": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPN0FvVmtLdkVaQWNsdXBkRHNLNVhGME9VVlpWN0VtaW9EOWRRbXdGT3VoeDVKaFJrMk9WZ2FBdHdRMGJOeDBxY1pCYmlsNGJEM21HdUZ1NVVlRkNtb0dkYm5taGtyMm41bWpkTUVqeThMTWw0QTBRcFV5elgwT2NlVzVscGJNeEF3VnN5SWh1d1ZQNUdNTkxrQw?oc=5",
-   "izvor": "Mining.com",
-   "chas": "2026-12-14T23:26:29Z",
-   "vazhnost": 1,
-   "za": "злато",
-   "emisiya": "Google злато",
-   "chas_ot_iztochnika": true,
-   "duma": null,
-   "zashto": null,
-   "bg": null
-  },
-  {
    "zaglavie": "Ron Johnson traces inflation to government spending after Fed's latest rate hike",
    "vryzka": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5XMnR4UVVoekJhdnlIckF3WE05RTJjbjZrWmhnYnp6c2sweGZxVmNrLWVXVFpxTDZSa1Y0eVBFc2xLU3hnT09ycVdBcUt4ZjlJQmVBMUZlSnl1cU0?oc=5",
    "izvor": "Fox Business",
@@ -279,19 +283,6 @@
    "chas_ot_iztochnika": true,
    "duma": "rates",
    "zashto": "Лихвите са прекият съперник на златото: то не носи доход и поевтинява, когато другаде плащат повече.",
-   "bg": null
-  },
-  {
-   "zaglavie": "Warren Buffett left 99% of his estate to charity, but that’s not the most surprising part",
-   "vryzka": "https://www.marketwatch.com/story/warren-buffett-left-99-of-his-estate-to-charity-but-thats-not-the-most-surprising-part-2a0eff6b?mod=mw_rss_topstories",
-   "izvor": "MarketWatch",
-   "chas": "2026-12-14T23:12:00Z",
-   "vazhnost": 1,
-   "za": "общо",
-   "emisiya": "MarketWatch",
-   "chas_ot_iztochnika": true,
-   "duma": null,
-   "zashto": null,
    "bg": null
   },
   {
@@ -392,7 +383,7 @@
    "chas": "2026-12-14T22:40:04Z",
    "vazhnost": 3,
    "za": "злато",
-   "emisiya": "Google злато",
+   "emisiya": "Google Fed",
    "chas_ot_iztochnika": true,
    "duma": "fed",
    "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
@@ -984,6 +975,19 @@
    "bg": null
   },
   {
+   "zaglavie": "OceanaGold targets rare earth recovery from South Carolina mine water",
+   "vryzka": "https://www.mining.com/oceanagold-targets-rare-earth-recovery-from-south-carolina-mine-water/",
+   "izvor": "Mining.com",
+   "chas": "2026-12-14T20:21:19Z",
+   "vazhnost": 2,
+   "za": "злато",
+   "emisiya": "Mining.com",
+   "chas_ot_iztochnika": true,
+   "duma": "gold",
+   "zashto": "Пряко за златото.",
+   "bg": null
+  },
+  {
    "zaglavie": "What the Fed's Half-Point Rate Cut Means for Real Estate Investors, According to Brandon Gilkey",
    "vryzka": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQOWQ0WGpTOVpWTXktNHpfZWxUUlRTcjV4RU9yUnpoX29JenFMamRFcEl5dUVGMEJvTVBKSnVqS2FaN1VFVWtKRElrLXdtNGlQclZpRFBjZW8xeERyVnNpTGR0WVMzMzAwdkJtc0JzOWtEbm1TNDhkTHJMQ1lwUGVDc3dfYlZjZ09sX0Zpb292Y3NWWGt3ZzZEd1piVWJWZ0pDYUpKM3hzYk5qT19wV2hYUnRPakk0VTcyVGU4UjhRTDhEQ0hDbTM1WXhLR2hqTWJKNThpWlZxcTNVQXZZMkREMUQxeUJ1OEwzOVNfMFZR?oc=5",
    "izvor": "finchannel",
@@ -1133,7 +1137,7 @@
    "chas": "2026-12-14T19:19:33Z",
    "vazhnost": 3,
    "za": "злато",
-   "emisiya": "Google злато",
+   "emisiya": "Google Fed",
    "chas_ot_iztochnika": true,
    "duma": "fed",
    "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
@@ -1913,7 +1917,7 @@
    "chas": "2026-12-14T15:55:24Z",
    "vazhnost": 3,
    "za": "злато",
-   "emisiya": "Google злато",
+   "emisiya": "Google Fed",
    "chas_ot_iztochnika": true,
    "duma": "fed",
    "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
@@ -2550,10 +2554,10 @@
    "chas": "2026-12-09T19:00:00Z",
    "vazhnost": 3,
    "za": "лихви",
-   "emisiya": "Fed политика",
+   "emisiya": "Fed всички",
    "chas_ot_iztochnika": true,
    "duma": "fomc",
-   "zashto": "Решение или изявление на Фед за паричната политика — най-силният лост върху златото.",
+   "zashto": "Съобщение на Фед — лихвите и парите в САЩ стигат до златото.",
    "bg": "Решението на Фед за лихвата (изявлението на FOMC)"
   },
   {
@@ -2563,10 +2567,10 @@
    "chas": "2026-12-09T19:00:00Z",
    "vazhnost": 3,
    "za": "лихви",
-   "emisiya": "Fed политика",
+   "emisiya": "Fed всички",
    "chas_ot_iztochnika": true,
    "duma": "fomc",
-   "zashto": "Решение или изявление на Фед за паричната политика — най-силният лост върху златото.",
+   "zashto": "Съобщение на Фед — лихвите и парите в САЩ стигат до златото.",
    "bg": "Прогнозите на Фед за икономиката и лихвата (FOMC)"
   },
   {
@@ -2628,10 +2632,10 @@
    "chas": "2026-11-24T19:00:00Z",
    "vazhnost": 3,
    "za": "лихви",
-   "emisiya": "Fed политика",
+   "emisiya": "Fed всички",
    "chas_ot_iztochnika": true,
    "duma": "rate",
-   "zashto": "Решение или изявление на Фед за паричната политика — най-силният лост върху златото.",
+   "zashto": "Съобщение на Фед — лихвите и парите в САЩ стигат до златото.",
    "bg": "Протокол на Фед за сконтовия процент (лихвата по заемите за банките)"
   }
  ],
