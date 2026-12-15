@@ -1,39 +1,56 @@
 {
- "kogato": "2026-12-15T20:21:23Z",
- "sekundi": 0.56,
+ "kogato": "2026-12-15T20:31:37Z",
+ "sekundi": 0.51,
  "broi": 200,
- "novi_tozi_pyt": 1,
+ "novi_tozi_pyt": 2,
  "iztochnici_ok": [
+  "MarketWatch",
   "Fed политика",
   "Fed всички",
-  "Fed речи",
-  "MarketWatch",
-  "Investing",
   "Yahoo долар",
   "Yahoo злато",
+  "Investing",
   "Mining.com",
+  "Fed речи",
   "CNBC",
   "FT пазари",
-  "Google злато",
-  "Google Fed"
+  "Google злато"
  ],
- "iztochnici_padnali": [],
+ "iztochnici_padnali": [
+  {
+   "ime": "Google Fed",
+   "greshka": "HTTPError: HTTP Error 429: Too Many Requests"
+  }
+ ],
  "belezhki": [
-  "новини · CNBC · 30 бр. за 0.29с",
-  "новини · FT пазари · 25 бр. за 0.36с",
-  "новини · Fed всички · 12 бр. за 0.08с",
-  "новини · Fed политика · 15 бр. за 0.07с",
-  "новини · Fed речи · 15 бр. за 0.11с",
-  "новини · Google Fed · 40 бр. за 0.42с",
-  "новини · Google злато · 40 бр. за 0.4с",
-  "новини · Investing · 10 бр. за 0.13с",
-  "новини · MarketWatch · 10 бр. за 0.11с",
-  "новини · Mining.com · 36 бр. за 0.21с",
-  "новини · Yahoo долар · 11 бр. за 0.15с",
-  "новини · Yahoo злато · 15 бр. за 0.15с",
+  "новини · CNBC · 30 бр. за 0.28с",
+  "новини · FT пазари · 25 бр. за 0.34с",
+  "новини · Fed всички · 12 бр. за 0.06с",
+  "новини · Fed политика · 15 бр. за 0.06с",
+  "новини · Fed речи · 15 бр. за 0.13с",
+  "новини · Google Fed · ПАДНА: HTTPError: HTTP Error 429: Too Many Requests",
+  "новини · Google злато · 40 бр. за 0.46с",
+  "новини · Investing · 10 бр. за 0.1с",
+  "новини · MarketWatch · 10 бр. за 0.03с",
+  "новини · Mining.com · 36 бр. за 0.12с",
+  "новини · Yahoo долар · 11 бр. за 0.09с",
+  "новини · Yahoo злато · 15 бр. за 0.09с",
   "новини · български ред: 107 от 200 · махнати по език: 1"
  ],
  "novini": [
+  {
+   "zaglavie": "Nasdaq-100 forms ‘death cross’ in worrying sign for tech stocks",
+   "vryzka": "https://www.marketwatch.com/story/nasdaq-100-forms-death-cross-in-worrying-sign-for-tech-stocks-7309ae68?mod=mw_rss_topstories",
+   "izvor": "MarketWatch",
+   "chas": "2026-12-15T20:23:00Z",
+   "vazhnost": 3,
+   "za": "общо",
+   "emisiya": "MarketWatch",
+   "chas_ot_iztochnika": true,
+   "duma": "tariff",
+   "zashto": "Митата вдигат цените и карат страните да търсят убежище — и двете стигат до златото.",
+   "bg": null
+  },
   {
    "zaglavie": "‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?",
    "vryzka": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
@@ -176,6 +193,19 @@
    "duma": null,
    "zashto": null,
    "bg": null
+  },
+  {
+   "zaglavie": "Gold rises on bargain hunting; inflation fears keep Fed hike bets alive",
+   "vryzka": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdjlDZGVwQXNYcTZPSVZkSldjRnhHclgtQ3FJOWJTTjdkUndZU1NDdUZ3SUxkUXNmUnREM0VlWjU5M1ctV3lRWDRtcldLMm5PSmVCVnhETTItZlFBTGx0b3ByYzU1WHRzZldCRlhva2tlMUZyRFh0QktjaWwtY0dSS1Jmdm9VclFnWE13Nm1uRDNaUnFh?oc=5",
+   "izvor": "Reuters",
+   "chas": "2026-12-15T19:19:22Z",
+   "vazhnost": 3,
+   "za": "злато",
+   "emisiya": "Google злато",
+   "chas_ot_iztochnika": true,
+   "duma": "inflation",
+   "zashto": "Инфлацията е основната причина да се държи злато — то пази стойност, когато парите я губят.",
+   "bg": "Златото поскъпва на фона на очакванията за по-висока лихва от Фед"
   },
   {
    "zaglavie": "Is Lingbao Gold Group (SEHK:3330) Getting Too Pricey On Earnings?",
@@ -1268,19 +1298,6 @@
    "duma": "rates",
    "zashto": "Лихвите са прекият съперник на златото: то не носи доход и поевтинява, когато другаде плащат повече.",
    "bg": "Анализ и прогноза за златото"
-  },
-  {
-   "zaglavie": "Gold pares gains as inflation fears keep Fed hike bets alive",
-   "vryzka": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdjlDZGVwQXNYcTZPSVZkSldjRnhHclgtQ3FJOWJTTjdkUndZU1NDdUZ3SUxkUXNmUnREM0VlWjU5M1ctV3lRWDRtcldLMm5PSmVCVnhETTItZlFBTGx0b3ByYzU1WHRzZldCRlhva2tlMUZyRFh0QktjaWwtY0dSS1Jmdm9VclFnWE13Nm1uRDNaUnFh?oc=5",
-   "izvor": "Reuters",
-   "chas": "2026-12-15T14:29:39Z",
-   "vazhnost": 3,
-   "za": "злато",
-   "emisiya": "Google злато",
-   "chas_ot_iztochnika": true,
-   "duma": "inflation",
-   "zashto": "Инфлацията е основната причина да се държи злато — то пази стойност, когато парите я губят.",
-   "bg": "Златото поевтинява на фона на очакванията за по-висока лихва от Фед"
   },
   {
    "zaglavie": "UK regulator ditches £9.1bn car finance compensation scheme",
@@ -2509,19 +2526,6 @@
    "vryzka": "https://finance.yahoo.com/markets/commodities/articles/goldmining-completes-6-089-metre-113000164.html?.tsrc=rss",
    "izvor": "Yahoo Finance",
    "chas": "2026-12-15T11:30:00Z",
-   "vazhnost": 2,
-   "za": "злато",
-   "emisiya": "Yahoo злато",
-   "chas_ot_iztochnika": true,
-   "duma": "gold",
-   "zashto": "Пряко за златото.",
-   "bg": null
-  },
-  {
-   "zaglavie": "Altamira Gold Makes New Discovery at Novo Sonho Target, Cajueiro Gold District, Brazil",
-   "vryzka": "https://finance.yahoo.com/markets/commodities/articles/altamira-gold-makes-discovery-novo-112900689.html?.tsrc=rss",
-   "izvor": "Yahoo Finance",
-   "chas": "2026-12-15T11:29:00Z",
    "vazhnost": 2,
    "za": "злато",
    "emisiya": "Yahoo злато",
