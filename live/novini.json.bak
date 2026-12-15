@@ -1,39 +1,69 @@
 {
- "kogato": "2026-12-15T12:04:21Z",
- "sekundi": 0.54,
+ "kogato": "2026-12-15T12:15:03Z",
+ "sekundi": 0.61,
  "broi": 200,
  "novi_tozi_pyt": 7,
  "iztochnici_ok": [
-  "Fed политика",
-  "MarketWatch",
-  "Yahoo долар",
-  "Yahoo злато",
-  "Investing",
   "Fed всички",
   "Fed речи",
+  "MarketWatch",
+  "Fed политика",
+  "Investing",
   "Mining.com",
   "CNBC",
+  "Yahoo долар",
+  "Yahoo злато",
   "FT пазари",
-  "Google злато",
-  "Google Fed"
+  "Google злато"
  ],
- "iztochnici_padnali": [],
+ "iztochnici_padnali": [
+  {
+   "ime": "Google Fed",
+   "greshka": "HTTPError: HTTP Error 429: Too Many Requests"
+  }
+ ],
  "belezhki": [
-  "новини · CNBC · 30 бр. за 0.2с",
-  "новини · FT пазари · 25 бр. за 0.27с",
-  "новини · Fed всички · 12 бр. за 0.13с",
-  "новини · Fed политика · 15 бр. за 0.05с",
-  "новини · Fed речи · 15 бр. за 0.15с",
-  "новини · Google Fed · 40 бр. за 0.45с",
-  "новини · Google злато · 40 бр. за 0.41с",
-  "новини · Investing · 10 бр. за 0.11с",
-  "новини · MarketWatch · 10 бр. за 0.05с",
-  "новини · Mining.com · 36 бр. за 0.16с",
-  "новини · Yahoo долар · 11 бр. за 0.08с",
-  "новини · Yahoo злато · 15 бр. за 0.09с",
-  "новини · български ред: 98 от 200 · махнати по език: 0"
+  "новини · CNBC · 30 бр. за 0.19с",
+  "новини · FT пазари · 25 бр. за 0.31с",
+  "новини · Fed всички · 12 бр. за 0.05с",
+  "новини · Fed политика · 15 бр. за 0.08с",
+  "новини · Fed речи · 15 бр. за 0.04с",
+  "новини · Google Fed · ПАДНА: HTTPError: HTTP Error 429: Too Many Requests",
+  "новини · Google злато · 40 бр. за 0.45с",
+  "новини · Investing · 10 бр. за 0.1с",
+  "новини · MarketWatch · 10 бр. за 0.06с",
+  "новини · Mining.com · 36 бр. за 0.15с",
+  "новини · Yahoo долар · 11 бр. за 0.25с",
+  "новини · Yahoo злато · 19 бр. за 0.25с",
+  "новини · български ред: 99 от 200 · махнати по език: 0"
  ],
  "novini": [
+  {
+   "zaglavie": "Australia Sells Nearly Half Its Gold Reserves In Strategic Shift",
+   "vryzka": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPM3hYQVg3eHFJaHoxcGdpWTg5X2lIZHlzY1lyZlVueG9OMGhSSHIzZXRFQWQtcnp6eV84MFN0ZmM4cnhGMU1kU0haRHRGRUtBNnZWMTlHejJmZXlEYlp3N01wTk1YS0ktbi1CQ3lMX0RDekF4SEk1eGN2VFotWlZqXzJvR3M2ZHlNaTZBdGVMWkNGanh3c20tcVNhMXVOMmhIenNzZWlkdURCanhCaGhXaXZTUUtlMU9DbGNfY3pIM1h1ckpDSndScw?oc=5",
+   "izvor": "Forbes Middle East",
+   "chas": "2026-12-15T12:06:26Z",
+   "vazhnost": 2,
+   "za": "злато",
+   "emisiya": "Google злато",
+   "chas_ot_iztochnika": true,
+   "duma": "gold",
+   "zashto": "Пряко за златото.",
+   "bg": null
+  },
+  {
+   "zaglavie": "Nuvau Builds on Thundermine Success as It Expands the Search for Gold at Matagami in 2027",
+   "vryzka": "https://finance.yahoo.com/markets/commodities/articles/nuvau-builds-thundermine-success-expands-120600926.html?.tsrc=rss",
+   "izvor": "Yahoo Finance",
+   "chas": "2026-12-15T12:06:00Z",
+   "vazhnost": 2,
+   "za": "злато",
+   "emisiya": "Yahoo злато",
+   "chas_ot_iztochnika": true,
+   "duma": "gold",
+   "zashto": "Пряко за златото.",
+   "bg": null
+  },
   {
    "zaglavie": "Pfizer spent $80 billion to find its next blockbuster. Its outlook for 2027 shows why.",
    "vryzka": "https://www.marketwatch.com/story/pfizer-spent-80-billion-to-find-its-next-blockbuster-its-outlook-for-2027-shows-why-8451bb71?mod=mw_rss_topstories",
@@ -48,17 +78,17 @@
    "bg": null
   },
   {
-   "zaglavie": "Australia Sells Nearly Half Its Gold Reserves In Strategic Shift",
-   "vryzka": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPRGRNc25iSFBlN1VXUnUzZ3RVWENEOW13dVBBYk81MVRoeGQzTi01d3M5Y01aLUV0aWZJVC1KV2hwbGFpdENSZDhzUzFYOGotMlY1MUVFeWV3eEkxd3dGalA2LXhhZVlVZkI3VDZmdEVjcmhPblcyYTlBTGdkcXR2a1pZU3F4dDVla3BUMEV1MlMwdVdiZWpLMjdRaHhHNDA4eXRKS1RHNVhUcFFSd2dEUEVRLTdkdTl3TTJ6YWJuU1habnBLQlMyekE5UzNfdw?oc=5",
-   "izvor": "Forbes Middle East",
-   "chas": "2026-12-15T12:01:35Z",
+   "zaglavie": "North Valley Resources Reports High-Grade Copper Assays of up to 5.12% Cu at Comstock Copper-Gold Project, Southern British Columbia",
+   "vryzka": "https://finance.yahoo.com/markets/commodities/articles/north-valley-resources-reports-high-120100936.html?.tsrc=rss",
+   "izvor": "Yahoo Finance",
+   "chas": "2026-12-15T12:01:00Z",
    "vazhnost": 2,
    "za": "злато",
-   "emisiya": "Google злато",
+   "emisiya": "Yahoo злато",
    "chas_ot_iztochnika": true,
    "duma": "gold",
    "zashto": "Пряко за златото.",
-   "bg": null
+   "bg": "Новина от минния бранш (злато)"
   },
   {
    "zaglavie": "Bowman, Introductory Remarks",
@@ -98,6 +128,71 @@
    "duma": "gold",
    "zashto": "Пряко за златото.",
    "bg": "Новина от минния бранш (злато)"
+  },
+  {
+   "zaglavie": "Tiger Gold Completes 2026 Drilling at Ceibal and Advances to Maiden Resource and New PEA",
+   "vryzka": "https://finance.yahoo.com/markets/commodities/articles/tiger-gold-completes-2026-drilling-120000375.html?.tsrc=rss",
+   "izvor": "Yahoo Finance",
+   "chas": "2026-12-15T12:00:00Z",
+   "vazhnost": 2,
+   "za": "злато",
+   "emisiya": "Yahoo злато",
+   "chas_ot_iztochnika": true,
+   "duma": "gold",
+   "zashto": "Пряко за златото.",
+   "bg": "Новина от минния бранш (злато)"
+  },
+  {
+   "zaglavie": "Pirate Gold Expands Moby Dick Copper-Gold Discovery, Intersects Longest Mineralized Envelope to Date",
+   "vryzka": "https://finance.yahoo.com/markets/commodities/articles/pirate-gold-expands-moby-dick-120000675.html?.tsrc=rss",
+   "izvor": "Yahoo Finance",
+   "chas": "2026-12-15T12:00:00Z",
+   "vazhnost": 2,
+   "za": "злато",
+   "emisiya": "Yahoo злато",
+   "chas_ot_iztochnika": true,
+   "duma": "gold",
+   "zashto": "Пряко за златото.",
+   "bg": "Минна компания съобщава резултати от сондажи за злато"
+  },
+  {
+   "zaglavie": "Ivanhoe Electric Confirms Discovery of Breccia and Carbonate-Hosted Copper-Gold-Silver Mineralization at Its Gleeson Project in Southeastern Arizona",
+   "vryzka": "https://finance.yahoo.com/markets/commodities/articles/ivanhoe-electric-confirms-discovery-breccia-120000548.html?.tsrc=rss",
+   "izvor": "Yahoo Finance",
+   "chas": "2026-12-15T12:00:00Z",
+   "vazhnost": 2,
+   "za": "злато",
+   "emisiya": "Yahoo злато",
+   "chas_ot_iztochnika": true,
+   "duma": "gold",
+   "zashto": "Пряко за златото.",
+   "bg": "Новина от минния бранш (злато)"
+  },
+  {
+   "zaglavie": "King Copper Discovery Appoints John Lewins as Chairman and Director",
+   "vryzka": "https://finance.yahoo.com/markets/stocks/articles/king-copper-discovery-appoints-john-120000025.html?.tsrc=rss",
+   "izvor": "Yahoo Finance",
+   "chas": "2026-12-15T12:00:00Z",
+   "vazhnost": 1,
+   "za": "злато",
+   "emisiya": "Yahoo злато",
+   "chas_ot_iztochnika": true,
+   "duma": null,
+   "zashto": null,
+   "bg": null
+  },
+  {
+   "zaglavie": "TruSilver Appoints Robert Jenkins to Its Board; Matt Rees Returns as Vice President of Exploration",
+   "vryzka": "https://finance.yahoo.com/markets/stocks/articles/trusilver-appoints-robert-jenkins-board-120000759.html?.tsrc=rss",
+   "izvor": "Yahoo Finance",
+   "chas": "2026-12-15T12:00:00Z",
+   "vazhnost": 1,
+   "za": "злато",
+   "emisiya": "Yahoo злато",
+   "chas_ot_iztochnika": true,
+   "duma": null,
+   "zashto": null,
+   "bg": null
   },
   {
    "zaglavie": "Despite the stock-market selloff, fund managers are still bullish. And that’s why Bank of America is still bearish.",
@@ -800,19 +895,6 @@
    "duma": "gold",
    "zashto": "Пряко за златото.",
    "bg": null
-  },
-  {
-   "zaglavie": "Gold Price Analysis Today | Forex Gold Analysis | XAU/USD Analysis - December 15, 2026",
-   "vryzka": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQLTZEeEttM0FWUTFRQ191TFIxTDB4WU9QdS1xR2MzQXM3NHdIQTU2OE90Mk1ud0dpMDJxa1U0MXFZRWdrUXdVLUhfX3AyRndpalFudjlNMlZNRGE1dzFnS3h5NHRfV1dmX0dWMTRBeUlseWZtSkVQZzdUcFdMckRXMUZTVVRoTzRSNkI0VEZrUTJhZ1U?oc=5",
-   "izvor": "Mitrade",
-   "chas": "2026-12-15T08:20:17Z",
-   "vazhnost": 2,
-   "za": "злато",
-   "emisiya": "Google злато",
-   "chas_ot_iztochnika": true,
-   "duma": "gold",
-   "zashto": "Пряко за златото.",
-   "bg": "Анализ и прогноза за златото"
   },
   {
    "zaglavie": "Australia’s central bank sells nearly half its gold for A$7.2 billion",
@@ -1920,6 +2002,19 @@
    "bg": "Златото и движението на долара"
   },
   {
+   "zaglavie": "Gold Price Analysis Today | Forex Gold Analysis | XAU/USD Analysis - December 15, 2026",
+   "vryzka": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQLTZEeEttM0FWUTFRQ191TFIxTDB4WU9QdS1xR2MzQXM3NHdIQTU2OE90Mk1ud0dpMDJxa1U0MXFZRWdrUXdVLUhfX3AyRndpalFudjlNMlZNRGE1dzFnS3h5NHRfV1dmX0dWMTRBeUlseWZtSkVQZzdUcFdMckRXMUZTVVRoTzRSNkI0VEZrUTJhZ1U?oc=5",
+   "izvor": "Mitrade",
+   "chas": "2026-12-15T02:16:30Z",
+   "vazhnost": 2,
+   "za": "злато",
+   "emisiya": "Google злато",
+   "chas_ot_iztochnika": true,
+   "duma": "gold",
+   "zashto": "Пряко за златото.",
+   "bg": "Анализ и прогноза за златото"
+  },
+  {
    "zaglavie": "My late mother promised me her jewelry 10 years ago. Now my sister wants proof it’s mine. What can I do?",
    "vryzka": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
    "izvor": "MarketWatch",
@@ -2427,97 +2522,6 @@
    "bg": "Златото, решенията на Фед за лихвата и движението на долара"
   },
   {
-   "zaglavie": "Ray Dalio Says Heavily Indebted Governments Will ‘Almost Always Devalue’ Rather Than Default When Debt Becomes Unsustainable",
-   "vryzka": "https://finance.yahoo.com/economy/policy/articles/ray-dalio-says-heavily-indebted-223004279.html?.tsrc=rss",
-   "izvor": "Yahoo Finance",
-   "chas": "2026-12-14T22:30:04Z",
-   "vazhnost": 1,
-   "za": "долар",
-   "emisiya": "Yahoo злато",
-   "chas_ot_iztochnika": true,
-   "duma": null,
-   "zashto": null,
-   "bg": null
-  },
-  {
-   "zaglavie": "Silvercorp Metals Provides Update on Kyrgyz Republic Operations",
-   "vryzka": "https://finance.yahoo.com/markets/commodities/articles/silvercorp-metals-provides-kyrgyz-republic-222342920.html?.tsrc=rss",
-   "izvor": "Yahoo Finance",
-   "chas": "2026-12-14T22:23:42Z",
-   "vazhnost": 1,
-   "za": "злато",
-   "emisiya": "Yahoo злато",
-   "chas_ot_iztochnika": true,
-   "duma": null,
-   "zashto": null,
-   "bg": null
-  },
-  {
-   "zaglavie": "Fed rate hikes in 2027 will be data-dependent: Ex-Fed vice chairman",
-   "vryzka": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5CQ0szUHh4ZzhwaXF4U2k1eDBSb1d4LXRUMmR3RTZRZldVNVRJN2NJbTVJVjRSeTlIMlV2LVJRNWRpdVhrY1c1MWxTVFB6TGVyZjJadjR4LWMtSjQ?oc=5",
-   "izvor": "Fox Business",
-   "chas": "2026-12-14T22:18:46Z",
-   "vazhnost": 3,
-   "za": "лихви",
-   "emisiya": "Google Fed",
-   "chas_ot_iztochnika": true,
-   "duma": "fed",
-   "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
-   "bg": "За вдигане на лихвата от Фед"
-  },
-  {
-   "zaglavie": "Stock Market Today, Dec. 14: S&P 500 Sinks 1% as Oracle Earnings Raise the Stakes for Micron and the AI Trade",
-   "vryzka": "https://www.fool.com/coverage/stock-market-today/2026/12/14/stock-market-today-dec-14-s-and-p-500-sinks-1-as-oracle-earnings-raise-the-stakes-for-micron-and-the-ai-trade/?.tsrc=rss",
-   "izvor": "Yahoo Finance",
-   "chas": "2026-12-14T22:14:23Z",
-   "vazhnost": 1,
-   "za": "злато",
-   "emisiya": "Yahoo злато",
-   "chas_ot_iztochnika": true,
-   "duma": null,
-   "zashto": null,
-   "bg": "Американските акции падат"
-  },
-  {
-   "zaglavie": "A new Social Security proposal would raise taxes — but also benefits for the ‘most vulnerable’",
-   "vryzka": "https://www.marketwatch.com/story/a-new-social-security-proposal-would-raise-taxes-but-also-benefits-for-the-most-vulnerable-ce97e2b9?mod=mw_rss_topstories",
-   "izvor": "MarketWatch",
-   "chas": "2026-12-14T22:12:00Z",
-   "vazhnost": 1,
-   "za": "общо",
-   "emisiya": "MarketWatch",
-   "chas_ot_iztochnika": true,
-   "duma": null,
-   "zashto": null,
-   "bg": null
-  },
-  {
-   "zaglavie": "US Dollar Index Hits 21-Month High as January Fed Rate Hike Odds Surge Above 80%",
-   "vryzka": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWVdiWDBnSEkxVXQyS2xnOHdXeXBTeUdxLXJGN2ZZakhPWEphOEdvYVpfR3JMVDgzdnJFY1hDUXlLVDBYMjVMRHRUODdFa3MyOXpIODFVeC12UkoxWUhORTgxdmM3TWxXdGhjRERsOVJiMU5TMVh1ZUN5TWZ5YTZ2RjVaTllIOW9FQTUwR3NtcTdoR3g3SnFPZXRyendOR0hwT2lod1NYdVlLODg?oc=5",
-   "izvor": "Coinpaper",
-   "chas": "2026-12-14T22:06:11Z",
-   "vazhnost": 3,
-   "za": "долар",
-   "emisiya": "Google Fed",
-   "chas_ot_iztochnika": true,
-   "duma": "fed",
-   "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
-   "bg": "Доларът е на най-високото си ниво от месеци на фона на очакванията за по-висока лихва от Фед"
-  },
-  {
-   "zaglavie": "Santacruz lifts Bolivian reserve tonnage by 65%",
-   "vryzka": "https://www.mining.com/santacruz-lifts-bolivian-reserve-tonnage-by-65/",
-   "izvor": "Mining.com",
-   "chas": "2026-12-14T22:05:00Z",
-   "vazhnost": 1,
-   "za": "злато",
-   "emisiya": "Mining.com",
-   "chas_ot_iztochnika": true,
-   "duma": null,
-   "zashto": null,
-   "bg": null
-  },
-  {
    "zaglavie": "Cook, Continuous Improvement in Financial Stability Analysis",
    "vryzka": "https://www.federalreserve.gov/newsevents/speech/cook20261211a.htm",
    "izvor": "Fed",
@@ -2550,10 +2554,10 @@
    "chas": "2026-12-09T19:00:00Z",
    "vazhnost": 3,
    "za": "лихви",
-   "emisiya": "Fed политика",
+   "emisiya": "Fed всички",
    "chas_ot_iztochnika": true,
    "duma": "fomc",
-   "zashto": "Решение или изявление на Фед за паричната политика — най-силният лост върху златото.",
+   "zashto": "Съобщение на Фед — лихвите и парите в САЩ стигат до златото.",
    "bg": "Решението на Фед за лихвата (изявлението на FOMC)"
   },
   {
@@ -2563,10 +2567,10 @@
    "chas": "2026-12-09T19:00:00Z",
    "vazhnost": 3,
    "za": "лихви",
-   "emisiya": "Fed политика",
+   "emisiya": "Fed всички",
    "chas_ot_iztochnika": true,
    "duma": "fomc",
-   "zashto": "Решение или изявление на Фед за паричната политика — най-силният лост върху златото.",
+   "zashto": "Съобщение на Фед — лихвите и парите в САЩ стигат до златото.",
    "bg": "Прогнозите на Фед за икономиката и лихвата (FOMC)"
   },
   {
@@ -2628,13 +2632,13 @@
    "chas": "2026-11-24T19:00:00Z",
    "vazhnost": 3,
    "za": "лихви",
-   "emisiya": "Fed политика",
+   "emisiya": "Fed всички",
    "chas_ot_iztochnika": true,
    "duma": "rate",
-   "zashto": "Решение или изявление на Фед за паричната политика — най-силният лост върху златото.",
+   "zashto": "Съобщение на Фед — лихвите и парите в САЩ стигат до златото.",
    "bg": "Протокол на Фед за сконтовия процент (лихвата по заемите за банките)"
   }
  ],
- "s_bg_red": 98,
+ "s_bg_red": 99,
  "mahnati_ezik": 0
 }
