@@ -1,39 +1,56 @@
 {
- "kogato": "2026-12-16T14:08:42Z",
- "sekundi": 0.56,
+ "kogato": "2026-12-16T14:19:06Z",
+ "sekundi": 0.4,
  "broi": 200,
- "novi_tozi_pyt": 5,
+ "novi_tozi_pyt": 3,
  "iztochnici_ok": [
-  "Fed всички",
+  "Google злато",
   "Fed речи",
-  "MarketWatch",
-  "Investing",
+  "Fed всички",
   "Fed политика",
-  "Yahoo злато",
+  "Investing",
+  "MarketWatch",
   "Yahoo долар",
+  "Yahoo злато",
   "Mining.com",
-  "FT пазари",
   "CNBC",
-  "Google Fed",
-  "Google злато"
+  "FT пазари"
  ],
- "iztochnici_padnali": [],
+ "iztochnici_padnali": [
+  {
+   "ime": "Google Fed",
+   "greshka": "HTTPError: HTTP Error 429: Too Many Requests"
+  }
+ ],
  "belezhki": [
-  "новини · CNBC · 30 бр. за 0.25с",
-  "новини · FT пазари · 25 бр. за 0.23с",
-  "новини · Fed всички · 12 бр. за 0.05с",
-  "новини · Fed политика · 15 бр. за 0.13с",
-  "новини · Fed речи · 15 бр. за 0.05с",
-  "новини · Google Fed · 40 бр. за 0.43с",
-  "новини · Google злато · 40 бр. за 0.48с",
-  "новини · Investing · 10 бр. за 0.11с",
-  "новини · MarketWatch · 10 бр. за 0.05с",
-  "новини · Mining.com · 36 бр. за 0.23с",
-  "новини · Yahoo долар · 13 бр. за 0.2с",
-  "новини · Yahoo злато · 18 бр. за 0.14с",
-  "новини · български ред: 105 от 200 · махнати по език: 0"
+  "новини · CNBC · 30 бр. за 0.29с",
+  "новини · FT пазари · 25 бр. за 0.31с",
+  "новини · Fed всички · 12 бр. за 0.07с",
+  "новини · Fed политика · 15 бр. за 0.07с",
+  "новини · Fed речи · 15 бр. за 0.06с",
+  "новини · Google Fed · ПАДНА: HTTPError: HTTP Error 429: Too Many Requests",
+  "новини · Google злато · 40 бр. за 0.03с",
+  "новини · Investing · 10 бр. за 0.08с",
+  "новини · MarketWatch · 10 бр. за 0.1с",
+  "новини · Mining.com · 36 бр. за 0.2с",
+  "новини · Yahoo долар · 13 бр. за 0.12с",
+  "новини · Yahoo злато · 18 бр. за 0.12с",
+  "новини · български ред: 104 от 200 · махнати по език: 0"
  ],
  "novini": [
+  {
+   "zaglavie": "‘We’ll never run out of money’: My husband and I are retired with $3 million. Why do I feel guilty about our good fortune?",
+   "vryzka": "https://www.marketwatch.com/story/well-never-run-out-of-money-my-husband-and-i-are-retired-with-3-million-why-do-i-feel-guilty-about-our-success-80faf790?mod=mw_rss_topstories",
+   "izvor": "MarketWatch",
+   "chas": "2026-12-16T14:16:00Z",
+   "vazhnost": 1,
+   "za": "общо",
+   "emisiya": "MarketWatch",
+   "chas_ot_iztochnika": true,
+   "duma": null,
+   "zashto": null,
+   "bg": null
+  },
   {
    "zaglavie": "Fed may need to raise rates beyond its dot-plot projections: Aperture Investors' Kraus",
    "vryzka": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQN0lQNjg2RUozMkRxRmxVTm13TUwtamtFTTVnQTBoODB6cENLMmxQb2M5VGEwaFVjZElZTTdBZW1QZkljUnJvWUs5X25ySC0xTDd2TGZYQ2MxYzhmZEsxZTNNNFI3Ty1HZVc2dEJOaXlyaE16dXdXTG5VZlk1QW91N0hrVE5jVWZybjJwa3VDLTMyVF9nVjMyQzZqZ0c0TURaNVdqZEU5SnkyT2U5RC11d3RlOXFmWWRxdHhEUzFxUnI4LXVoakE?oc=5",
@@ -123,6 +140,19 @@
    "chas_ot_iztochnika": true,
    "duma": "gold",
    "zashto": "Пряко за златото.",
+   "bg": "Данни за продажбите на дребно"
+  },
+  {
+   "zaglavie": "Plunging gas prices give shoppers a boost. Retail sales rose sharply and pointed to a strong economy.",
+   "vryzka": "https://www.marketwatch.com/story/plunging-gas-prices-give-shoppers-a-boost-retail-sales-rose-sharply-in-november-ac52c185?mod=mw_rss_topstories",
+   "izvor": "MarketWatch",
+   "chas": "2026-12-16T13:46:00Z",
+   "vazhnost": 1,
+   "za": "общо",
+   "emisiya": "MarketWatch",
+   "chas_ot_iztochnika": true,
+   "duma": null,
+   "zashto": null,
    "bg": "Данни за продажбите на дребно"
   },
   {
@@ -386,19 +416,6 @@
    "bg": null
   },
   {
-   "zaglavie": "Cadillac Mines Defines Significant Zone of Footwall Mineralization “The South Footwall Zone” at Kerr-Addison, Intersecting 1.28 Grams Per Tonne Gold Over 34.4 Metres",
-   "vryzka": "https://finance.yahoo.com/markets/commodities/articles/cadillac-mines-defines-significant-zone-130000028.html?.tsrc=rss",
-   "izvor": "Yahoo Finance",
-   "chas": "2026-12-16T13:00:00Z",
-   "vazhnost": 2,
-   "za": "злато",
-   "emisiya": "Yahoo злато",
-   "chas_ot_iztochnika": true,
-   "duma": "gold",
-   "zashto": "Пряко за златото.",
-   "bg": "Минна компания съобщава резултати от сондажи за злато"
-  },
-  {
    "zaglavie": "VIZSLA COPPER REPORTS ON 2026 WITH LARGEST EXPLORATION PROGRAM TO DATE AND EXPANSION OF ALASKA PORTFOLIO",
    "vryzka": "https://finance.yahoo.com/markets/commodities/articles/vizsla-copper-reports-2026-largest-130000508.html?.tsrc=rss",
    "izvor": "Yahoo Finance",
@@ -410,6 +427,19 @@
    "duma": null,
    "zashto": null,
    "bg": null
+  },
+  {
+   "zaglavie": "Cadillac Mines Defines Significant Zone of Footwall Mineralization “The South Footwall Zone” at Kerr-Addison, Intersecting 1.28 Grams Per Tonne Gold Over 34.4 Metres",
+   "vryzka": "https://finance.yahoo.com/markets/commodities/articles/cadillac-mines-defines-significant-zone-130000028.html?.tsrc=rss",
+   "izvor": "Yahoo Finance",
+   "chas": "2026-12-16T13:00:00Z",
+   "vazhnost": 2,
+   "za": "злато",
+   "emisiya": "Yahoo злато",
+   "chas_ot_iztochnika": true,
+   "duma": "gold",
+   "zashto": "Пряко за златото.",
+   "bg": "Минна компания съобщава резултати от сондажи за злато"
   },
   {
    "zaglavie": "Freegold Intersects 6.43 g/t Au over 17 m and 14.58 g/t Au over 18.3 m at Golden Summit, Alaska",
@@ -483,7 +513,7 @@
    "chas": "2026-12-16T12:52:09Z",
    "vazhnost": 2,
    "za": "злато",
-   "emisiya": "Yahoo злато",
+   "emisiya": "Yahoo долар",
    "chas_ot_iztochnika": true,
    "duma": "gold",
    "zashto": "Пряко за златото.",
@@ -634,12 +664,12 @@
   },
   {
    "zaglavie": "Gold price today, Wednesday, December 16, 2026: Will gold prices have their worst year since 2013?",
-   "vryzka": "https://finance.yahoo.com/personal-finance/investing/article/gold-price-today-wednesday-december-16-2026-will-gold-prices-have-their-worst-year-since-2013-122231793.html?.tsrc=rss",
+   "vryzka": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQcjFZSnZ0cTBYTDl2aGVmbjJZNHpJVDd6SkdPYlBhODFxdnc2c1pyOThWMnMzWjNGWEIzNHkxV0VrR1VLVXJ4T1IzcFBnX25PNTRTTkpMM3dzVzZBaUF2Y3V3TmZ6T0d0QmtKRXJvcWUxcGlhXzdjd210X3F4Qkxkd2NYYjl5bGVyNUJPbmxuRU90MDAxbTlmNXprZjdJUkhTWEZ0NGtNS1JZLVh0LTF2RzhhSVYtSDE4OU9kUmFSYjV1cXVfMG15UjF2RllwRzlzVVFGekJBbk1OdEZ3QzlUUzBnQndDZmZrZENtYjZjX3dpNDZRNjZGeUdoN2VvZw?oc=5",
    "izvor": "Yahoo Finance",
    "chas": "2026-12-16T12:22:31Z",
    "vazhnost": 2,
    "za": "злато",
-   "emisiya": "Yahoo долар",
+   "emisiya": "Google злато",
    "chas_ot_iztochnika": true,
    "duma": "gold",
    "zashto": "Пряко за златото.",
@@ -1133,7 +1163,7 @@
    "chas": "2026-12-16T10:23:13Z",
    "vazhnost": 3,
    "za": "злато",
-   "emisiya": "Google Fed",
+   "emisiya": "Google злато",
    "chas_ot_iztochnika": true,
    "duma": "inflation",
    "zashto": "Инфлацията е основната причина да се държи злато — то пази стойност, когато парите я губят.",
@@ -2115,6 +2145,19 @@
    "bg": "Златото поскъпва"
   },
   {
+   "zaglavie": "Dollar holds gains after flat U.S. retail sales; sterling slips on soft UK CPI",
+   "vryzka": "https://finance.yahoo.com/markets/currencies/articles/asia-fx-weakens-dollar-holds-054245175.html?.tsrc=rss",
+   "izvor": "Yahoo Finance",
+   "chas": "2026-12-16T05:42:45Z",
+   "vazhnost": 3,
+   "za": "долар",
+   "emisiya": "Yahoo долар",
+   "chas_ot_iztochnika": true,
+   "duma": "cpi",
+   "zashto": "ЦПИ е измерването на инфлацията. Изненада в него мести златото в същия ден.",
+   "bg": "Доларът и данните за продажбите на дребно"
+  },
+  {
    "zaglavie": "Dollar holds 21-month peak on Fed hike bets; Sterling slips on soft UK CPI",
    "vryzka": "https://finance.yahoo.com/markets/currencies/articles/asia-fx-weakens-dollar-holds-054245175.html?.tsrc=rss",
    "izvor": "Yahoo Finance",
@@ -2492,45 +2535,6 @@
    "bg": null
   },
   {
-   "zaglavie": "Gold Price Analysis Today | Forex Gold Analysis | XAU/USD Analysis - December 16, 2026",
-   "vryzka": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWFpuTWRNV3VneThfTnAwWmphX1I1WWktNlhEa0ttU1pNMDY2Q1hrcC1wVlczcTl0XzJwbUhlWklEQVV3ZE5oTnQ5bURVY3BERVRZWGM4TFZYVThvQXpERDlZNkE4OXNyS1lhT0J0UTRfcTJmQm43QS1RWWJoeTJ3dXlUZ3pCZkxUZTVMVXlB?oc=5",
-   "izvor": "Mitrade",
-   "chas": "2026-12-16T03:40:24Z",
-   "vazhnost": 2,
-   "za": "злато",
-   "emisiya": "Google злато",
-   "chas_ot_iztochnika": true,
-   "duma": "gold",
-   "zashto": "Пряко за златото.",
-   "bg": "Анализ и прогноза за златото"
-  },
-  {
-   "zaglavie": "Gold Rate Today in Ahmedabad (16 Dec 2026)",
-   "vryzka": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5jODVLLTlNWGVRVmdra1hlN1lLRE1YM2dTYnVvY3MzLUc0UzJ6UVg0RHZjWnhNZHMyclBQQ01FWE5UN0NYbkVsVTJ3UUdiYktZcDNPSXh4SjlZRDdNcWNKSXBpLUpYSXJLSVlvc1JvRHpmUGs?oc=5",
-   "izvor": "Kotak Neo",
-   "chas": "2026-12-16T03:34:59Z",
-   "vazhnost": 3,
-   "za": "злато",
-   "emisiya": "Google злато",
-   "chas_ot_iztochnika": true,
-   "duma": "rate",
-   "zashto": "Лихвите са прекият съперник на златото: то не носи доход и поевтинява, когато другаде плащат повече.",
-   "bg": "Цената на златото днес"
-  },
-  {
-   "zaglavie": "Gold Price Today | Price of Gold Per Ounce | 24 Hour Spot Chart",
-   "vryzka": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBnU2dTNUduLWh4WmxVQy1ndS1jN01abVlCeTNTMnFMbFdmS1d6TnFCekxTZVlXNGtKdnNRN3plT00yZm5LQmh6Rg?oc=5",
-   "izvor": "Kitco",
-   "chas": "2026-12-16T03:34:13Z",
-   "vazhnost": 2,
-   "za": "злато",
-   "emisiya": "Google злато",
-   "chas_ot_iztochnika": true,
-   "duma": "gold",
-   "zashto": "Пряко за златото.",
-   "bg": "Цената на златото днес"
-  },
-  {
    "zaglavie": "Bowman, Introductory Remarks",
    "vryzka": "https://www.federalreserve.gov/newsevents/speech/bowman20261215a.htm",
    "izvor": "Fed",
@@ -2635,6 +2639,6 @@
    "bg": "Съобщение на Фед — централната банка на САЩ"
   }
  ],
- "s_bg_red": 105,
+ "s_bg_red": 104,
  "mahnati_ezik": 0
 }
