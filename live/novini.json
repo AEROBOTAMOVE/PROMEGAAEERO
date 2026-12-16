@@ -1,37 +1,44 @@
 {
- "kogato": "2026-12-16T00:44:54Z",
- "sekundi": 0.58,
+ "kogato": "2026-12-16T00:55:07Z",
+ "sekundi": 9.18,
  "broi": 200,
- "novi_tozi_pyt": 3,
+ "novi_tozi_pyt": 0,
  "iztochnici_ok": [
-  "Fed речи",
-  "Google злато",
+  "MarketWatch",
   "Fed политика",
+  "Fed речи",
   "Fed всички",
   "Investing",
-  "MarketWatch",
   "Yahoo злато",
   "Yahoo долар",
   "CNBC",
   "Mining.com",
-  "Google Fed",
   "FT пазари"
  ],
- "iztochnici_padnali": [],
+ "iztochnici_padnali": [
+  {
+   "ime": "Google Fed",
+   "greshka": "HTTPError: HTTP Error 503: Service Unavailable"
+  },
+  {
+   "ime": "Google злато",
+   "greshka": "HTTPError: HTTP Error 503: Service Unavailable"
+  }
+ ],
  "belezhki": [
-  "новини · CNBC · 30 бр. за 0.2с",
-  "новини · FT пазари · 25 бр. за 0.52с",
-  "новини · Fed всички · 12 бр. за 0.09с",
-  "новини · Fed политика · 15 бр. за 0.06с",
-  "новини · Fed речи · 15 бр. за 0.05с",
-  "новини · Google Fed · 40 бр. за 0.43с",
-  "новини · Google злато · 40 бр. за 0.05с",
+  "новини · CNBC · 30 бр. за 0.19с",
+  "новини · FT пазари · 25 бр. за 0.32с",
+  "новини · Fed всички · 12 бр. за 0.07с",
+  "новини · Fed политика · 15 бр. за 0.07с",
+  "новини · Fed речи · 15 бр. за 0.06с",
+  "новини · Google Fed · ПАДНА: HTTPError: HTTP Error 503: Service Unavailable",
+  "новини · Google злато · ПАДНА: HTTPError: HTTP Error 503: Service Unavailable",
   "новини · Investing · 10 бр. за 0.11с",
-  "новини · MarketWatch · 10 бр. за 0.11с",
-  "новини · Mining.com · 36 бр. за 0.25с",
-  "новини · Yahoo долар · 10 бр. за 0.16с",
-  "новини · Yahoo злато · 17 бр. за 0.15с",
-  "новини · български ред: 107 от 200 · махнати по език: 1"
+  "новини · MarketWatch · 10 бр. за 0.05с",
+  "новини · Mining.com · 36 бр. за 0.21с",
+  "новини · Yahoo долар · 10 бр. за 0.19с",
+  "новини · Yahoo злато · 17 бр. за 0.18с",
+  "новини · български ред: 107 от 200 · махнати по език: 0"
  ],
  "novini": [
   {
@@ -334,19 +341,6 @@
    "bg": "Цената на златото днес"
   },
   {
-   "zaglavie": "Gold price rebounds despite PPI data showing inflation concerns",
-   "vryzka": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBWdlIzLXE3cTc1TXZBSWowQXljQXJxRmVUWlBxYUY5VzJXLXMwSFU2T3RMWWhZb3RweFBfcTk1ckE1bkV3SXZDQWVYQksxdWhudTFCNGktRER6TWxNSGFFNXNrOUpOMjg1YVk2LQ?oc=5",
-   "izvor": "Mining.com.au",
-   "chas": "2026-12-15T22:30:00Z",
-   "vazhnost": 3,
-   "za": "злато",
-   "emisiya": "Google злато",
-   "chas_ot_iztochnika": true,
-   "duma": "inflation",
-   "zashto": "Инфлацията е основната причина да се държи злато — то пази стойност, когато парите я губят.",
-   "bg": "Златото се връща нагоре на фона на данните за цените на производител (PPI)"
-  },
-  {
    "zaglavie": "Principal Financial’s 401(k) plans are back online following cybersecurity outage",
    "vryzka": "https://www.marketwatch.com/story/principal-financials-401-k-plans-are-back-online-following-cybersecurity-outage-e7fa4735?mod=mw_rss_topstories",
    "izvor": "MarketWatch",
@@ -371,6 +365,19 @@
    "duma": "gold",
    "zashto": "Пряко за златото.",
    "bg": null
+  },
+  {
+   "zaglavie": "Gold price rebounds despite PPI data showing inflation concerns",
+   "vryzka": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBWdlIzLXE3cTc1TXZBSWowQXljQXJxRmVUWlBxYUY5VzJXLXMwSFU2T3RMWWhZb3RweFBfcTk1ckE1bkV3SXZDQWVYQksxdWhudTFCNGktRER6TWxNSGFFNXNrOUpOMjg1YVk2LQ?oc=5",
+   "izvor": "Mining.com.au",
+   "chas": "2026-12-15T22:30:00Z",
+   "vazhnost": 3,
+   "za": "злато",
+   "emisiya": "Google злато",
+   "chas_ot_iztochnika": true,
+   "duma": "inflation",
+   "zashto": "Инфлацията е основната причина да се държи злато — то пази стойност, когато парите я губят.",
+   "bg": "Златото се връща нагоре на фона на данните за цените на производител (PPI)"
   },
   {
    "zaglavie": "Gold (XAU/USD) Price Forecast: Bearish Wedge Breakdown Puts Recovery at Risk",
@@ -2636,5 +2643,5 @@
   }
  ],
  "s_bg_red": 107,
- "mahnati_ezik": 1
+ "mahnati_ezik": 0
 }
