@@ -1,37 +1,41 @@
 {
- "kogato": "2026-12-16T11:20:07Z",
- "sekundi": 0.55,
+ "kogato": "2026-12-16T11:31:06Z",
+ "sekundi": 0.71,
  "broi": 200,
- "novi_tozi_pyt": 6,
+ "novi_tozi_pyt": 1,
  "iztochnici_ok": [
+  "Google злато",
   "MarketWatch",
-  "Mining.com",
-  "Fed речи",
   "Fed всички",
+  "Fed речи",
   "Fed политика",
   "Investing",
-  "Yahoo злато",
+  "Mining.com",
   "Yahoo долар",
+  "Yahoo злато",
   "CNBC",
-  "Google Fed",
-  "Google злато",
   "FT пазари"
  ],
- "iztochnici_padnali": [],
+ "iztochnici_padnali": [
+  {
+   "ime": "Google Fed",
+   "greshka": "HTTPError: HTTP Error 429: Too Many Requests"
+  }
+ ],
  "belezhki": [
-  "новини · CNBC · 30 бр. за 0.12с",
-  "новини · FT пазари · 25 бр. за 0.49с",
-  "новини · Fed всички · 12 бр. за 0.05с",
-  "новини · Fed политика · 15 бр. за 0.05с",
-  "новини · Fed речи · 15 бр. за 0.04с",
-  "новини · Google Fed · 40 бр. за 0.41с",
-  "новини · Google злато · 40 бр. за 0.43с",
-  "новини · Investing · 10 бр. за 0.06с",
-  "новини · MarketWatch · 10 бр. за 0.02с",
-  "новини · Mining.com · 36 бр. за 0.03с",
-  "новини · Yahoo долар · 11 бр. за 0.12с",
-  "новини · Yahoo злато · 18 бр. за 0.12с",
-  "новини · български ред: 112 от 200 · махнати по език: 0"
+  "новини · CNBC · 30 бр. за 0.15с",
+  "новини · FT пазари · 25 бр. за 0.64с",
+  "новини · Fed всички · 12 бр. за 0.11с",
+  "новини · Fed политика · 15 бр. за 0.11с",
+  "новини · Fed речи · 15 бр. за 0.1с",
+  "новини · Google Fed · ПАДНА: HTTPError: HTTP Error 429: Too Many Requests",
+  "новини · Google злато · 40 бр. за 0.05с",
+  "новини · Investing · 10 бр. за 0.12с",
+  "новини · MarketWatch · 10 бр. за 0.06с",
+  "новини · Mining.com · 36 бр. за 0.13с",
+  "новини · Yahoo долар · 11 бр. за 0.15с",
+  "новини · Yahoo злато · 18 бр. за 0.16с",
+  "новини · български ред: 113 от 200 · махнати по език: 0"
  ],
  "novini": [
   {
@@ -158,7 +162,7 @@
    "chas": "2026-12-16T10:35:09Z",
    "vazhnost": 2,
    "za": "злато",
-   "emisiya": "Yahoo злато",
+   "emisiya": "Yahoo долар",
    "chas_ot_iztochnika": true,
    "duma": "gold",
    "zashto": "Пряко за златото.",
@@ -210,7 +214,7 @@
    "chas": "2026-12-16T10:23:13Z",
    "vazhnost": 3,
    "za": "злато",
-   "emisiya": "Google Fed",
+   "emisiya": "Google злато",
    "chas_ot_iztochnika": true,
    "duma": "inflation",
    "zashto": "Инфлацията е основната причина да се държи злато — то пази стойност, когато парите я губят.",
@@ -301,7 +305,7 @@
    "chas": "2026-12-16T10:05:47Z",
    "vazhnost": 3,
    "za": "злато",
-   "emisiya": "Yahoo злато",
+   "emisiya": "Yahoo долар",
    "chas_ot_iztochnika": true,
    "duma": "fed",
    "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
@@ -717,7 +721,7 @@
    "chas": "2026-12-16T08:29:48Z",
    "vazhnost": 1,
    "za": "злато",
-   "emisiya": "Yahoo злато",
+   "emisiya": "Yahoo долар",
    "chas_ot_iztochnika": true,
    "duma": null,
    "zashto": null,
@@ -782,7 +786,7 @@
    "chas": "2026-12-16T07:58:53Z",
    "vazhnost": 3,
    "za": "злато",
-   "emisiya": "Google Fed",
+   "emisiya": "Google злато",
    "chas_ot_iztochnika": true,
    "duma": "fed",
    "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
@@ -873,7 +877,7 @@
    "chas": "2026-12-16T07:27:07Z",
    "vazhnost": 3,
    "za": "злато",
-   "emisiya": "Google Fed",
+   "emisiya": "Google злато",
    "chas_ot_iztochnika": true,
    "duma": "fed",
    "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
@@ -1192,6 +1196,19 @@
    "bg": "Златото поскъпва"
   },
   {
+   "zaglavie": "Dollar holds 21-month peak on Fed hike bets; Sterling slips on soft UK CPI",
+   "vryzka": "https://finance.yahoo.com/markets/currencies/articles/asia-fx-weakens-dollar-holds-054245175.html?.tsrc=rss",
+   "izvor": "Yahoo Finance",
+   "chas": "2026-12-16T05:42:45Z",
+   "vazhnost": 3,
+   "za": "долар",
+   "emisiya": "Yahoo долар",
+   "chas_ot_iztochnika": true,
+   "duma": "fed",
+   "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
+   "bg": "Доларът, очакванията за по-висока лихва от Фед и данните за инфлацията (CPI)"
+  },
+  {
    "zaglavie": "Dollar holds at 21-mth peak as rate hike bets persist; c.banks awaited",
    "vryzka": "https://finance.yahoo.com/markets/currencies/articles/asia-fx-weakens-dollar-holds-054245175.html?.tsrc=rss",
    "izvor": "Yahoo Finance",
@@ -1445,7 +1462,7 @@
    "chas": "2026-12-16T04:29:47Z",
    "vazhnost": 3,
    "za": "злато",
-   "emisiya": "Yahoo злато",
+   "emisiya": "Yahoo долар",
    "chas_ot_iztochnika": true,
    "duma": "fed",
    "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
@@ -1712,19 +1729,6 @@
    "bg": "Доларът е без голяма промяна"
   },
   {
-   "zaglavie": "‘We’ll never run out of money’: My husband and I are retired with $3 million. Why do I feel guilty about our success?",
-   "vryzka": "https://www.marketwatch.com/story/well-never-run-out-of-money-my-husband-and-i-are-retired-with-3-million-why-do-i-feel-guilty-about-our-success-80faf790?mod=mw_rss_topstories",
-   "izvor": "MarketWatch",
-   "chas": "2026-12-16T02:15:00Z",
-   "vazhnost": 1,
-   "za": "общо",
-   "emisiya": "MarketWatch",
-   "chas_ot_iztochnika": true,
-   "duma": null,
-   "zashto": null,
-   "bg": null
-  },
-  {
    "zaglavie": "Gold price in 2027: WGC expects strong central bank buying - is a rally ahead?",
    "vryzka": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOTndCbm50QXNOT2U3MjFjX1RpcDdIT2JRT1ltWkNkNllocHZyQnd1SGZxVkh0NEhyUE5QTFlIaV9vcmM5THVuR3pVaWhOVDNkT1I0dElzd01UTmxWMTVoQzFsUHhuMFk4RDM0VW5OVm9OWTl3UHB1a3EwekxBa1JnS053RGJydUtXZEtCckJ0VEkxbEphaDFQUVZNcjh2dWs1LUprYktUTl9MQ0t6cU9yXzNVanpuVWxBVHB4TjJ5aGxrQ2VVeVBHMFo0b25PS1laMU95SlN6NGJqWEJZUkpmeUhIOW9pQQ?oc=5",
    "izvor": "Shanghai Metals Market",
@@ -1736,6 +1740,19 @@
    "duma": "gold",
    "zashto": "Пряко за златото.",
    "bg": "Централни банки купуват злато"
+  },
+  {
+   "zaglavie": "‘We’ll never run out of money’: My husband and I are retired with $3 million. Why do I feel guilty about our success?",
+   "vryzka": "https://www.marketwatch.com/story/well-never-run-out-of-money-my-husband-and-i-are-retired-with-3-million-why-do-i-feel-guilty-about-our-success-80faf790?mod=mw_rss_topstories",
+   "izvor": "MarketWatch",
+   "chas": "2026-12-16T02:15:00Z",
+   "vazhnost": 1,
+   "za": "общо",
+   "emisiya": "MarketWatch",
+   "chas_ot_iztochnika": true,
+   "duma": null,
+   "zashto": null,
+   "bg": null
   },
   {
    "zaglavie": "Gold eases on prospects of further Fed rate hikes",
@@ -1751,19 +1768,6 @@
    "bg": "Златото поевтинява на фона на очакванията за по-висока лихва от Фед"
   },
   {
-   "zaglavie": "Warren Buffett left 99% of his estate to charity — but that’s not even the most surprising part of his will",
-   "vryzka": "https://www.marketwatch.com/story/warren-buffett-left-99-of-his-estate-to-charity-but-thats-not-the-most-surprising-part-2a0eff6b?mod=mw_rss_topstories",
-   "izvor": "MarketWatch",
-   "chas": "2026-12-16T02:00:00Z",
-   "vazhnost": 1,
-   "za": "общо",
-   "emisiya": "MarketWatch",
-   "chas_ot_iztochnika": true,
-   "duma": null,
-   "zashto": null,
-   "bg": null
-  },
-  {
    "zaglavie": "Gold (XAUUSD), Silver, Platinum Forecasts – Gold Rebounds As Dollar Retreats From Yearly Highs",
    "vryzka": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQekVHel9FZnU3Y3JMUndvSDBMbFg1VUQwdDVrSEhFaWRLWXUxcjMyamRlTE15R3RHTVpIb1FyT2FjclAtbGZOa0stNGxCNWFxbmZZdGdzMUxlWm9INERFWVJjWklqTzZEZ0lKOVBOVUF2eVlYQmNxZndYRXNtQUYtZzYxaE9ESkZNT2loaHFMQmptbkZrX193Y3c4X1E5RHlEalZrRjY4elUwajhrNHU3MEtKVl9seDI2X0l2WDNobG9DT2RzSXdvTmVuSk5OUXlKS1ptWkhR?oc=5",
    "izvor": "FXEmpire",
@@ -1775,6 +1779,19 @@
    "duma": "gold",
    "zashto": "Пряко за златото.",
    "bg": "Златото и движението на долара"
+  },
+  {
+   "zaglavie": "Warren Buffett left 99% of his estate to charity — but that’s not even the most surprising part of his will",
+   "vryzka": "https://www.marketwatch.com/story/warren-buffett-left-99-of-his-estate-to-charity-but-thats-not-the-most-surprising-part-2a0eff6b?mod=mw_rss_topstories",
+   "izvor": "MarketWatch",
+   "chas": "2026-12-16T02:00:00Z",
+   "vazhnost": 1,
+   "za": "общо",
+   "emisiya": "MarketWatch",
+   "chas_ot_iztochnika": true,
+   "duma": null,
+   "zashto": null,
+   "bg": null
   },
   {
    "zaglavie": "Gold Rate Today In Patna, December 16: Check 24K, 22K And 18K Gold Prices In Bihar Cities",
@@ -2505,19 +2522,6 @@
    "bg": null
   },
   {
-   "zaglavie": "A blood test that screens for several cancers could soon be covered by Medicare",
-   "vryzka": "https://www.marketwatch.com/story/a-blood-test-that-screens-for-several-cancers-could-soon-be-covered-by-medicare-9d07cf44?mod=mw_rss_topstories",
-   "izvor": "MarketWatch",
-   "chas": "2026-12-15T21:07:00Z",
-   "vazhnost": 1,
-   "za": "общо",
-   "emisiya": "MarketWatch",
-   "chas_ot_iztochnika": true,
-   "duma": null,
-   "zashto": null,
-   "bg": null
-  },
-  {
    "zaglavie": "Bowman, Introductory Remarks",
    "vryzka": "https://www.federalreserve.gov/newsevents/speech/bowman20261215a.htm",
    "izvor": "Fed",
@@ -2635,6 +2639,6 @@
    "bg": "Реч на член на Фед (Bowman) за банките"
   }
  ],
- "s_bg_red": 112,
+ "s_bg_red": 113,
  "mahnati_ezik": 0
 }
