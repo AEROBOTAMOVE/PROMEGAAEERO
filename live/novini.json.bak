@@ -1,37 +1,37 @@
 {
- "kogato": "2026-12-16T21:33:48Z",
- "sekundi": 0.63,
+ "kogato": "2026-12-16T21:43:49Z",
+ "sekundi": 0.67,
  "broi": 200,
- "novi_tozi_pyt": 2,
+ "novi_tozi_pyt": 1,
  "iztochnici_ok": [
-  "Fed всички",
-  "MarketWatch",
   "Investing",
   "Fed речи",
+  "Fed всички",
   "Fed политика",
-  "Yahoo долар",
+  "MarketWatch",
   "Yahoo злато",
+  "Yahoo долар",
   "Mining.com",
-  "CNBC",
   "FT пазари",
+  "CNBC",
   "Google злато",
   "Google Fed"
  ],
  "iztochnici_padnali": [],
  "belezhki": [
-  "новини · CNBC · 30 бр. за 0.33с",
+  "новини · CNBC · 30 бр. за 0.35с",
   "новини · FT пазари · 25 бр. за 0.33с",
-  "новини · Fed всички · 12 бр. за 0.09с",
-  "новини · Fed политика · 15 бр. за 0.12с",
-  "новини · Fed речи · 15 бр. за 0.12с",
+  "новини · Fed всички · 12 бр. за 0.13с",
+  "новини · Fed политика · 15 бр. за 0.13с",
+  "новини · Fed речи · 15 бр. за 0.13с",
   "новини · Google Fed · 40 бр. за 0.5с",
-  "новини · Google злато · 40 бр. за 0.5с",
-  "новини · Investing · 10 бр. за 0.1с",
-  "новини · MarketWatch · 10 бр. за 0.1с",
-  "новини · Mining.com · 36 бр. за 0.26с",
+  "новини · Google злато · 40 бр. за 0.55с",
+  "новини · Investing · 10 бр. за 0.12с",
+  "новини · MarketWatch · 10 бр. за 0.16с",
+  "новини · Mining.com · 36 бр. за 0.27с",
   "новини · Yahoo долар · 12 бр. за 0.24с",
-  "новини · Yahoo злато · 18 бр. за 0.25с",
-  "новини · български ред: 81 от 200 · махнати по език: 0"
+  "новини · Yahoo злато · 18 бр. за 0.21с",
+  "новини · български ред: 80 от 200 · махнати по език: 0"
  ],
  "novini": [
   {
@@ -42,6 +42,19 @@
    "vazhnost": 1,
    "za": "злато",
    "emisiya": "Mining.com",
+   "chas_ot_iztochnika": true,
+   "duma": null,
+   "zashto": null,
+   "bg": null
+  },
+  {
+   "zaglavie": "US Equity Markets End Higher Amid Rise in Mega-Cap Semiconductor Stocks",
+   "vryzka": "https://finance.yahoo.com/markets/stocks/articles/us-equity-markets-end-higher-212111790.html?.tsrc=rss",
+   "izvor": "Yahoo Finance",
+   "chas": "2026-12-16T21:21:11Z",
+   "vazhnost": 1,
+   "za": "долар",
+   "emisiya": "Yahoo долар",
    "chas_ot_iztochnika": true,
    "duma": null,
    "zashto": null,
@@ -230,17 +243,17 @@
    "bg": "Доларът и очакванията за лихвата на Фед"
   },
   {
-   "zaglavie": "I’m an ER doctor. Here’s what to do if your doctor is distracted and your symptoms get brushed off.",
-   "vryzka": "https://www.marketwatch.com/story/your-doctor-is-probably-distracted-how-to-make-them-listen-to-you-anyway-2aa24a24?mod=mw_rss_topstories",
-   "izvor": "MarketWatch",
-   "chas": "2026-12-16T20:23:00Z",
-   "vazhnost": 1,
-   "za": "общо",
-   "emisiya": "MarketWatch",
+   "zaglavie": "Dollar scales new highs on hawkish Fed projections, fresh US data",
+   "vryzka": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOc0QtWUEzQjI4WHdwRTVKTjliQjVQTktKeTdCbEZmeFlOY3JuVHZGcm56X2ptaThqX08tb2VRRVpjUlVHSEJuSnM4dlV5Q1Brc3ExRUFBRVZ4NGVEQ1JZM2dKNnpQUjdHYWVzWVhSaWxpaGFJNmZUMkhLQjhBTFF6cTlpY0xxNU14OGgxRHVSdDg3alN2a1o3N1ZyZU85ZWJvWlRr?oc=5",
+   "izvor": "Reuters",
+   "chas": "2026-12-16T20:36:57Z",
+   "vazhnost": 3,
+   "za": "долар",
+   "emisiya": "Google Fed",
    "chas_ot_iztochnika": true,
-   "duma": null,
-   "zashto": null,
-   "bg": null
+   "duma": "fed",
+   "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
+   "bg": "Доларът и очакванията за по-висока лихва от Фед"
   },
   {
    "zaglavie": "Gold’s Fed-Driven Selloff Exposes the Limits of Central Bank Buying",
@@ -254,6 +267,19 @@
    "duma": "fed",
    "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
    "bg": "Централни банки купуват злато"
+  },
+  {
+   "zaglavie": "I’m an ER doctor. Here’s what to do if your doctor is distracted and your symptoms get brushed off.",
+   "vryzka": "https://www.marketwatch.com/story/your-doctor-is-probably-distracted-how-to-make-them-listen-to-you-anyway-2aa24a24?mod=mw_rss_topstories",
+   "izvor": "MarketWatch",
+   "chas": "2026-12-16T20:23:00Z",
+   "vazhnost": 1,
+   "za": "общо",
+   "emisiya": "MarketWatch",
+   "chas_ot_iztochnika": true,
+   "duma": null,
+   "zashto": null,
+   "bg": null
   },
   {
    "zaglavie": "Bessent Says Fed Looking Backwards, Signals It’s Hitting Stocks",
@@ -475,6 +501,19 @@
    "duma": "rate",
    "zashto": "Лихвите са прекият съперник на златото: то не носи доход и поевтинява, когато другаде плащат повече.",
    "bg": null
+  },
+  {
+   "zaglavie": "Gold price falls more than 2% on hawkish Fed remarks",
+   "vryzka": "https://news.google.com/rss/articles/CBMif0FVX3lxTE80VjRIOV8xbGpacW5EMFk5UW5IUHpJdEFwY3NzOTduWTBWZ09xZnlIQkYwMzViZzFrTzZQVW81SU96RldCaW9GY3RXdk44dEd4MUFfam1Cclh4ZVlSLXFKYXVQcU9KTHhmNTJUc3g4UndGVmFhal9JamtRXzBWWkE?oc=5",
+   "izvor": "Mining.com.au",
+   "chas": "2026-12-16T19:07:30Z",
+   "vazhnost": 3,
+   "za": "злато",
+   "emisiya": "Google злато",
+   "chas_ot_iztochnika": true,
+   "duma": "fed",
+   "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
+   "bg": "Златото поевтинява на фона на изказванията на членове на Фед"
   },
   {
    "zaglavie": "UBS forecast sees gold back above $5,500/oz in 2027 if AI bet fails and economy falters",
@@ -815,19 +854,6 @@
    "bg": null
   },
   {
-   "zaglavie": "Gold price falls more than 2% on hawkish Fed remarks",
-   "vryzka": "https://news.google.com/rss/articles/CBMif0FVX3lxTE80VjRIOV8xbGpacW5EMFk5UW5IUHpJdEFwY3NzOTduWTBWZ09xZnlIQkYwMzViZzFrTzZQVW81SU96RldCaW9GY3RXdk44dEd4MUFfam1Cclh4ZVlSLXFKYXVQcU9KTHhmNTJUc3g4UndGVmFhal9JamtRXzBWWkE?oc=5",
-   "izvor": "Mining.com.au",
-   "chas": "2026-12-16T18:00:13Z",
-   "vazhnost": 3,
-   "za": "злато",
-   "emisiya": "Google злато",
-   "chas_ot_iztochnika": true,
-   "duma": "fed",
-   "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
-   "bg": "Златото поевтинява на фона на изказванията на членове на Фед"
-  },
-  {
    "zaglavie": "US advances Metals Company’s seabed mining bid",
    "vryzka": "https://www.mining.com/us-advances-metals-companys-seabed-mining-bid/",
    "izvor": "Mining.com",
@@ -938,7 +964,7 @@
    "chas": "2026-12-16T17:31:54Z",
    "vazhnost": 3,
    "za": "лихви",
-   "emisiya": "Yahoo долар",
+   "emisiya": "Yahoo злато",
    "chas_ot_iztochnika": true,
    "duma": "rate",
    "zashto": "Лихвите са прекият съперник на златото: то не носи доход и поевтинява, когато другаде плащат повече.",
@@ -1458,7 +1484,7 @@
    "chas": "2026-12-16T16:02:00Z",
    "vazhnost": 1,
    "za": "долар",
-   "emisiya": "Yahoo долар",
+   "emisiya": "Yahoo злато",
    "chas_ot_iztochnika": true,
    "duma": null,
    "zashto": null,
@@ -1528,19 +1554,6 @@
    "duma": "gold",
    "zashto": "Пряко за златото.",
    "bg": null
-  },
-  {
-   "zaglavie": "Dollar scales new highs on hawkish Fed projections, fresh US data",
-   "vryzka": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOc0QtWUEzQjI4WHdwRTVKTjliQjVQTktKeTdCbEZmeFlOY3JuVHZGcm56X2ptaThqX08tb2VRRVpjUlVHSEJuSnM4dlV5Q1Brc3ExRUFBRVZ4NGVEQ1JZM2dKNnpQUjdHYWVzWVhSaWxpaGFJNmZUMkhLQjhBTFF6cTlpY0xxNU14OGgxRHVSdDg3alN2a1o3N1ZyZU85ZWJvWlRr?oc=5",
-   "izvor": "Reuters",
-   "chas": "2026-12-16T15:55:13Z",
-   "vazhnost": 3,
-   "za": "долар",
-   "emisiya": "Google Fed",
-   "chas_ot_iztochnika": true,
-   "duma": "fed",
-   "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
-   "bg": "Доларът и очакванията за по-висока лихва от Фед"
   },
   {
    "zaglavie": "Nvidia’s stock rallies, but the company’s challenges are mounting",
@@ -2544,19 +2557,6 @@
    "bg": "Очаквания за по-висока лихва от Фед"
   },
   {
-   "zaglavie": "Canadian Dollar Could Recover as Canada's Economy Adapts to US Tariffs, SocGen Says",
-   "vryzka": "https://finance.yahoo.com/markets/currencies/articles/canadian-dollar-could-recover-canada-125345577.html?.tsrc=rss",
-   "izvor": "Yahoo Finance",
-   "chas": "2026-12-16T12:53:45Z",
-   "vazhnost": 3,
-   "za": "долар",
-   "emisiya": "Yahoo долар",
-   "chas_ot_iztochnika": true,
-   "duma": "tariffs",
-   "zashto": "Митата вдигат цените и карат страните да търсят убежище — и двете стигат до златото.",
-   "bg": "Канадският долар и митата"
-  },
-  {
    "zaglavie": "Bowman, Introductory Remarks",
    "vryzka": "https://www.federalreserve.gov/newsevents/speech/bowman20261215a.htm",
    "izvor": "Fed",
@@ -2635,6 +2635,6 @@
    "bg": "Съобщение на Фед — централната банка на САЩ"
   }
  ],
- "s_bg_red": 81,
+ "s_bg_red": 80,
  "mahnati_ezik": 0
 }
