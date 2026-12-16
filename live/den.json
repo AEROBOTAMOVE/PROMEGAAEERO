@@ -1,31 +1,31 @@
 {
- "den": "2026-12-15",
- "sazdadeno_utc": "2026-12-15T05:00:00Z",
+ "den": "2026-12-16",
+ "sazdadeno_utc": "2026-12-16T05:00:00Z",
  "v": "v19.60",
- "cena": 3703.47,
- "bazis": 18.1,
+ "cena": 3689.05,
+ "bazis": 18.49,
  "nosht": {
-  "ot": 3655.26,
-  "do": 3699.72,
-  "shirina": 44.46,
-  "atr": 117.91,
-  "dyal_atr": 0.377,
+  "ot": 3671.59,
+  "do": 3702.84,
+  "shirina": 31.25,
+  "atr": 112.96,
+  "dyal_atr": 0.277,
   "rezhim": "тясна"
  },
  "vchera": {
-  "vryh": 3752.4,
-  "dyno": 3657.7,
-  "zatvaryane": 3668.4
+  "vryh": 3729.71,
+  "dyno": 3654.81,
+  "zatvaryane": 3706.41
  },
  "idei": [
   {
    "posoka": "long",
-   "nivo": 3655.26,
-   "stop": 3642.26,
+   "nivo": 3671.59,
+   "stop": 3658.59,
    "celi": [
-    3660.26,
-    3665.26,
-    3668.26
+    3676.59,
+    3681.59,
+    3684.59
    ],
    "izvor": "нощно дъно",
    "belezhka": "наблюдение, не вход: сигнал е само картата ВЛЕЗ · нивото е от живата цена на бота",
@@ -33,31 +33,22 @@
   },
   {
    "posoka": "short",
-   "nivo": 3699.72,
-   "stop": 3712.72,
+   "nivo": 3702.84,
+   "stop": 3715.84,
    "celi": [
-    3694.72,
-    3689.72,
-    3686.72
+    3697.84,
+    3692.84,
+    3689.84
    ],
    "izvor": "нощен връх",
-   "belezhka": "наблюдение, не вход: сигнал е само картата ВЛЕЗ · цената вече е над нивото · нивото е от живата цена на бота",
+   "belezhka": "наблюдение, не вход: сигнал е само картата ВЛЕЗ · нивото е от живата цена на бота",
    "nablyudenie": true
   }
  ],
  "sabitiya": [
   {
-   "ime": "FOMC Member Bowman Speaks",
-   "utc": "2026-12-15T12:00:00Z",
-   "sila": "high",
-   "prozorec_min": [
-    20,
-    40
-   ]
-  },
-  {
-   "ime": "PPI",
-   "utc": "2026-12-15T13:30:00Z",
+   "ime": "Retail Sales",
+   "utc": "2026-12-16T13:30:00Z",
    "sila": "high",
    "prozorec_min": [
     20,
@@ -66,7 +57,7 @@
   },
   {
    "ime": "FOMC Member Bowman Speaks",
-   "utc": "2026-12-15T15:00:00Z",
+   "utc": "2026-12-16T14:00:00Z",
    "sila": "high",
    "prozorec_min": [
     20,
@@ -74,8 +65,17 @@
    ]
   },
   {
-   "ime": "FOMC Member Williams Speaks",
-   "utc": "2026-12-15T18:15:00Z",
+   "ime": "Industrial Production",
+   "utc": "2026-12-16T14:15:00Z",
+   "sila": "high",
+   "prozorec_min": [
+    20,
+    40
+   ]
+  },
+  {
+   "ime": "S&P Global Services PMI",
+   "utc": "2026-12-16T14:45:00Z",
    "sila": "high",
    "prozorec_min": [
     20,
