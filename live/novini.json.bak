@@ -1,39 +1,56 @@
 {
- "kogato": "2026-12-17T01:25:57Z",
- "sekundi": 0.67,
+ "kogato": "2026-12-17T01:36:03Z",
+ "sekundi": 0.8,
  "broi": 200,
- "novi_tozi_pyt": 2,
+ "novi_tozi_pyt": 0,
  "iztochnici_ok": [
-  "Fed речи",
   "Fed всички",
-  "MarketWatch",
   "Fed политика",
+  "Fed речи",
+  "MarketWatch",
   "Investing",
-  "Yahoo злато",
   "Yahoo долар",
-  "Mining.com",
-  "CNBC",
+  "Yahoo злато",
   "FT пазари",
+  "Mining.com",
   "Google Fed",
-  "Google злато"
+  "CNBC"
  ],
- "iztochnici_padnali": [],
+ "iztochnici_padnali": [
+  {
+   "ime": "Google злато",
+   "greshka": "HTTPError: HTTP Error 429: Too Many Requests"
+  }
+ ],
  "belezhki": [
-  "новини · CNBC · 30 бр. за 0.28с",
-  "новини · FT пазари · 25 бр. за 0.38с",
-  "новини · Fed всички · 12 бр. за 0.05с",
-  "новини · Fed политика · 15 бр. за 0.06с",
-  "новини · Fed речи · 15 бр. за 0.04с",
-  "новини · Google Fed · 40 бр. за 0.43с",
-  "новини · Google злато · 40 бр. за 0.59с",
-  "новини · Investing · 10 бр. за 0.11с",
-  "новини · MarketWatch · 10 бр. за 0.05с",
-  "новини · Mining.com · 36 бр. за 0.2с",
-  "новини · Yahoo долар · 10 бр. за 0.19с",
-  "новини · Yahoo злато · 16 бр. за 0.18с",
-  "новини · български ред: 80 от 200 · махнати по език: 2"
+  "новини · CNBC · 30 бр. за 0.73с",
+  "новини · FT пазари · 25 бр. за 0.36с",
+  "новини · Fed всички · 12 бр. за 0.06с",
+  "новини · Fed политика · 15 бр. за 0.07с",
+  "новини · Fed речи · 15 бр. за 0.06с",
+  "новини · Google Fed · 40 бр. за 0.41с",
+  "новини · Google злато · ПАДНА: HTTPError: HTTP Error 429: Too Many Requests",
+  "новини · Investing · 10 бр. за 0.14с",
+  "новини · MarketWatch · 10 бр. за 0.12с",
+  "новини · Mining.com · 36 бр. за 0.42с",
+  "новини · Yahoo долар · 10 бр. за 0.21с",
+  "новини · Yahoo злато · 16 бр. за 0.21с",
+  "новини · български ред: 80 от 200 · махнати по език: 1"
  ],
  "novini": [
+  {
+   "zaglavie": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+   "vryzka": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+   "izvor": "MarketWatch",
+   "chas": "2026-12-17T01:30:00Z",
+   "vazhnost": 1,
+   "za": "общо",
+   "emisiya": "MarketWatch",
+   "chas_ot_iztochnika": true,
+   "duma": null,
+   "zashto": null,
+   "bg": null
+  },
   {
    "zaglavie": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.",
    "vryzka": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories",
@@ -101,7 +118,7 @@
   },
   {
    "zaglavie": "Credit Fed Chair Kevin Warsh for defying Donald Trump's interest-rate bluster",
-   "vryzka": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONXhLVEI3RVBwSmdCcDhRXzRPMmYxajhEOU03UHdfVVJGbXI3RVRwNGp3dGVIeDN6SHY2THU1cWk3TTdRYzlKaEhkYUh3WWFuS3Z4c3R6Vl9fcEFNby1BTTJUZnp1VXVZWVNzaTdNNGVYelJVclh0ZjMwdkJJUGpBSHdoUDB4bS15bFlTM3FyaU9zUkRfWVN1TF9XaW9OMXJNaDAyUVc1MDlKb3EwTDk3MGpyOTd4SUFxMXZScDh6d9IBxAFBVV95cUxOVEx6YVJsekRWa0syRkluVXVDUlFSRko2MkxMZ1dxVlVCeTY1N25wSzBXc1JYZFFiT1llQ05WeUhnU3dBeXFpZzNpR2c3bDExb2pYMjBsVjRLMk9sbEpWUGY4QVZNbENhOWt2MWRnX1ZBTWRvSEk4ako5RVFHQmNlREJSc0dkUkZJa19VYWxtejlZNTZYT3JzRHNEUUZUSFhsdnV2dnQ0X0tWSENKV2ozRTdrZklIdzNOZ1g5QlFGWmQ0aWFF?oc=5",
+   "vryzka": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNZVk2UXFuX3VmUFNqYjBOVkllUmJDUG90aDRYbldLM28zTy1pVWt2cGxKZ0d1RVpKMFNmVkVOa3EwLVJPNUdraWlCcVhucVRDNzdFY0FTUlBuNTZ6ajBRdlozbDJLNW5IWmVsbDhzaHVTQldweEJPZkNaZ1dqX0t1MUhzd1I1WVZHSV9ubUxkOXlVeWhpN1ZvblJjVTVZTnBhUFctUld6bEQwVy1tR0RIbExHRmhsdmlqYTh2NXo3Z00xWHFVcjZtSlFwRFIwUEhxajRvMldybU9wWEF3eFHSAcQBQVVfeXFMTlRMemFSbHpEVmtLMkZJblV1Q1JRUkZKNjJMTGdXcVZVQnk2NTducEswV3NSWGRRYk9ZZUNOVnlIZ1N3QXlxaWczaUdnN2wxMW9qWDIwbFY0SzJPbGxKVlBmOEFWTWxDYTlrdjFkZ19WQU1kb0hJOGpKOUVRR0JjZURCUnNHZFJGSWtfVWFsbXo5WTU2WE9yc0RzRFFGVEhYbHZ1dnZ0NF9LVkhDSldqM0U3a2ZJSHczTmdYOUJRRlp",
    "izvor": "The Korea Times",
    "chas": "2026-12-17T00:10:03Z",
    "vazhnost": 3,
@@ -119,7 +136,7 @@
    "chas": "2026-12-17T00:08:00Z",
    "vazhnost": 2,
    "za": "злато",
-   "emisiya": "Yahoo злато",
+   "emisiya": "Yahoo долар",
    "chas_ot_iztochnika": true,
    "duma": "gold",
    "zashto": "Пряко за златото.",
@@ -178,19 +195,6 @@
    "bg": "Златото леко поскъпва на фона на движението на долара"
   },
   {
-   "zaglavie": "Ivanhoe Electric hits more high-grade copper-gold-silver at Arizona project",
-   "vryzka": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQVhVRjV5U0dVVlJ3Q0VidmU0U2FiVl80ZFNScWE1RmtuNzQ1NjYycEJiaXJ5T2NIWDZjZldVWElDd2g3Qk8yc05ES1Q4LXN6T1JXLXp2RmEzbmZVcnNjQUtCYWlFc2ZhR3RXYlRiWkxOLUlJNk15MXZ6cU5RRDN0VFgwMHlOakl3MmE0V05jWkJUUzFlbjZyc1FGQXZNWWZH?oc=5",
-   "izvor": "Mining.com",
-   "chas": "2026-12-16T23:49:25Z",
-   "vazhnost": 2,
-   "za": "злато",
-   "emisiya": "Google злато",
-   "chas_ot_iztochnika": true,
-   "duma": "gold",
-   "zashto": "Пряко за златото.",
-   "bg": null
-  },
-  {
    "zaglavie": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
    "vryzka": "https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html",
    "izvor": "CNBC",
@@ -201,6 +205,19 @@
    "chas_ot_iztochnika": true,
    "duma": null,
    "zashto": null,
+   "bg": null
+  },
+  {
+   "zaglavie": "Ivanhoe Electric hits more high-grade copper-gold-silver at Arizona project",
+   "vryzka": "https://www.mining.com/ivanhoe-electric-hits-more-high-grade-copper-gold-silver-at-arizona-project/",
+   "izvor": "Mining.com",
+   "chas": "2026-12-16T23:48:23Z",
+   "vazhnost": 2,
+   "za": "злато",
+   "emisiya": "Mining.com",
+   "chas_ot_iztochnika": true,
+   "duma": "gold",
+   "zashto": "Пряко за златото.",
    "bg": null
   },
   {
@@ -575,19 +592,6 @@
    "vazhnost": 1,
    "za": "долар",
    "emisiya": "Yahoo долар",
-   "chas_ot_iztochnika": true,
-   "duma": null,
-   "zashto": null,
-   "bg": null
-  },
-  {
-   "zaglavie": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
-   "vryzka": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
-   "izvor": "MarketWatch",
-   "chas": "2026-12-16T21:15:00Z",
-   "vazhnost": 1,
-   "za": "общо",
-   "emisiya": "MarketWatch",
    "chas_ot_iztochnika": true,
    "duma": null,
    "zashto": null,
@@ -2636,5 +2640,5 @@
   }
  ],
  "s_bg_red": 80,
- "mahnati_ezik": 2
+ "mahnati_ezik": 1
 }
