@@ -1,39 +1,85 @@
 {
- "kogato": "2026-12-17T13:35:11Z",
- "sekundi": 0.57,
+ "kogato": "2026-12-17T13:46:11Z",
+ "sekundi": 0.55,
  "broi": 200,
- "novi_tozi_pyt": 3,
+ "novi_tozi_pyt": 4,
  "iztochnici_ok": [
+  "MarketWatch",
   "Fed речи",
   "Fed всички",
   "Fed политика",
   "Investing",
-  "MarketWatch",
-  "CNBC",
   "Yahoo злато",
+  "CNBC",
   "Yahoo долар",
   "Mining.com",
-  "FT пазари",
-  "Google злато",
-  "Google Fed"
+  "FT пазари"
  ],
- "iztochnici_padnali": [],
+ "iztochnici_padnali": [
+  {
+   "ime": "Google Fed",
+   "greshka": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "ime": "Google злато",
+   "greshka": "HTTPError: HTTP Error 429: Too Many Requests"
+  }
+ ],
  "belezhki": [
   "новини · CNBC · 30 бр. за 0.16с",
-  "новини · FT пазари · 25 бр. за 0.3с",
-  "новини · Fed всички · 12 бр. за 0.08с",
-  "новини · Fed политика · 15 бр. за 0.08с",
-  "новини · Fed речи · 15 бр. за 0.06с",
-  "новини · Google Fed · 40 бр. за 0.47с",
-  "новини · Google злато · 40 бр. за 0.46с",
+  "новини · FT пазари · 25 бр. за 0.28с",
+  "новини · Fed всички · 12 бр. за 0.09с",
+  "новини · Fed политика · 15 бр. за 0.1с",
+  "новини · Fed речи · 15 бр. за 0.09с",
+  "новини · Google Fed · ПАДНА: HTTPError: HTTP Error 429: Too Many Requests",
+  "новини · Google злато · ПАДНА: HTTPError: HTTP Error 429: Too Many Requests",
   "новини · Investing · 10 бр. за 0.1с",
-  "новини · MarketWatch · 10 бр. за 0.12с",
-  "новини · Mining.com · 36 бр. за 0.25с",
-  "новини · Yahoo долар · 11 бр. за 0.18с",
-  "новини · Yahoo злато · 19 бр. за 0.17с",
-  "новини · български ред: 103 от 200 · махнати по език: 3"
+  "новини · MarketWatch · 10 бр. за 0.05с",
+  "новини · Mining.com · 36 бр. за 0.19с",
+  "новини · Yahoo долар · 11 бр. за 0.17с",
+  "новини · Yahoo злато · 19 бр. за 0.15с",
+  "новини · български ред: 102 от 200 · махнати по език: 0"
  ],
  "novini": [
+  {
+   "zaglavie": "The soup aisle is getting a makeover thanks to America’s unyielding quest for protein",
+   "vryzka": "https://www.marketwatch.com/story/the-soup-aisle-is-getting-a-makeover-thanks-to-americas-unyielding-quest-for-protein-0d2a4f1a?mod=mw_rss_topstories",
+   "izvor": "MarketWatch",
+   "chas": "2026-12-17T13:43:00Z",
+   "vazhnost": 1,
+   "za": "общо",
+   "emisiya": "MarketWatch",
+   "chas_ot_iztochnika": true,
+   "duma": null,
+   "zashto": null,
+   "bg": null
+  },
+  {
+   "zaglavie": "Could A Strong Dollar Cost Apple $16 Billion?",
+   "vryzka": "https://www.trefis.com/stock/aapl/articles/635648/could-a-strong-dollar-cost-apple-16-billion/2026-12-17?.tsrc=rss",
+   "izvor": "Yahoo Finance",
+   "chas": "2026-12-17T13:29:38Z",
+   "vazhnost": 2,
+   "za": "долар",
+   "emisiya": "Yahoo долар",
+   "chas_ot_iztochnika": true,
+   "duma": "dollar",
+   "zashto": "Златото се мери в долари: по-силен долар обикновено значи по-евтино злато.",
+   "bg": null
+  },
+  {
+   "zaglavie": "European Central Bank raises rates by a quarter point to contain inflation intensified by Iran war",
+   "vryzka": "https://finance.yahoo.com/economy/policy/articles/european-central-bank-raises-key-131719958.html?.tsrc=rss",
+   "izvor": "Yahoo Finance",
+   "chas": "2026-12-17T13:17:19Z",
+   "vazhnost": 3,
+   "za": "лихви",
+   "emisiya": "Yahoo долар",
+   "chas_ot_iztochnika": true,
+   "duma": "rates",
+   "zashto": "Лихвите са прекият съперник на златото: то не носи доход и поевтинява, когато другаде плащат повече.",
+   "bg": "ЕЦБ вдигна лихвата"
+  },
   {
    "zaglavie": "European Central Bank raises rates by a quarter point to contain inflation from Iran war",
    "vryzka": "https://finance.yahoo.com/economy/policy/articles/european-central-bank-raises-key-131719958.html?.tsrc=rss",
@@ -61,17 +107,17 @@
    "bg": "Минна компания съобщава резултати от сондажи за злато"
   },
   {
-   "zaglavie": "West Point Gold Intersects 54.9m of 2.16 g/t Au, Including 22.9m of 3.55 g/t Au, Expanding NE Tyro to Depth",
-   "vryzka": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQTmtsOUVZZHB1Y19VcXFMc3E3WFBDWWZuMk9DS0pDaV9uVVFpaVRYamRvUXhVcHhCRGNraHpnWUlEU2Q5UUtOVHhYUmNYOVByUjVhdWNsYzVOSUZXRHNaTmUtdk4tYTFCc1RhN3dmUjU5Y3pSODFBQ2xrUGYzeE05dUlsQ2k3RkRiWUhZc05DY1NMN25VcWlTVkRMbzVTRnRaSDFBdFhIVTA1Yklnel9ZN0FxNlRRRzlxbnhXcGpjWUNOQm9YaXRwd0hCS00?oc=5",
-   "izvor": "Investing News Network",
-   "chas": "2026-12-17T13:09:04Z",
-   "vazhnost": 2,
-   "za": "злато",
-   "emisiya": "Google злато",
+   "zaglavie": "Soaring LNG Prices Push Global Coal Demand Toward Another Record High",
+   "vryzka": "https://www.investing.com/analysis/soaring-lng-prices-push-global-coal-demand-toward-another-record-high-200693775",
+   "izvor": "Investing.com",
+   "chas": "2026-12-17T13:10:00Z",
+   "vazhnost": 1,
+   "za": "общо",
+   "emisiya": "Investing",
    "chas_ot_iztochnika": true,
-   "duma": "gold",
-   "zashto": "Пряко за златото.",
-   "bg": "Минна компания съобщава резултати от сондажи за злато"
+   "duma": null,
+   "zashto": null,
+   "bg": null
   },
   {
    "zaglavie": "Why the E.U. just fined TikTok $2 billion for acting like a ‘slot machine’ — and ordered it to kill infinite scroll",
@@ -412,6 +458,19 @@
    "bg": null
   },
   {
+   "zaglavie": "Austin Gold Provides Year-End Exploration Update",
+   "vryzka": "https://finance.yahoo.com/markets/commodities/articles/austin-gold-provides-end-exploration-120000442.html?.tsrc=rss",
+   "izvor": "Yahoo Finance",
+   "chas": "2026-12-17T12:00:00Z",
+   "vazhnost": 2,
+   "za": "злато",
+   "emisiya": "Yahoo злато",
+   "chas_ot_iztochnika": true,
+   "duma": "gold",
+   "zashto": "Пряко за златото.",
+   "bg": "Новина от минния бранш (злато)"
+  },
+  {
    "zaglavie": "Prospect Ridge Receives Drill Permit and Mobilizes Diamond Drill to Camelot",
    "vryzka": "https://finance.yahoo.com/markets/commodities/articles/prospect-ridge-receives-drill-permit-120000551.html?.tsrc=rss",
    "izvor": "Yahoo Finance",
@@ -438,32 +497,6 @@
    "bg": "Минна компания съобщава резултати от сондажи за злато"
   },
   {
-   "zaglavie": "Austin Gold Provides Year-End Exploration Update",
-   "vryzka": "https://finance.yahoo.com/markets/commodities/articles/austin-gold-provides-end-exploration-120000442.html?.tsrc=rss",
-   "izvor": "Yahoo Finance",
-   "chas": "2026-12-17T12:00:00Z",
-   "vazhnost": 2,
-   "za": "злато",
-   "emisiya": "Yahoo злато",
-   "chas_ot_iztochnika": true,
-   "duma": "gold",
-   "zashto": "Пряко за златото.",
-   "bg": "Новина от минния бранш (злато)"
-  },
-  {
-   "zaglavie": "Benz Announces Balter Gold Project Acquisition",
-   "vryzka": "https://finance.yahoo.com/markets/commodities/articles/benz-announces-balter-gold-project-120000009.html?.tsrc=rss",
-   "izvor": "Yahoo Finance",
-   "chas": "2026-12-17T12:00:00Z",
-   "vazhnost": 2,
-   "za": "злато",
-   "emisiya": "Yahoo злато",
-   "chas_ot_iztochnika": true,
-   "duma": "gold",
-   "zashto": "Пряко за златото.",
-   "bg": null
-  },
-  {
    "zaglavie": "Gold X2 Announces US$50 Million Royalty Financing with Wheaton Precious Metals to Advance the Moss Gold Project and Appointment of Executive Director",
    "vryzka": "https://finance.yahoo.com/markets/commodities/articles/gold-x2-announces-us-50-120000827.html?.tsrc=rss",
    "izvor": "Yahoo Finance",
@@ -487,6 +520,32 @@
    "chas_ot_iztochnika": true,
    "duma": null,
    "zashto": null,
+   "bg": null
+  },
+  {
+   "zaglavie": "West Point Gold Intersects 54.9m of 2.16 g/t Au, Including 22.9m of 3.55 g/t Au, Expanding NE Tyro to Depth",
+   "vryzka": "https://finance.yahoo.com/markets/commodities/articles/west-point-gold-intersects-54-120000598.html?.tsrc=rss",
+   "izvor": "Yahoo Finance",
+   "chas": "2026-12-17T12:00:00Z",
+   "vazhnost": 2,
+   "za": "злато",
+   "emisiya": "Yahoo злато",
+   "chas_ot_iztochnika": true,
+   "duma": "gold",
+   "zashto": "Пряко за златото.",
+   "bg": "Минна компания съобщава резултати от сондажи за злато"
+  },
+  {
+   "zaglavie": "Benz Announces Balter Gold Project Acquisition",
+   "vryzka": "https://finance.yahoo.com/markets/commodities/articles/benz-announces-balter-gold-project-120000009.html?.tsrc=rss",
+   "izvor": "Yahoo Finance",
+   "chas": "2026-12-17T12:00:00Z",
+   "vazhnost": 2,
+   "za": "злато",
+   "emisiya": "Yahoo злато",
+   "chas_ot_iztochnika": true,
+   "duma": "gold",
+   "zashto": "Пряко за златото.",
    "bg": null
   },
   {
@@ -2492,58 +2551,6 @@
    "bg": null
   },
   {
-   "zaglavie": "The Retirement Plan: Rising Interest Rates",
-   "vryzka": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZGxxQ29Ka0hUY2pzblNfbjFZeWpHQjFWejVMWGh5QzRWcDZJVkpoN3d6ZXQtXzIwQVRqVU9lTzZCSFI3U1A1OFJ0VXV0ZVlnR3FPQUk5VklzWkdjMS1EaUxxcHVyUlZUTngydG5CUFlCQVVjZHZzMC1RZkQwMHRvT0d3?oc=5",
-   "izvor": "WFSB",
-   "chas": "2026-12-16T23:45:09Z",
-   "vazhnost": 3,
-   "za": "лихви",
-   "emisiya": "Google Fed",
-   "chas_ot_iztochnika": true,
-   "duma": "rates",
-   "zashto": "Лихвите са прекият съперник на златото: то не носи доход и поевтинява, когато другаде плащат повече.",
-   "bg": null
-  },
-  {
-   "zaglavie": "AuMEGA Metals targets gold growth with 7,500-metre Newfoundland drill campaign",
-   "vryzka": "https://www.proactiveinvestors.com/companies/news/1103711/aumega-metals-targets-gold-growth-with-7-500-metre-newfoundland-drill-campaign-1103711.html?.tsrc=rss",
-   "izvor": "Yahoo Finance",
-   "chas": "2026-12-16T23:36:00Z",
-   "vazhnost": 2,
-   "za": "злато",
-   "emisiya": "Yahoo злато",
-   "chas_ot_iztochnika": true,
-   "duma": "gold",
-   "zashto": "Пряко за златото.",
-   "bg": "Новина от минния бранш (злато)"
-  },
-  {
-   "zaglavie": "Gold tumbles to near $3,650 as hawkish Fed bets pressure bullion",
-   "vryzka": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUjh0LV9ObXZMS2lNWDU4VFBCNzdZN0d5OHNHYXlnOWszTE1uRV9hajFtNGRxQ2lKRmpoTHNDRm9iQjgwYmdKcnY0U29aaTk3SndCa1FWYzNjWTdWSzJpNG01ZkVBZGtHcFhRbHdKaVpvX2RGSF9HalB6TFlCTjNpVTV1VWlrODMxVm15WUNfWWhSSkR6S3ktb25SUEVFZEp0LXd3U0FscnNnQQ?oc=5",
-   "izvor": "FXStreet",
-   "chas": "2026-12-16T23:25:36Z",
-   "vazhnost": 3,
-   "za": "злато",
-   "emisiya": "Google злато",
-   "chas_ot_iztochnika": true,
-   "duma": "fed",
-   "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
-   "bg": "Златото поевтинява на фона на очакванията за по-висока лихва от Фед"
-  },
-  {
-   "zaglavie": "Peter Schiff warns Bitcoin could crash to $25,000",
-   "vryzka": "https://www.thestreet.com/crypto/bitcoin/2008-crypto-crisis-predictor-warns-bitcoin-could-crash-to-25000?.tsrc=rss",
-   "izvor": "Yahoo Finance",
-   "chas": "2026-12-16T23:23:00Z",
-   "vazhnost": 2,
-   "za": "злато",
-   "emisiya": "Yahoo злато",
-   "chas_ot_iztochnika": true,
-   "duma": "gold",
-   "zashto": "Пряко за златото.",
-   "bg": null
-  },
-  {
    "zaglavie": "Bowman, Cross Currents in the U.S. Economy and Outlook for Monetary Policy",
    "vryzka": "https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm",
    "izvor": "Fed",
@@ -2635,6 +2642,6 @@
    "bg": "Съобщение на Фед — централната банка на САЩ"
   }
  ],
- "s_bg_red": 103,
- "mahnati_ezik": 3
+ "s_bg_red": 102,
+ "mahnati_ezik": 0
 }
