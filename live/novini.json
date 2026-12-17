@@ -1,37 +1,41 @@
 {
- "kogato": "2026-12-17T08:55:46Z",
- "sekundi": 0.6,
+ "kogato": "2026-12-17T09:06:03Z",
+ "sekundi": 0.5,
  "broi": 200,
- "novi_tozi_pyt": 2,
+ "novi_tozi_pyt": 0,
  "iztochnici_ok": [
-  "Fed речи",
   "MarketWatch",
+  "Fed речи",
   "Fed политика",
   "Fed всички",
-  "Mining.com",
-  "Google злато",
-  "Investing",
-  "CNBC",
-  "Yahoo долар",
   "Yahoo злато",
+  "Yahoo долар",
+  "Investing",
+  "Mining.com",
+  "CNBC",
   "FT пазари",
   "Google Fed"
  ],
- "iztochnici_padnali": [],
+ "iztochnici_padnali": [
+  {
+   "ime": "Google злато",
+   "greshka": "HTTPError: HTTP Error 429: Too Many Requests"
+  }
+ ],
  "belezhki": [
-  "новини · CNBC · 30 бр. за 0.14с",
-  "новини · FT пазари · 25 бр. за 0.26с",
+  "новини · CNBC · 30 бр. за 0.19с",
+  "новини · FT пазари · 25 бр. за 0.27с",
   "новини · Fed всички · 12 бр. за 0.05с",
   "новини · Fed политика · 15 бр. за 0.05с",
   "новини · Fed речи · 15 бр. за 0.04с",
-  "новини · Google Fed · 40 бр. за 0.5с",
-  "новини · Google злато · 40 бр. за 0.13с",
-  "новини · Investing · 10 бр. за 0.14с",
-  "новини · MarketWatch · 10 бр. за 0.04с",
-  "новини · Mining.com · 36 бр. за 0.13с",
-  "новини · Yahoo долар · 12 бр. за 0.16с",
-  "новини · Yahoo злато · 17 бр. за 0.16с",
-  "новини · български ред: 99 от 200 · махнати по език: 3"
+  "новини · Google Fed · 40 бр. за 0.43с",
+  "новини · Google злато · ПАДНА: HTTPError: HTTP Error 429: Too Many Requests",
+  "новини · Investing · 10 бр. за 0.1с",
+  "новини · MarketWatch · 10 бр. за 0.03с",
+  "новини · Mining.com · 36 бр. за 0.16с",
+  "новини · Yahoo долар · 12 бр. за 0.09с",
+  "новини · Yahoo злато · 16 бр. за 0.09с",
+  "новини · български ред: 99 от 200 · махнати по език: 2"
  ],
  "novini": [
   {
@@ -236,7 +240,7 @@
    "chas": "2026-12-17T06:40:50Z",
    "vazhnost": 3,
    "za": "злато",
-   "emisiya": "Google злато",
+   "emisiya": "Google Fed",
    "chas_ot_iztochnika": true,
    "duma": "fed",
    "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
@@ -665,7 +669,7 @@
    "chas": "2026-12-17T04:34:53Z",
    "vazhnost": 3,
    "za": "злато",
-   "emisiya": "Google злато",
+   "emisiya": "Google Fed",
    "chas_ot_iztochnika": true,
    "duma": "fed",
    "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
@@ -912,7 +916,7 @@
    "chas": "2026-12-17T02:28:59Z",
    "vazhnost": 3,
    "za": "злато",
-   "emisiya": "Yahoo долар",
+   "emisiya": "Yahoo злато",
    "chas_ot_iztochnika": true,
    "duma": "fed",
    "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
@@ -1036,13 +1040,13 @@
    "bg": "За лихвата на Фед"
   },
   {
-   "zaglavie": "A 65-Year-Old Retiree Has $250,000 in Gold. Her Fund Charges $1,000 a Year, and Over Gold's Last 20 Years a Cheaper Fund Would Have Left Her $86,000 More",
-   "vryzka": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNMThqTWFKY2dCdEEzLV9kWVl1VlBLcFZ1bE1zanE1R3VuSks3NWNyX1kxR3h0YW9QekkwUDR1SmRKSDZXRG9Fd0Z2NnRWQjk4MmdnUWR2ejFXYTZBNWtYd0I1dEh4SXUySll3RGVNN2xjV0RZWnhDODAyYlJfeTVCQUpOeUduOXpzVFZXZVdBVXQxUFRTdXN4bHVUX0t0clMxandJS2pBNjRfVEhaRG43T2k1Zjc0MDEyVklleVNXUVdqTHkwVEVTUVFWZzVzbm85eTFnTG1jV0xsSlpOakFYZXpESWV5Y0h0SlktZ2sxRkhGeXlWRzlTdUJUU25Tal93dkpHNEJXbk4xT0ZXeE9leC1qeVZtUkFjUXNpRnlXbkk?oc=5",
-   "izvor": "24/7 Wall St.",
+   "zaglavie": "A 65-Year-Old Retiree Has $250,000 in Gold. Her Fund Charges $1,000 a Year, and Over Gold’s Last 20 Years a Cheaper Fund Would Have Left Her $86,000 More",
+   "vryzka": "https://247wallst.com/personal-finance/2026/12/16/a-65-year-old-retiree-has-250000-in-gold-her-fund-charges-1000-a-year-and-over-golds-last-20-years-a-cheaper-fund-would-have-left-her-86000-more/?.tsrc=rss",
+   "izvor": "Yahoo Finance",
    "chas": "2026-12-17T01:41:00Z",
    "vazhnost": 2,
    "za": "злато",
-   "emisiya": "Google злато",
+   "emisiya": "Yahoo злато",
    "chas_ot_iztochnika": true,
    "duma": "gold",
    "zashto": "Пряко за златото.",
@@ -1309,13 +1313,13 @@
    "bg": "За лихвата на Фед"
   },
   {
-   "zaglavie": "On Aug. 15, 1971, Gold's Official Price Was $35 an Ounce. A 22-Year-Old Ray Dalio Was on the Stock Exchange Floor the Next Morning. Gold Has Since Risen More Than 100 Times",
-   "vryzka": "https://news.google.com/rss/articles/CBMivAJBVV95cUxPejRxX3J3Nzc5T1pOYWgxUmd2MzB6QVZsamVfU1ljZjZuUkF1NWh0b0JxNHFxZUtTVVVNeXdwSWZCZEpZOUpLQVZXeVFKTHBwa094eEFCUU1WdlBxWWZ1MWN2dnprVHd3b0tRYUoteXNsRFZsLTFkeV8zRDZxUFIxNkZkaHVfU19rajFZLWVUY3dUOG5CWkVaa0VBcFJDVnhhWmJMRFl4M1pLRnQtQzFBcS1IMS1rZEFaM3dsc3pQMUNXaExMQ0J0ejFWSjE0VVJ6OWQ2X2NadlR1TEFzOTRTbGFVbG9KTm1HUUZVRnBxalZzeHMtN2p3MHZWM082LWpLdncxRFlLVlJwNEhYWS13WHhmSzdqcmppWExnVE5EdG9SX1VXbkVyN2I1eDBPY1VvbDlUZWxZZHpwMHRC?oc=5",
-   "izvor": "24/7 Wall St.",
+   "zaglavie": "On Aug. 15, 1971, Gold’s Official Price Was $35 an Ounce. A 22-Year-Old Ray Dalio Was on the Stock Exchange Floor the Next Morning. Gold Has Since Risen More Than 100 Times",
+   "vryzka": "https://247wallst.com/personal-finance/2026/12/16/on-aug-15-1971-golds-official-price-was-35-an-ounce-a-22-year-old-ray-dalio-was-on-the-stock-exchange-floor-the-next-morning-gold-has-since-risen-more-than-100-times/?.tsrc=rss",
+   "izvor": "Yahoo Finance",
    "chas": "2026-12-17T00:08:00Z",
    "vazhnost": 2,
    "za": "злато",
-   "emisiya": "Google злато",
+   "emisiya": "Yahoo злато",
    "chas_ot_iztochnika": true,
    "duma": "gold",
    "zashto": "Пряко за златото.",
@@ -2095,7 +2099,7 @@
    "chas": "2026-12-16T19:54:35Z",
    "vazhnost": 3,
    "za": "злато",
-   "emisiya": "Google злато",
+   "emisiya": "Google Fed",
    "chas_ot_iztochnika": true,
    "duma": "fed",
    "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
@@ -2636,5 +2640,5 @@
   }
  ],
  "s_bg_red": 99,
- "mahnati_ezik": 3
+ "mahnati_ezik": 2
 }
