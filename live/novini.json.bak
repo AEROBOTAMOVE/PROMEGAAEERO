@@ -1,39 +1,82 @@
 {
- "kogato": "2026-12-18T16:21:21Z",
- "sekundi": 0.75,
+ "kogato": "2026-12-18T16:31:22Z",
+ "sekundi": 0.56,
  "broi": 200,
- "novi_tozi_pyt": 2,
+ "novi_tozi_pyt": 3,
  "iztochnici_ok": [
-  "Fed всички",
-  "Fed политика",
-  "MarketWatch",
   "Fed речи",
-  "Yahoo злато",
+  "Fed всички",
+  "MarketWatch",
   "Investing",
+  "Fed политика",
+  "Yahoo злато",
   "Yahoo долар",
   "Mining.com",
   "CNBC",
-  "Google злато",
-  "Google Fed",
-  "FT пазари"
+  "FT пазари",
+  "Google Fed"
  ],
- "iztochnici_padnali": [],
+ "iztochnici_padnali": [
+  {
+   "ime": "Google злато",
+   "greshka": "HTTPError: HTTP Error 429: Too Many Requests"
+  }
+ ],
  "belezhki": [
-  "новини · CNBC · 30 бр. за 0.46с",
-  "новини · FT пазари · 25 бр. за 0.67с",
+  "новини · CNBC · 30 бр. за 0.32с",
+  "новини · FT пазари · 25 бр. за 0.36с",
   "новини · Fed всички · 12 бр. за 0.07с",
-  "новини · Fed политика · 15 бр. за 0.07с",
-  "новини · Fed речи · 15 бр. за 0.13с",
-  "новини · Google Fed · 40 бр. за 0.45с",
-  "новини · Google злато · 40 бр. за 0.48с",
-  "новини · Investing · 10 бр. за 0.14с",
-  "новини · MarketWatch · 10 бр. за 0.11с",
-  "новини · Mining.com · 36 бр. за 0.29с",
-  "новини · Yahoo долар · 18 бр. за 0.15с",
-  "новини · Yahoo злато · 20 бр. за 0.14с",
-  "новини · български ред: 93 от 200 · махнати по език: 0"
+  "новини · Fed политика · 15 бр. за 0.14с",
+  "новини · Fed речи · 15 бр. за 0.06с",
+  "новини · Google Fed · 40 бр. за 0.43с",
+  "новини · Google злато · ПАДНА: HTTPError: HTTP Error 429: Too Many Requests",
+  "новини · Investing · 10 бр. за 0.11с",
+  "новини · MarketWatch · 10 бр. за 0.1с",
+  "новини · Mining.com · 36 бр. за 0.26с",
+  "новини · Yahoo долар · 18 бр. за 0.16с",
+  "новини · Yahoo злато · 20 бр. за 0.15с",
+  "новини · български ред: 95 от 200 · махнати по език: 0"
  ],
  "novini": [
+  {
+   "zaglavie": "US stocks extend gains after one-day surge",
+   "vryzka": "https://www.ft.com/content/ac21d00c-5b60-4c5b-8d37-207ae080376f?syn-25a6b1a6=1",
+   "izvor": "Financial Times",
+   "chas": "2026-12-18T16:30:05Z",
+   "vazhnost": 1,
+   "za": "общо",
+   "emisiya": "FT пазари",
+   "chas_ot_iztochnika": true,
+   "duma": null,
+   "zashto": null,
+   "bg": "Американските акции се качват"
+  },
+  {
+   "zaglavie": "This Little-Known AI Chip Company Could Be Sitting on a Gold Mine",
+   "vryzka": "https://247wallst.com/investing/2026/12/18/this-little-known-ai-chip-company-could-be-sitting-on-a-gold-mine/?.tsrc=rss",
+   "izvor": "Yahoo Finance",
+   "chas": "2026-12-18T16:17:25Z",
+   "vazhnost": 2,
+   "za": "злато",
+   "emisiya": "Yahoo злато",
+   "chas_ot_iztochnika": true,
+   "duma": "gold",
+   "zashto": "Пряко за златото.",
+   "bg": "Новина от минния бранш (злато)"
+  },
+  {
+   "zaglavie": "The Fed Just Defied President Trump With Its 2nd Rate Hike of 2026. History Says This Is What Comes Next for Stocks.",
+   "vryzka": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPd0hGQmM0OWtLelpFX0FUNEFRVml6alYzdzNEb3RFRXNCR2x0N1lheGpLTHFqbmt5X2ZybmtWTlhIbmpZZ1U0LXdoRVN5QWQ3WEJJdXRkX212YjBkanBNUUE0UTJGb1JITXQ1Q3hrNVRkbi04U1FTaHBQanhXMzB3bDh0eFEwdjRkVFJZUzNvN25tU241OE5fTnM5amZZeHpza2Q5a3g1WjBGeTh6SWxnX1VjS0loeVFWd010UzVEc2JNU2wwVWVOMW9SaVd5VjFrWWVZTXZyOTIzNHdkZll2aHl4OXpJWFRSUzRrSXh3?oc=5",
+   "izvor": "The Motley Fool",
+   "chas": "2026-12-18T16:15:01Z",
+   "vazhnost": 3,
+   "za": "лихви",
+   "emisiya": "Google Fed",
+   "chas_ot_iztochnika": true,
+   "duma": "fed",
+   "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
+   "bg": "За вдигане на лихвата от Фед"
+  },
   {
    "zaglavie": "Trump Handpicked Kevin Warsh to Run the Fed. 2 Interest Rate Hikes Later, He’s Already Having Second Thoughts.",
    "vryzka": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxONXk1eXJPSFJpZHNkNkZpMk4xLWpHZkM1d2tfc3FvVEppWHlzR0Ewal9QWlFRMm5hSnNmMjFrazlSLTZscklFZWZJLXZ5c0pPOGtfdXByeTZLdEtCLXNiTzJBaHdjMndKcGx1WUthZHNLRENURTdpX0t2TG9ERDdSUTBIdzI0d0hhaWUzS0hERW5ZUjVmUXZsZnYwTnNZalo5SlpfQ0l0bmpSX01Ea2w0TEFYdWFUVkZjcEQ4Wl9SS0hVREZnWUZIMGV0Nm1ybXVlT1dQNkdOajdaNnBRWEJ5TUZxOE4?oc=5",
@@ -113,19 +156,6 @@
    "bg": "Анализ и прогноза за златото"
   },
   {
-   "zaglavie": "US stocks extend gains after one-day surge",
-   "vryzka": "https://www.ft.com/content/ac21d00c-5b60-4c5b-8d37-207ae080376f?syn-25a6b1a6=1",
-   "izvor": "Financial Times",
-   "chas": "2026-12-18T15:55:10Z",
-   "vazhnost": 1,
-   "za": "общо",
-   "emisiya": "FT пазари",
-   "chas_ot_iztochnika": true,
-   "duma": null,
-   "zashto": null,
-   "bg": "Американските акции се качват"
-  },
-  {
    "zaglavie": "Why Micron’s stock is sliding after earnings — and weighing down the broader AI trade",
    "vryzka": "https://www.marketwatch.com/story/why-microns-stock-is-dropping-after-earnings-and-weighing-down-the-broader-ai-trade-02995046?mod=mw_rss_topstories",
    "izvor": "MarketWatch",
@@ -156,6 +186,19 @@
    "vryzka": "https://finance.yahoo.com/video/great-plains-metals-completes-stage-154034566.html?.tsrc=rss",
    "izvor": "Yahoo Finance",
    "chas": "2026-12-18T15:40:34Z",
+   "vazhnost": 1,
+   "za": "злато",
+   "emisiya": "Yahoo злато",
+   "chas_ot_iztochnika": true,
+   "duma": null,
+   "zashto": null,
+   "bg": null
+  },
+  {
+   "zaglavie": "I just made $55M cash. Here’s what I’m doing with it.",
+   "vryzka": "https://myfirstmillion.videonest.co/videos/2688461/i-just-made-55m-cash-heres-what-im-doing-with-it-EhVKG_uK8Q?.tsrc=rss",
+   "izvor": "Yahoo Finance",
+   "chas": "2026-12-18T15:35:03Z",
    "vazhnost": 1,
    "za": "злато",
    "emisiya": "Yahoo злато",
@@ -922,10 +965,10 @@
    "zaglavie": "Gold News: Fed Rate Hike Outlook and Strong Dollar Pressure Gold Prices",
    "vryzka": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWXNxelViS002T0FRczg2NWV4cXFQVF9qcjl0cVVFUTcwVFZreWJuc1lad0M1UzRWOURwYkRBM1dzQTJOdW96c1IwbVdQVmtuS0hIRllwZnFiZ20talpBNExnbTVzSVkxajZkY0o3MTJGVGYwMGZycDNKYTZhM1B3MWFvSjZMdERUYmQ2MHJUdE1Tb2QySEhPMWxHUGZOZE82X3dsYnhNd1EzaUFhOGlDNkJLeEZuMXJwMGVqcDV3?oc=5",
    "izvor": "FXEmpire",
-   "chas": "2026-12-18T13:39:30Z",
+   "chas": "2026-12-18T13:39:58Z",
    "vazhnost": 3,
    "za": "злато",
-   "emisiya": "Google злато",
+   "emisiya": "Google Fed",
    "chas_ot_iztochnika": true,
    "duma": "fed",
    "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
@@ -1107,7 +1150,7 @@
    "chas": "2026-12-18T12:45:25Z",
    "vazhnost": 3,
    "za": "злато",
-   "emisiya": "Google злато",
+   "emisiya": "Google Fed",
    "chas_ot_iztochnika": true,
    "duma": "fed",
    "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
@@ -2505,45 +2548,6 @@
    "bg": null
   },
   {
-   "zaglavie": "‘Behaviour has to change’: Meg O’Neill’s culture shift inside BP",
-   "vryzka": "https://www.ft.com/content/df921643-402d-4125-86b3-964076b949f1?syn-25a6b1a6=1",
-   "izvor": "Financial Times",
-   "chas": "2026-12-18T05:00:23Z",
-   "vazhnost": 1,
-   "za": "общо",
-   "emisiya": "FT пазари",
-   "chas_ot_iztochnika": true,
-   "duma": null,
-   "zashto": null,
-   "bg": null
-  },
-  {
-   "zaglavie": "‘When something goes wrong, who gets a call?’: Meg O’Neill vows to shake up BP",
-   "vryzka": "https://www.ft.com/content/df921643-402d-4125-86b3-964076b949f1?syn-25a6b1a6=1",
-   "izvor": "Financial Times",
-   "chas": "2026-12-18T05:00:23Z",
-   "vazhnost": 1,
-   "za": "общо",
-   "emisiya": "FT пазари",
-   "chas_ot_iztochnika": true,
-   "duma": null,
-   "zashto": null,
-   "bg": null
-  },
-  {
-   "zaglavie": "‘Behaviour has to change’: Meg O’Neill on BP’s culture shake-up",
-   "vryzka": "https://www.ft.com/content/df921643-402d-4125-86b3-964076b949f1?syn-25a6b1a6=1",
-   "izvor": "Financial Times",
-   "chas": "2026-12-18T05:00:23Z",
-   "vazhnost": 1,
-   "za": "общо",
-   "emisiya": "FT пазари",
-   "chas_ot_iztochnika": true,
-   "duma": null,
-   "zashto": null,
-   "bg": null
-  },
-  {
    "zaglavie": "Bowman, Cross Currents in the U.S. Economy and Outlook for Monetary Policy",
    "vryzka": "https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm",
    "izvor": "Fed",
@@ -2635,6 +2639,6 @@
    "bg": "Съобщение на Фед — централната банка на САЩ"
   }
  ],
- "s_bg_red": 93,
+ "s_bg_red": 95,
  "mahnati_ezik": 0
 }
