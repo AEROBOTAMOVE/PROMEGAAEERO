@@ -1,37 +1,44 @@
 {
- "kogato": "2026-12-18T02:51:17Z",
- "sekundi": 0.56,
+ "kogato": "2026-12-18T03:01:43Z",
+ "sekundi": 12.17,
  "broi": 200,
- "novi_tozi_pyt": 5,
+ "novi_tozi_pyt": 1,
  "iztochnici_ok": [
+  "MarketWatch",
+  "Investing",
+  "Fed всички",
   "Fed политика",
   "Fed речи",
-  "Fed всички",
-  "Investing",
-  "MarketWatch",
-  "CNBC",
-  "Yahoo долар",
-  "Mining.com",
   "Yahoo злато",
+  "Yahoo долар",
+  "CNBC",
   "FT пазари",
-  "Google злато",
-  "Google Fed"
+  "Google злато"
  ],
- "iztochnici_padnali": [],
+ "iztochnici_padnali": [
+  {
+   "ime": "Google Fed",
+   "greshka": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "ime": "Mining.com",
+   "greshka": "TimeoutError: The read operation timed out"
+  }
+ ],
  "belezhki": [
-  "новини · CNBC · 30 бр. за 0.17с",
-  "новини · FT пазари · 25 бр. за 0.43с",
-  "новини · Fed всички · 12 бр. за 0.08с",
-  "новини · Fed политика · 15 бр. за 0.07с",
-  "новини · Fed речи · 15 бр. за 0.07с",
-  "новини · Google Fed · 40 бр. за 0.44с",
-  "новини · Google злато · 40 бр. за 0.49с",
-  "новини · Investing · 10 бр. за 0.09с",
-  "новини · MarketWatch · 10 бр. за 0.15с",
-  "новини · Mining.com · 36 бр. за 0.21с",
-  "новини · Yahoo долар · 15 бр. за 0.19с",
-  "новини · Yahoo злато · 17 бр. за 0.23с",
-  "новини · български ред: 101 от 200 · махнати по език: 0"
+  "новини · CNBC · 30 бр. за 0.28с",
+  "новини · FT пазари · 25 бр. за 0.35с",
+  "новини · Fed всички · 12 бр. за 0.11с",
+  "новини · Fed политика · 15 бр. за 0.12с",
+  "новини · Fed речи · 15 бр. за 0.14с",
+  "новини · Google Fed · ПАДНА: HTTPError: HTTP Error 429: Too Many Requests",
+  "новини · Google злато · 40 бр. за 0.47с",
+  "новини · Investing · 10 бр. за 0.1с",
+  "новини · MarketWatch · 10 бр. за 0.1с",
+  "новини · Mining.com · ПАДНА: TimeoutError: The read operation timed out",
+  "новини · Yahoo долар · 15 бр. за 0.23с",
+  "новини · Yahoo злато · 17 бр. за 0.22с",
+  "новини · български ред: 102 от 200 · махнати по език: 0"
  ],
  "novini": [
   {
@@ -87,13 +94,26 @@
    "bg": "За вдигане на лихвата от Фед"
   },
   {
+   "zaglavie": "Gold Rate Today in Bangalore (18 Dec 2026)",
+   "vryzka": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBIS3F4MDVZR0tIVWlxMVltN080VkdVODBxWk9NTnp2Z2t6ODdyZ2ktSWNjM2RFSWIwWGU5UmZONnVZR1A3MUE5MG55aW5PNkpTRlJyTmVJZlItcmxaUlN4MFFYMVo4X3lFb0lrOWVMdUtnaWs?oc=5",
+   "izvor": "Kotak Neo",
+   "chas": "2026-12-18T02:14:48Z",
+   "vazhnost": 3,
+   "za": "злато",
+   "emisiya": "Google злато",
+   "chas_ot_iztochnika": true,
+   "duma": "rate",
+   "zashto": "Лихвите са прекият съперник на златото: то не носи доход и поевтинява, когато другаде плащат повече.",
+   "bg": "Цената на златото днес"
+  },
+  {
    "zaglavie": "Gold prices hold gains as dollar rally stalls, tech stocks revive risk appetite",
    "vryzka": "https://finance.yahoo.com/markets/commodities/articles/gold-prices-hold-gains-dollar-020949289.html?.tsrc=rss",
    "izvor": "Yahoo Finance",
    "chas": "2026-12-18T02:09:49Z",
    "vazhnost": 2,
    "za": "злато",
-   "emisiya": "Yahoo долар",
+   "emisiya": "Yahoo злато",
    "chas_ot_iztochnika": true,
    "duma": "gold",
    "zashto": "Пряко за златото.",
@@ -137,6 +157,19 @@
    "duma": null,
    "zashto": null,
    "bg": null
+  },
+  {
+   "zaglavie": "Gold Rate Today in Hassan (17 Dec 2026)",
+   "vryzka": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5OXzFxemcyWXdlaXlmRDlEWWFHZlhxZlZDcFRGSllXVlkyYTdVSGJoaUw3Y3JjS2dwR2hBMG5UbE54VWo3ZGp6Unk4VmZKM1JYUVVXcFBsVXdFbkpXTC1QbFR4cjYtWU9BWU15dFY3VQ?oc=5",
+   "izvor": "Kotak Neo",
+   "chas": "2026-12-18T01:48:58Z",
+   "vazhnost": 3,
+   "za": "злато",
+   "emisiya": "Google злато",
+   "chas_ot_iztochnika": true,
+   "duma": "rate",
+   "zashto": "Лихвите са прекият съперник на златото: то не носи доход и поевтинява, когато другаде плащат повече.",
+   "bg": "Цената на златото днес"
   },
   {
    "zaglavie": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
@@ -1177,19 +1210,6 @@
    "duma": "dollar",
    "zashto": "Златото се мери в долари: по-силен долар обикновено значи по-евтино злато.",
    "bg": "Канадският долар и движението на долара"
-  },
-  {
-   "zaglavie": "Gold Rate Today in Bangalore (18 Dec 2026)",
-   "vryzka": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBIS3F4MDVZR0tIVWlxMVltN080VkdVODBxWk9NTnp2Z2t6ODdyZ2ktSWNjM2RFSWIwWGU5UmZONnVZR1A3MUE5MG55aW5PNkpTRlJyTmVJZlItcmxaUlN4MFFYMVo4X3lFb0lrOWVMdUtnaWs?oc=5",
-   "izvor": "Kotak Neo",
-   "chas": "2026-12-17T20:13:36Z",
-   "vazhnost": 3,
-   "za": "злато",
-   "emisiya": "Google злато",
-   "chas_ot_iztochnika": true,
-   "duma": "rate",
-   "zashto": "Лихвите са прекият съперник на златото: то не носи доход и поевтинява, когато другаде плащат повече.",
-   "bg": "Цената на златото днес"
   },
   {
    "zaglavie": "Investors shouldn’t want to wait too long to buy gold in 2027 - Britannia Bullion",
@@ -2531,19 +2551,6 @@
    "bg": null
   },
   {
-   "zaglavie": "Missed RMDs cost Americans over $1 billion a year. Here’s an easy fix.",
-   "vryzka": "https://www.marketwatch.com/story/missed-rmds-cost-americans-over-1-billion-a-year-heres-an-easy-fix-9b3afca5?mod=mw_rss_topstories",
-   "izvor": "MarketWatch",
-   "chas": "2026-12-17T14:27:00Z",
-   "vazhnost": 1,
-   "za": "общо",
-   "emisiya": "MarketWatch",
-   "chas_ot_iztochnika": true,
-   "duma": null,
-   "zashto": null,
-   "bg": null
-  },
-  {
    "zaglavie": "Bowman, Cross Currents in the U.S. Economy and Outlook for Monetary Policy",
    "vryzka": "https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm",
    "izvor": "Fed",
@@ -2602,10 +2609,10 @@
    "chas": "2026-12-09T19:00:00Z",
    "vazhnost": 3,
    "za": "лихви",
-   "emisiya": "Fed политика",
+   "emisiya": "Fed всички",
    "chas_ot_iztochnika": true,
    "duma": "fomc",
-   "zashto": "Решение или изявление на Фед за паричната политика — най-силният лост върху златото.",
+   "zashto": "Съобщение на Фед — лихвите и парите в САЩ стигат до златото.",
    "bg": "Решението на Фед за лихвата (изявлението на FOMC)"
   },
   {
@@ -2615,10 +2622,10 @@
    "chas": "2026-12-09T19:00:00Z",
    "vazhnost": 3,
    "za": "лихви",
-   "emisiya": "Fed политика",
+   "emisiya": "Fed всички",
    "chas_ot_iztochnika": true,
    "duma": "fomc",
-   "zashto": "Решение или изявление на Фед за паричната политика — най-силният лост върху златото.",
+   "zashto": "Съобщение на Фед — лихвите и парите в САЩ стигат до златото.",
    "bg": "Прогнозите на Фед за икономиката и лихвата (FOMC)"
   },
   {
@@ -2635,6 +2642,6 @@
    "bg": "Съобщение на Фед — централната банка на САЩ"
   }
  ],
- "s_bg_red": 101,
+ "s_bg_red": 102,
  "mahnati_ezik": 0
 }
