@@ -1,19 +1,19 @@
 {
- "kogato": "2026-12-18T10:08:31Z",
- "sekundi": 9.27,
+ "kogato": "2026-12-18T10:18:47Z",
+ "sekundi": 9.36,
  "broi": 200,
- "novi_tozi_pyt": 0,
+ "novi_tozi_pyt": 1,
  "iztochnici_ok": [
   "MarketWatch",
-  "Mining.com",
   "Fed всички",
   "Fed речи",
   "Fed политика",
+  "Mining.com",
   "Investing",
-  "Yahoo злато",
   "Yahoo долар",
-  "FT пазари",
-  "CNBC"
+  "Yahoo злато",
+  "CNBC",
+  "FT пазари"
  ],
  "iztochnici_padnali": [
   {
@@ -26,18 +26,18 @@
   }
  ],
  "belezhki": [
-  "новини · CNBC · 30 бр. за 0.46с",
+  "новини · CNBC · 30 бр. за 0.14с",
   "новини · FT пазари · 25 бр. за 0.18с",
   "новини · Fed всички · 12 бр. за 0.03с",
   "новини · Fed политика · 15 бр. за 0.04с",
-  "новини · Fed речи · 15 бр. за 0.04с",
+  "новини · Fed речи · 15 бр. за 0.03с",
   "новини · Google Fed · ПАДНА: HTTPError: HTTP Error 503: Service Unavailable",
   "новини · Google злато · ПАДНА: HTTPError: HTTP Error 503: Service Unavailable",
   "новини · Investing · 10 бр. за 0.06с",
-  "новини · MarketWatch · 10 бр. за 0.02с",
-  "новини · Mining.com · 36 бр. за 0.02с",
-  "новини · Yahoo долар · 14 бр. за 0.12с",
-  "новини · Yahoo злато · 16 бр. за 0.12с",
+  "новини · MarketWatch · 10 бр. за 0.01с",
+  "новини · Mining.com · 36 бр. за 0.04с",
+  "новини · Yahoo долар · 14 бр. за 0.11с",
+  "новини · Yahoo злато · 16 бр. за 0.11с",
   "новини · български ред: 110 от 200 · махнати по език: 0"
  ],
  "novini": [
@@ -45,7 +45,7 @@
    "zaglavie": "The ‘leading indicator of leading indicators’ is flashing warning signs for profit growth next year",
    "vryzka": "https://www.marketwatch.com/story/the-leading-indicator-of-leading-indicators-is-flashing-warning-signs-for-profit-growth-next-year-41e945a5?mod=mw_rss_topstories",
    "izvor": "MarketWatch",
-   "chas": "2026-12-18T09:36:00Z",
+   "chas": "2026-12-18T10:16:00Z",
    "vazhnost": 1,
    "za": "общо",
    "emisiya": "MarketWatch",
@@ -53,6 +53,32 @@
    "duma": null,
    "zashto": null,
    "bg": null
+  },
+  {
+   "zaglavie": "Nike tests Wall Street’s patience with a turnaround that’s taking years to manifest",
+   "vryzka": "https://www.marketwatch.com/story/nikes-earnings-test-wall-streets-patience-with-a-turnaround-thats-taking-years-to-manifest-3f13347a?mod=mw_rss_topstories",
+   "izvor": "MarketWatch",
+   "chas": "2026-12-18T10:14:00Z",
+   "vazhnost": 1,
+   "za": "общо",
+   "emisiya": "MarketWatch",
+   "chas_ot_iztochnika": true,
+   "duma": null,
+   "zashto": null,
+   "bg": null
+  },
+  {
+   "zaglavie": "Why Is Gold Falling and Who’s Selling While Central Banks Buy?",
+   "vryzka": "https://www.investing.com/analysis/why-is-gold-falling-and-whos-selling-while-central-banks-buy-200693854",
+   "izvor": "Investing.com",
+   "chas": "2026-12-18T09:52:00Z",
+   "vazhnost": 2,
+   "za": "злато",
+   "emisiya": "Investing",
+   "chas_ot_iztochnika": true,
+   "duma": "gold",
+   "zashto": "Пряко за златото.",
+   "bg": "Централни банки купуват злато"
   },
   {
    "zaglavie": "The Fed Has Raised Rates Twice Since September 2026, but Probably Not for Your Savings Account. Why?",
@@ -958,7 +984,7 @@
    "chas": "2026-12-18T03:46:35Z",
    "vazhnost": 2,
    "za": "долар",
-   "emisiya": "Yahoo злато",
+   "emisiya": "Yahoo долар",
    "chas_ot_iztochnika": true,
    "duma": "dollar",
    "zashto": "Златото се мери в долари: по-силен долар обикновено значи по-евтино злато.",
@@ -1053,19 +1079,6 @@
    "chas_ot_iztochnika": true,
    "duma": "gold",
    "zashto": "Пряко за златото.",
-   "bg": null
-  },
-  {
-   "zaglavie": "Nike tests Wall Street’s patience with a turnaround that’s taking years to manifest",
-   "vryzka": "https://www.marketwatch.com/story/nikes-earnings-test-wall-streets-patience-with-a-turnaround-thats-taking-years-to-manifest-3f13347a?mod=mw_rss_topstories",
-   "izvor": "MarketWatch",
-   "chas": "2026-12-18T02:46:00Z",
-   "vazhnost": 1,
-   "za": "общо",
-   "emisiya": "MarketWatch",
-   "chas_ot_iztochnika": true,
-   "duma": null,
-   "zashto": null,
    "bg": null
   },
   {
@@ -1166,7 +1179,7 @@
    "chas": "2026-12-18T02:09:49Z",
    "vazhnost": 3,
    "za": "злато",
-   "emisiya": "Yahoo злато",
+   "emisiya": "Yahoo долар",
    "chas_ot_iztochnika": true,
    "duma": "fed",
    "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
@@ -2536,19 +2549,6 @@
    "duma": null,
    "zashto": null,
    "bg": null
-  },
-  {
-   "zaglavie": "Santiment: Bitcoin Could Bottom Before the Fed Starts Cutting Rates",
-   "vryzka": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObUNmdFlZb2tOd01SSFh0Tk1ubjdzQmZDZHpmYnpBTk1aUkpNZVBkZTRjQURXcTFkZkdiaE5zLXNhczJNcnVENk93bVZoZ0JzQkpIZWZxaVhSZ0R0cVg4SnFCSndiQzllUGloODZVOUNKTnB0S1V4dzV2WkZZa0hZS2Qzd1doaGZfOFZlV2hhd2g3dmtYZVFTRUJCN1VVU2g4VUw0?oc=5",
-   "izvor": "Bitcoin News",
-   "chas": "2026-12-17T18:30:00Z",
-   "vazhnost": 3,
-   "za": "лихви",
-   "emisiya": "Google Fed",
-   "chas_ot_iztochnika": true,
-   "duma": "fed",
-   "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
-   "bg": "Биткойн преди решенията на Фед за лихвата"
   },
   {
    "zaglavie": "Bowman, Cross Currents in the U.S. Economy and Outlook for Monetary Policy",
