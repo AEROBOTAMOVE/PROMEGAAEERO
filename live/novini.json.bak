@@ -1,43 +1,52 @@
 {
- "kogato": "2026-12-18T18:36:57Z",
- "sekundi": 0.6,
+ "kogato": "2026-12-18T18:47:04Z",
+ "sekundi": 0.56,
  "broi": 200,
- "novi_tozi_pyt": 0,
+ "novi_tozi_pyt": 2,
  "iztochnici_ok": [
-  "Fed всички",
-  "Fed политика",
-  "Fed речи",
-  "Mining.com",
-  "Investing",
-  "Yahoo злато",
-  "MarketWatch",
-  "Yahoo долар",
-  "FT пазари",
   "Google злато",
-  "CNBC"
+  "Fed речи",
+  "Fed всички",
+  "MarketWatch",
+  "Investing",
+  "Fed политика",
+  "Mining.com",
+  "Yahoo долар",
+  "Yahoo злато",
+  "FT пазари",
+  "CNBC",
+  "Google Fed"
  ],
- "iztochnici_padnali": [
-  {
-   "ime": "Google Fed",
-   "greshka": "HTTPError: HTTP Error 429: Too Many Requests"
-  }
- ],
+ "iztochnici_padnali": [],
  "belezhki": [
-  "новини · CNBC · 30 бр. за 0.54с",
-  "новини · FT пазари · 25 бр. за 0.32с",
-  "новини · Fed всички · 12 бр. за 0.08с",
-  "новини · Fed политика · 15 бр. за 0.13с",
-  "новини · Fed речи · 15 бр. за 0.13с",
-  "новини · Google Fed · ПАДНА: HTTPError: HTTP Error 429: Too Many Requests",
-  "новини · Google злато · 40 бр. за 0.52с",
-  "новини · Investing · 10 бр. за 0.16с",
-  "новини · MarketWatch · 10 бр. за 0.17с",
-  "новини · Mining.com · 36 бр. за 0.16с",
-  "новини · Yahoo долар · 17 бр. за 0.24с",
-  "новини · Yahoo злато · 19 бр. за 0.17с",
-  "новини · български ред: 91 от 200 · махнати по език: 0"
+  "новини · CNBC · 30 бр. за 0.48с",
+  "новини · FT пазари · 25 бр. за 0.36с",
+  "новини · Fed всички · 12 бр. за 0.14с",
+  "новини · Fed политика · 15 бр. за 0.16с",
+  "новини · Fed речи · 15 бр. за 0.1с",
+  "новини · Google Fed · 40 бр. за 0.41с",
+  "новини · Google злато · 40 бр. за 0.08с",
+  "новини · Investing · 10 бр. за 0.14с",
+  "новини · MarketWatch · 10 бр. за 0.13с",
+  "новини · Mining.com · 36 бр. за 0.21с",
+  "новини · Yahoo долар · 17 бр. за 0.29с",
+  "новини · Yahoo злато · 19 бр. за 0.31с",
+  "новини · български ред: 90 от 200 · махнати по език: 0"
  ],
  "novini": [
+  {
+   "zaglavie": "Warren Buffett’s will is full of information — but is it too much information?",
+   "vryzka": "https://www.marketwatch.com/story/warren-buffetts-will-radical-transparency-or-tmi-453164b0?mod=mw_rss_topstories",
+   "izvor": "MarketWatch",
+   "chas": "2026-12-18T18:37:00Z",
+   "vazhnost": 1,
+   "za": "общо",
+   "emisiya": "MarketWatch",
+   "chas_ot_iztochnika": true,
+   "duma": null,
+   "zashto": null,
+   "bg": null
+  },
   {
    "zaglavie": "This app gives strangers a veto over your impulse buys. More than 1 million users have signed up.",
    "vryzka": "https://www.marketwatch.com/story/this-app-gives-strangers-a-veto-over-your-impulse-buys-more-than-1-million-users-have-signed-up-ae254ebe?mod=mw_rss_topstories",
@@ -91,6 +100,19 @@
    "bg": null
   },
   {
+   "zaglavie": "Top Fed official warns of an 'inflationary mindset' as job candidates reject offers over pennies",
+   "vryzka": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWEY3R2ZSOFJpdG16X1ROM2ZhcWMtSWhFVHhNQkl2RU12aUlKemd6bjJZaHh0anpiNFBqbW4xS3oyc2lIYlVsSzZGSnE1NnBodm8zaFhRTlV1UjQtTTV1WXVDcFhodDhORVFTQ2lPaGFER3VKX09UODJ2UW5EWklRazlMQU41YXF5VGNURnJNc3ltYVB6anlyMVdkOVhBaS10TGRqdDhoeEtINW1qUGMyYWxIRQ?oc=5",
+   "izvor": "Fortune",
+   "chas": "2026-12-18T18:17:00Z",
+   "vazhnost": 3,
+   "za": "лихви",
+   "emisiya": "Google Fed",
+   "chas_ot_iztochnika": true,
+   "duma": "fed",
+   "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
+   "bg": "Изказване на член на Фед за инфлацията"
+  },
+  {
    "zaglavie": "We traveled to Italy on a Social Security budget — and saved hundreds using AI",
    "vryzka": "https://www.marketwatch.com/story/how-ai-helped-us-plan-a-trip-to-italy-on-our-social-security-budget-and-save-hundreds-of-dollars-e9d73e0d?mod=mw_rss_topstories",
    "izvor": "MarketWatch",
@@ -118,12 +140,12 @@
   },
   {
    "zaglavie": "Frank Talk: Gold is having its worst year since 2013. so why are Texas, China And Citi’s wealthiest clients buying bars?",
-   "vryzka": "https://www.proactiveinvestors.com/companies/news/1103842/frank-talk-gold-is-having-its-worst-year-since-2013-so-why-are-texas-china-and-citi-s-wealthiest-clients-buying-bars-1103842.html?.tsrc=rss",
-   "izvor": "Yahoo Finance",
+   "vryzka": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOMHVmdkNrWjRveDA1Uzd5VFBMY0FSZzZaWWVDR1lrbkFCZmx6TzhkNWQ5YUJmUjhqWExON193cDAyT1dOZTVYSndnZFVqNlNNYWdOclV1Um5BbVloVFVMd3F5S1c4Z3BLcm10Z3k1Nmk0QzRZd1JYbmlUcEliS0ROeWtPcmZ1RWdvS0V0bFdhSmRJV09DajMyTzZzbGhna29qckxIdi1IaVNPdzhYQVVGdHhKcml6WlBqbTVJNlVqR1VCZzgwc3l4cjM2Y2RoT1dqSnhYU3RIYlhtcW83UWdydjFnc0J0UndGOFNFandiQ3lMY0JOYzJLbTBBcVY1MjNVcFdCdmJrYk4ybmZsQ2Z6MDl5Wktidw?oc=5",
+   "izvor": "Proactive financial news",
    "chas": "2026-12-18T18:02:00Z",
    "vazhnost": 2,
    "za": "злато",
-   "emisiya": "Yahoo злато",
+   "emisiya": "Google злато",
    "chas_ot_iztochnika": true,
    "duma": "gold",
    "zashto": "Пряко за златото.",
@@ -1300,6 +1322,19 @@
    "bg": "Златото и движението на долара"
   },
   {
+   "zaglavie": "Fed’s Williams Says Interest Rates Likely Have to Move Higher",
+   "vryzka": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZHNsRWtDNENQdjhOWXNHUzF1UGEwMEtaR01hQm5Pa29SU2Zvd3B3Q0lXWm1KUlM2cVk1UlI1OXhnUDNMb0tYcXA1Um4yWXRZWXBURzhYcFM4dVp2dGNHdE9hUXFGdURCclBXclQ2ZUZuX2JqRXlwY2VmT0VYZDJvOTNpWTktWEYyMm9oTjNXbzFreUlqM2lGMHdKSGt3cTVpaExXMDRRSkVEMVg0dkNnbEln?oc=5",
+   "izvor": "Bloomberg",
+   "chas": "2026-12-18T14:09:56Z",
+   "vazhnost": 3,
+   "za": "лихви",
+   "emisiya": "Google Fed",
+   "chas_ot_iztochnika": true,
+   "duma": "fed",
+   "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
+   "bg": "Изказване на член на Фед (Williams)"
+  },
+  {
    "zaglavie": "Fed’s Williams Says Rates Likely Have to Move Higher",
    "vryzka": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZHNsRWtDNENQdjhOWXNHUzF1UGEwMEtaR01hQm5Pa29SU2Zvd3B3Q0lXWm1KUlM2cVk1UlI1OXhnUDNMb0tYcXA1Um4yWXRZWXBURzhYcFM4dVp2dGNHdE9hUXFGdURCclBXclQ2ZUZuX2JqRXlwY2VmT0VYZDJvOTNpWTktWEYyMm9oTjNXbzFreUlqM2lGMHdKSGt3cTVpaExXMDRRSkVEMVg0dkNnbEln?oc=5",
    "izvor": "Bloomberg",
@@ -1428,19 +1463,6 @@
    "duma": "fed",
    "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
    "bg": "Изказване на член на Фед (Williams) за вдигане на лихвата и икономиката"
-  },
-  {
-   "zaglavie": "Fed’s Williams Says Interest Rates Likely Have to Move Higher",
-   "vryzka": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYTg4ZXFmaExrVkJfYjltUGRwRXp4eHZiNHFsSmNHRE41cnN4b3RPb09FZHo0UlpGYUtZeXdfVEFRdTJkMlNLTHR6SVozOFJSbUliQ1NHbXBpSWw1V09OYlZ3MDVjTTlVSjVSSmJNVnFqQjVVeXRDYklrWFI5dnpEaGVjLWtYZ09M?oc=5",
-   "izvor": "Yahoo Finance UK",
-   "chas": "2026-12-18T13:51:03Z",
-   "vazhnost": 3,
-   "za": "лихви",
-   "emisiya": "Google Fed",
-   "chas_ot_iztochnika": true,
-   "duma": "fed",
-   "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
-   "bg": "Изказване на член на Фед (Williams)"
   },
   {
    "zaglavie": "Fed’s Williams says current outlook implies higher rates",
@@ -2484,12 +2506,12 @@
   },
   {
    "zaglavie": "Gold Prices Head for Second Weekly Decline as Expectations of Further Federal Reserve Rate Increases Strengthen",
-   "vryzka": "https://investorshub.advfn.com/market-news/article/42150/gold-prices-head-for-second-weekly-decline-as-expectations-of-further-federal-reserve-rate-increases-strengthen?.tsrc=rss",
+   "vryzka": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdXdPVWFSS0NqUkZPWm9lLTJEZENnTXU0SlNzcU91OE42NVZwRmxuZ0NYVUdBeXhlWUF4UVNsZkdDOS1vVUp4aFdPWG5Nd0Q5YnpNb3lKLUo3d0pFb0Z4RndIQmVDUElZNlRudjVkblY1LU5UUkQwM1RyRFZPOTU4czFNQ2V2QklvWHJmaUNDblNMbjRLbmI4Y0RMMEV3T3QzWHc?oc=5",
    "izvor": "Yahoo Finance",
    "chas": "2026-12-18T10:03:10Z",
    "vazhnost": 3,
    "za": "злато",
-   "emisiya": "Yahoo долар",
+   "emisiya": "Google злато",
    "chas_ot_iztochnika": true,
    "duma": "rate",
    "zashto": "Лихвите са прекият съперник на златото: то не носи доход и поевтинява, когато другаде плащат повече.",
@@ -2520,32 +2542,6 @@
    "duma": "fed",
    "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
    "bg": "Златото, очакванията за по-висока лихва от Фед и движението на долара"
-  },
-  {
-   "zaglavie": "Why Is Gold Falling and Who’s Selling While Central Banks Buy?",
-   "vryzka": "https://www.investing.com/analysis/why-is-gold-falling-and-whos-selling-while-central-banks-buy-200693854",
-   "izvor": "Investing.com",
-   "chas": "2026-12-18T09:52:00Z",
-   "vazhnost": 2,
-   "za": "злато",
-   "emisiya": "Investing",
-   "chas_ot_iztochnika": true,
-   "duma": "gold",
-   "zashto": "Пряко за златото.",
-   "bg": "Централни банки купуват злато"
-  },
-  {
-   "zaglavie": "Gold Price Today | Price of Gold Per Ounce | 24 Hour Spot Chart",
-   "vryzka": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBnU2dTNUduLWh4WmxVQy1ndS1jN01abVlCeTNTMnFMbFdmS1d6TnFCekxTZVlXNGtKdnNRN3plT00yZm5LQmh6Rg?oc=5",
-   "izvor": "Kitco",
-   "chas": "2026-12-18T09:45:26Z",
-   "vazhnost": 2,
-   "za": "злато",
-   "emisiya": "Google злато",
-   "chas_ot_iztochnika": true,
-   "duma": "gold",
-   "zashto": "Пряко за златото.",
-   "bg": "Цената на златото днес"
   },
   {
    "zaglavie": "Bowman, Cross Currents in the U.S. Economy and Outlook for Monetary Policy",
@@ -2639,6 +2635,6 @@
    "bg": "Съобщение на Фед — централната банка на САЩ"
   }
  ],
- "s_bg_red": 91,
+ "s_bg_red": 90,
  "mahnati_ezik": 0
 }
