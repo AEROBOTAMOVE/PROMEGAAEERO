@@ -1,39 +1,56 @@
 {
- "kogato": "2026-12-19T22:51:31Z",
- "sekundi": 0.53,
+ "kogato": "2026-12-19T23:01:32Z",
+ "sekundi": 0.64,
  "broi": 200,
- "novi_tozi_pyt": 2,
+ "novi_tozi_pyt": 3,
  "iztochnici_ok": [
-  "Fed всички",
   "Fed речи",
+  "Fed всички",
   "Fed политика",
-  "Yahoo долар",
-  "Yahoo злато",
   "MarketWatch",
   "Investing",
-  "CNBC",
+  "Yahoo злато",
+  "Yahoo долар",
   "Mining.com",
+  "CNBC",
   "Google злато",
-  "Google Fed",
   "FT пазари"
  ],
- "iztochnici_padnali": [],
+ "iztochnici_padnali": [
+  {
+   "ime": "Google Fed",
+   "greshka": "HTTPError: HTTP Error 429: Too Many Requests"
+  }
+ ],
  "belezhki": [
-  "новини · CNBC · 30 бр. за 0.26с",
-  "новини · FT пазари · 25 бр. за 0.47с",
+  "новини · CNBC · 30 бр. за 0.38с",
+  "новини · FT пазари · 25 бр. за 0.58с",
   "новини · Fed всички · 12 бр. за 0.07с",
-  "новини · Fed политика · 15 бр. за 0.07с",
-  "новини · Fed речи · 15 бр. за 0.07с",
-  "новини · Google Fed · 40 бр. за 0.41с",
-  "новини · Google злато · 40 бр. за 0.37с",
-  "новини · Investing · 10 бр. за 0.12с",
-  "новини · MarketWatch · 10 бр. за 0.12с",
-  "новини · Mining.com · 36 бр. за 0.32с",
-  "новини · Yahoo долар · 18 бр. за 0.1с",
-  "новини · Yahoo злато · 15 бр. за 0.11с",
-  "новини · български ред: 115 от 200 · махнати по език: 2"
+  "новини · Fed политика · 15 бр. за 0.08с",
+  "новини · Fed речи · 15 бр. за 0.06с",
+  "новини · Google Fed · ПАДНА: HTTPError: HTTP Error 429: Too Many Requests",
+  "новини · Google злато · 40 бр. за 0.43с",
+  "новини · Investing · 10 бр. за 0.16с",
+  "новини · MarketWatch · 10 бр. за 0.09с",
+  "новини · Mining.com · 36 бр. за 0.31с",
+  "новини · Yahoo долар · 18 бр. за 0.19с",
+  "новини · Yahoo злато · 15 бр. за 0.19с",
+  "новини · български ред: 115 от 200 · махнати по език: 1"
  ],
  "novini": [
+  {
+   "zaglavie": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
+   "vryzka": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
+   "izvor": "MarketWatch",
+   "chas": "2026-12-19T23:00:00Z",
+   "vazhnost": 1,
+   "za": "общо",
+   "emisiya": "MarketWatch",
+   "chas_ot_iztochnika": true,
+   "duma": null,
+   "zashto": null,
+   "bg": null
+  },
   {
    "zaglavie": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
    "vryzka": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
@@ -72,6 +89,19 @@
    "duma": "rate",
    "zashto": "Лихвите са прекият съперник на златото: то не носи доход и поевтинява, когато другаде плащат повече.",
    "bg": "За лихвата на Фед"
+  },
+  {
+   "zaglavie": "Gold Rate Today in Kulgam (20 Dec 2026)",
+   "vryzka": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA4dHg1VFBxR1YyenFFcDQxUlVEbmVkTzFvTWwxZEFja1Q1eEp1Mm90c3JRYk5MY1Qxd1lxcmpfVGQ4UmhQal9Mb3dEVmJHcmhQZXZfNFBHakc0QWpUc082VmI5TlJ1UG5FS1YtbVhSYw?oc=5",
+   "izvor": "Kotak Neo",
+   "chas": "2026-12-19T21:33:17Z",
+   "vazhnost": 3,
+   "za": "злато",
+   "emisiya": "Google злато",
+   "chas_ot_iztochnika": true,
+   "duma": "rate",
+   "zashto": "Лихвите са прекият съперник на златото: то не носи доход и поевтинява, когато другаде плащат повече.",
+   "bg": "Цената на златото днес"
   },
   {
    "zaglavie": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
@@ -136,6 +166,19 @@
    "chas_ot_iztochnika": true,
    "duma": "fed",
    "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
+   "bg": "Цената на златото днес"
+  },
+  {
+   "zaglavie": "Gold Rate Today in Karnataka (19 Dec 2026)",
+   "vryzka": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBUWVZlN0lfeFdjWHhNbU5STTQwV1pvZWRydWQwUmZ5V3JaX0hkcmw4VnVSczluU1lqRlRoWnBEVGFrRVBkTkduTVFjd1dYcGtmSHdMSWRoVTZEWlVaRkxVWWxmckxSSDc1MnV4aW5Pb1Y2R0E?oc=5",
+   "izvor": "Kotak Neo",
+   "chas": "2026-12-19T20:28:35Z",
+   "vazhnost": 3,
+   "za": "злато",
+   "emisiya": "Google злато",
+   "chas_ot_iztochnika": true,
+   "duma": "rate",
+   "zashto": "Лихвите са прекият съперник на златото: то не носи доход и поевтинява, когато другаде плащат повече.",
    "bg": "Цената на златото днес"
   },
   {
@@ -1042,7 +1085,7 @@
    "chas": "2026-12-19T13:00:00Z",
    "vazhnost": 2,
    "za": "лихви",
-   "emisiya": "Yahoo долар",
+   "emisiya": "Yahoo злато",
    "chas_ot_iztochnika": true,
    "duma": "treasury",
    "zashto": "Доходността на американския дълг е прякото сравнение за златото — качи ли се тя, златото обикновено пада.",
@@ -1328,7 +1371,7 @@
    "chas": "2026-12-19T10:50:00Z",
    "vazhnost": 2,
    "za": "злато",
-   "emisiya": "Yahoo долар",
+   "emisiya": "Yahoo злато",
    "chas_ot_iztochnika": true,
    "duma": "gold",
    "zashto": "Пряко за златото.",
@@ -2492,45 +2535,6 @@
    "bg": null
   },
   {
-   "zaglavie": "Binance to accept USDC for its 24/7 traditional asset contracts",
-   "vryzka": "https://www.thestreet.com/crypto/markets/binance-to-accept-usdc-for-its-24-7-traditional-asset-contracts?.tsrc=rss",
-   "izvor": "Yahoo Finance",
-   "chas": "2026-12-18T21:06:53Z",
-   "vazhnost": 2,
-   "za": "злато",
-   "emisiya": "Yahoo злато",
-   "chas_ot_iztochnika": true,
-   "duma": "gold",
-   "zashto": "Пряко за златото.",
-   "bg": null
-  },
-  {
-   "zaglavie": "US stocks extend gains after one-day surge",
-   "vryzka": "https://www.ft.com/content/ac21d00c-5b60-4c5b-8d37-207ae080376f?syn-25a6b1a6=1",
-   "izvor": "Financial Times",
-   "chas": "2026-12-18T21:06:15Z",
-   "vazhnost": 1,
-   "za": "общо",
-   "emisiya": "FT пазари",
-   "chas_ot_iztochnika": true,
-   "duma": null,
-   "zashto": null,
-   "bg": "Американските акции се качват"
-  },
-  {
-   "zaglavie": "Gold Price Today on December 18, 2026",
-   "vryzka": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOYm5sbi15Y1VhT3ppZmlXaVFaMkx1WnhRS1lmWEoycV9sZGdtQVE2bWRnZkFzNUcyLWF2N19DWTJrQjliWXJFTkJmRHU0dGNhQ3NyQndBRkVFSHNRcXJTREZwZm5TNWJyRHliN3R0ZTVscWczTUNhT2ZVZXhydnBHOGUxLVpNeE5JVHQxVHMzQnp2T3NKcVlFWWM2dF9yVmFobm1v?oc=5",
-   "izvor": "USA Today",
-   "chas": "2026-12-18T21:04:00Z",
-   "vazhnost": 2,
-   "za": "злато",
-   "emisiya": "Google злато",
-   "chas_ot_iztochnika": true,
-   "duma": "gold",
-   "zashto": "Пряко за златото.",
-   "bg": "Цената на златото днес"
-  },
-  {
    "zaglavie": "Bowman, Opening Remarks",
    "vryzka": "https://www.federalreserve.gov/newsevents/speech/bowman20261218a.htm",
    "izvor": "Fed",
@@ -2636,5 +2640,5 @@
   }
  ],
  "s_bg_red": 115,
- "mahnati_ezik": 2
+ "mahnati_ezik": 1
 }
