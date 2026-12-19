@@ -1,39 +1,56 @@
 {
- "kogato": "2026-12-19T21:15:30Z",
- "sekundi": 0.53,
+ "kogato": "2026-12-19T21:31:14Z",
+ "sekundi": 0.69,
  "broi": 200,
  "novi_tozi_pyt": 1,
  "iztochnici_ok": [
-  "Google злато",
   "Fed политика",
-  "Fed речи",
   "Fed всички",
+  "Fed речи",
   "Yahoo долар",
   "Yahoo злато",
-  "Investing",
   "MarketWatch",
-  "CNBC",
-  "Mining.com",
+  "Investing",
   "FT пазари",
-  "Google Fed"
+  "CNBC",
+  "Google Fed",
+  "Mining.com"
  ],
- "iztochnici_padnali": [],
+ "iztochnici_padnali": [
+  {
+   "ime": "Google злато",
+   "greshka": "HTTPError: HTTP Error 429: Too Many Requests"
+  }
+ ],
  "belezhki": [
-  "новини · CNBC · 30 бр. за 0.26с",
-  "новини · FT пазари · 25 бр. за 0.37с",
-  "новини · Fed всички · 12 бр. за 0.08с",
-  "новини · Fed политика · 15 бр. за 0.08с",
-  "новини · Fed речи · 15 бр. за 0.08с",
-  "новини · Google Fed · 40 бр. за 0.4с",
-  "новини · Google злато · 40 бр. за 0.05с",
-  "новини · Investing · 10 бр. за 0.11с",
-  "новини · MarketWatch · 10 бр. за 0.23с",
-  "новини · Mining.com · 36 бр. за 0.3с",
-  "новини · Yahoo долар · 18 бр. за 0.1с",
+  "новини · CNBC · 30 бр. за 0.39с",
+  "новини · FT пазари · 25 бр. за 0.36с",
+  "новини · Fed всички · 12 бр. за 0.06с",
+  "новини · Fed политика · 15 бр. за 0.06с",
+  "новини · Fed речи · 15 бр. за 0.05с",
+  "новини · Google Fed · 40 бр. за 0.36с",
+  "новини · Google злато · ПАДНА: HTTPError: HTTP Error 429: Too Many Requests",
+  "новини · Investing · 10 бр. за 0.19с",
+  "новини · MarketWatch · 10 бр. за 0.11с",
+  "новини · Mining.com · 36 бр. за 0.64с",
+  "новини · Yahoo долар · 18 бр. за 0.09с",
   "новини · Yahoo злато · 16 бр. за 0.1с",
-  "новини · български ред: 112 от 200 · махнати по език: 2"
+  "новини · български ред: 113 от 200 · махнати по език: 1"
  ],
  "novini": [
+  {
+   "zaglavie": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+   "vryzka": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+   "izvor": "MarketWatch",
+   "chas": "2026-12-19T21:30:00Z",
+   "vazhnost": 1,
+   "za": "общо",
+   "emisiya": "MarketWatch",
+   "chas_ot_iztochnika": true,
+   "duma": null,
+   "zashto": null,
+   "bg": null
+  },
   {
    "zaglavie": "Fed to Look Beyond Moderation in Preferred Inflation Gauge",
    "vryzka": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcEhmNDlQY1pEd2xBelRNYkxqSmFuTE91ZU9fVFFlcTNYd3FrNlkxaXNSd0Z4MFpPU3B2ZWlWb1RCcUtFUDBWbklKOVYxNHluVGVQMlR1REowVkxVNEkwZXU5aUNFU0Z6MFF4SExMdERYWUpTNHpUUHd1cG1IbTVodmMyLWxvMVU5emlxSm1CMDFSY1JoajZvTGFJQWJTTHhQWld1c0pJNlZsZ0NXS1E?oc=5",
@@ -54,7 +71,7 @@
    "chas": "2026-12-19T20:54:08Z",
    "vazhnost": 3,
    "za": "злато",
-   "emisiya": "Google злато",
+   "emisiya": "Google Fed",
    "chas_ot_iztochnika": true,
    "duma": "fed",
    "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
@@ -685,19 +702,6 @@
    "bg": "За лихвата на Фед"
   },
   {
-   "zaglavie": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-   "vryzka": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-   "izvor": "MarketWatch",
-   "chas": "2026-12-19T14:30:00Z",
-   "vazhnost": 1,
-   "za": "общо",
-   "emisiya": "MarketWatch",
-   "chas_ot_iztochnika": true,
-   "duma": null,
-   "zashto": null,
-   "bg": null
-  },
-  {
    "zaglavie": "US soldier who bet on Maduro capture convicted in Polymarket trading case",
    "vryzka": "https://www.ft.com/content/3178036f-87d0-46f1-a764-baf274cf7a27?syn-25a6b1a6=1",
    "izvor": "Financial Times",
@@ -945,19 +949,6 @@
    "bg": "Златото поевтинява"
   },
   {
-   "zaglavie": "A cache of Trump gold coins sold for more than twice their value at auction",
-   "vryzka": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOV01BN09hNE93WkpTWlpiV19LcVVWTHhQMHdodVQ0ZWRKMDFsYjhUb0thS0t3RHQwbnBqX01QZ25jLVdYV2lFM1c5VVJObC1hWnZJbC1iRzM4ZTNvejlnbnJNMDZuRkdfVDlrUUNvOC01YURoUWxNY1BRblV1dUxfbW9nSGQ1clVGajl2VVBYUWFrODR5Sk1XWFU4MFY2WC1QLVdlb0E0SVJhdmdKSzVWeHBR0gHGAUFVX3lxTE56cXRjSU1WWHZYMWFDU0E1ZzZLV3Bob3hqOWtadXpkUjhsVmtGdFJaZU9VWUY2MlVpdW1tVWdteUdsOWJkTTV3Z1lJOWtyak1DS1dUUzgxaUtZWmZfdVZFWHYtb2dfa21kdUVlTXJTcWhfRDNWNExWbUdkN2xZekRrRER2d1hZZ2VndElkUTZ5YWpPcS1SZWJRenhsUmFrZUVpb3JQQnhNa1J0VkdCdTBGZl9QQWFZY1lsSmV6ejZfTlZHem8wUQ?oc=5",
-   "izvor": "AL.com",
-   "chas": "2026-12-19T13:00:00Z",
-   "vazhnost": 2,
-   "za": "злато",
-   "emisiya": "Google злато",
-   "chas_ot_iztochnika": true,
-   "duma": "gold",
-   "zashto": "Пряко за златото.",
-   "bg": null
-  },
-  {
    "zaglavie": "Former SEC branch chief: Who regulates the government when it buys stocks?",
    "vryzka": "https://finance.yahoo.com/economy/policy/articles/former-sec-branch-chief-regulates-130000461.html?.tsrc=rss",
    "izvor": "Yahoo Finance",
@@ -981,6 +972,19 @@
    "chas_ot_iztochnika": true,
    "duma": "fed",
    "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
+   "bg": null
+  },
+  {
+   "zaglavie": "A cache of Trump gold coins sold for more than twice their value at auction",
+   "vryzka": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOV01BN09hNE93WkpTWlpiV19LcVVWTHhQMHdodVQ0ZWRKMDFsYjhUb0thS0t3RHQwbnBqX01QZ25jLVdYV2lFM1c5VVJObC1hWnZJbC1iRzM4ZTNvejlnbnJNMDZuRkdfVDlrUUNvOC01YURoUWxNY1BRblV1dUxfbW9nSGQ1clVGajl2VVBYUWFrODR5Sk1XWFU4MFY2WC1QLVdlb0E0SVJhdmdKSzVWeHBR0gHGAUFVX3lxTE56cXRjSU1WWHZYMWFDU0E1ZzZLV3Bob3hqOWtadXpkUjhsVmtGdFJaZU9VWUY2MlVpdW1tVWdteUdsOWJkTTV3Z1lJOWtyak1DS1dUUzgxaUtZWmZfdVZFWHYtb2dfa21kdUVlTXJTcWhfRDNWNExWbUdkN2xZekRrRER2d1hZZ2VndElkUTZ5YWpPcS1SZWJRenhsUmFrZUVpb3JQQnhNa1J0VkdCdTBGZl9QQWFZY1lsSmV6ejZfTlZHem8wUQ?oc=5",
+   "izvor": "AL.com",
+   "chas": "2026-12-19T13:00:00Z",
+   "vazhnost": 2,
+   "za": "злато",
+   "emisiya": "Google злато",
+   "chas_ot_iztochnika": true,
+   "duma": "gold",
+   "zashto": "Пряко за златото.",
    "bg": null
   },
   {
@@ -1231,13 +1235,13 @@
    "bg": "Златото, очакванията за по-висока лихва от Фед и движението на долара"
   },
   {
-   "zaglavie": "Gold ETFs pulled in $50 billion from U.S. investors in 2025 while bar and coin demand fell 25%",
-   "vryzka": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5CMjM1dlhzRUhRMlZfMEdfSkJnS3BVR2RJRGFtOFdUaTlXTUE3UU1XbDQ5eEZkR1ZuOWVqOTg3MFFwZUVXeEo0V0Zld3BlcVNoZm9uY184RkNiR20yYVpxdUxVcXN4TXpHVWE5a3JwRmE0bkhzdkFMbDAzVQ?oc=5",
-   "izvor": "Fortune",
+   "zaglavie": "Gold ETFs pulled in $50 billion from U.S. investors in 2025, while bar and coin demand fell 25%",
+   "vryzka": "https://finance.yahoo.com/markets/commodities/articles/gold-etfs-pulled-50-billion-105000133.html?.tsrc=rss",
+   "izvor": "Yahoo Finance",
    "chas": "2026-12-19T10:50:00Z",
    "vazhnost": 2,
    "za": "злато",
-   "emisiya": "Google злато",
+   "emisiya": "Yahoo долар",
    "chas_ot_iztochnika": true,
    "duma": "gold",
    "zashto": "Пряко за златото.",
@@ -1393,7 +1397,7 @@
    "chas": "2026-12-19T06:56:40Z",
    "vazhnost": 3,
    "za": "злато",
-   "emisiya": "Google злато",
+   "emisiya": "Google Fed",
    "chas_ot_iztochnika": true,
    "duma": "fed",
    "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
@@ -1589,19 +1593,6 @@
    "vazhnost": 2,
    "za": "злато",
    "emisiya": "Yahoo злато",
-   "chas_ot_iztochnika": true,
-   "duma": "gold",
-   "zashto": "Пряко за златото.",
-   "bg": null
-  },
-  {
-   "zaglavie": "I-80 Gold’s Cove capital cost more than doubles",
-   "vryzka": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBSb2ZtMzMyNlRCRjNiSGdRZmpWS0RzZllZTEdwZ2hZTnRYZTVXOG1qQVhJaHhwQmF4OVhtMmxuSFRDcG5SM2RxY1VaWUo0WHhCVDg4RmMwdEM5cVRGdnFLbUQwUFBaVVV1UjNNV1JEVEw2eEJUemMtOG1B?oc=5",
-   "izvor": "Mining.com",
-   "chas": "2026-12-19T04:14:52Z",
-   "vazhnost": 2,
-   "za": "злато",
-   "emisiya": "Google злато",
    "chas_ot_iztochnika": true,
    "duma": "gold",
    "zashto": "Пряко за златото.",
@@ -1848,7 +1839,7 @@
    "chas": "2026-12-19T01:38:32Z",
    "vazhnost": 3,
    "za": "злато",
-   "emisiya": "Google злато",
+   "emisiya": "Google Fed",
    "chas_ot_iztochnika": true,
    "duma": "fed",
    "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
@@ -2531,6 +2522,19 @@
    "bg": null
   },
   {
+   "zaglavie": "Dollar Finishes Higher and Gold Slides on Hawkish Fed Comments",
+   "vryzka": "https://www.barchart.com/story/news/9355507/dollar-finishes-higher-and-gold-slides-on-hawkish-fed-comments?.tsrc=rss",
+   "izvor": "Yahoo Finance",
+   "chas": "2026-12-18T20:33:47Z",
+   "vazhnost": 3,
+   "za": "злато",
+   "emisiya": "Yahoo долар",
+   "chas_ot_iztochnika": true,
+   "duma": "fed",
+   "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
+   "bg": "Доларът поскъпва на фона на изказванията на членове на Фед"
+  },
+  {
    "zaglavie": "Bowman, Opening Remarks",
    "vryzka": "https://www.federalreserve.gov/newsevents/speech/bowman20261218a.htm",
    "izvor": "Fed",
@@ -2635,6 +2639,6 @@
    "bg": "Съобщение на Фед — централната банка на САЩ"
   }
  ],
- "s_bg_red": 112,
- "mahnati_ezik": 2
+ "s_bg_red": 113,
+ "mahnati_ezik": 1
 }
