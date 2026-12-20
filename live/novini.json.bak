@@ -1,39 +1,56 @@
 {
- "kogato": "2026-12-20T23:06:08Z",
- "sekundi": 0.53,
+ "kogato": "2026-12-20T23:16:36Z",
+ "sekundi": 0.59,
  "broi": 200,
- "novi_tozi_pyt": 1,
+ "novi_tozi_pyt": 0,
  "iztochnici_ok": [
-  "MarketWatch",
-  "Fed политика",
   "Fed речи",
-  "Fed всички",
+  "Fed политика",
+  "MarketWatch",
+  "CNBC",
   "Investing",
-  "Mining.com",
   "Yahoo долар",
   "Yahoo злато",
-  "CNBC",
+  "Mining.com",
   "FT пазари",
   "Google Fed",
   "Google злато"
  ],
- "iztochnici_padnali": [],
+ "iztochnici_padnali": [
+  {
+   "ime": "Fed всички",
+   "greshka": "HTTPError: HTTP Error 404: Not Found"
+  }
+ ],
  "belezhki": [
-  "новини · CNBC · 30 бр. за 0.21с",
-  "новини · FT пазари · 25 бр. за 0.25с",
-  "новини · Fed всички · 12 бр. за 0.07с",
+  "новини · CNBC · 30 бр. за 0.11с",
+  "новини · FT пазари · 25 бр. за 0.28с",
+  "новини · Fed всички · ПАДНА: HTTPError: HTTP Error 404: Not Found",
   "новини · Fed политика · 15 бр. за 0.06с",
-  "новини · Fed речи · 15 бр. за 0.06с",
-  "новини · Google Fed · 40 бр. за 0.37с",
-  "новини · Google злато · 40 бр. за 0.45с",
+  "новини · Fed речи · 15 бр. за 0.05с",
+  "новини · Google Fed · 40 бр. за 0.44с",
+  "новини · Google злато · 40 бр. за 0.54с",
   "новини · Investing · 10 бр. за 0.12с",
-  "новини · MarketWatch · 10 бр. за 0.05с",
-  "новини · Mining.com · 36 бр. за 0.13с",
-  "новини · Yahoo долар · 18 бр. за 0.15с",
+  "новини · MarketWatch · 10 бр. за 0.06с",
+  "новини · Mining.com · 36 бр. за 0.2с",
+  "новини · Yahoo долар · 18 бр. за 0.17с",
   "новини · Yahoo злато · 16 бр. за 0.17с",
   "новини · български ред: 141 от 200 · махнати по език: 1"
  ],
  "novini": [
+  {
+   "zaglavie": "Gold Price Forecast: Strong Dollar Raises Risk of Another Selloff",
+   "vryzka": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNR3dUY3l2NDh1M0ZUOEppaDkzdUVfZjJKN0k2TXhjaXdKY09JMlI1c0daMnpGdUIyWElfdjdmN1MyWFJac0dlYzVLbFVWX1dxWUMyUThFTTFIZWNoOW1vbktMaDNUVzAxWWtna2owT1dLSi16X1p1VDFTQVRFZ2lEekRZU1ZHOEQ4WW10bThqc2thRG1CSTJLdlJoUERDU3V3QmMwVV9tWjk4Ym5DaXF4a0dORlJydw?oc=5",
+   "izvor": "FXEmpire",
+   "chas": "2026-12-20T23:06:11Z",
+   "vazhnost": 2,
+   "za": "злато",
+   "emisiya": "Google злато",
+   "chas_ot_iztochnika": true,
+   "duma": "gold",
+   "zashto": "Пряко за златото.",
+   "bg": "Анализ и прогноза за златото"
+  },
   {
    "zaglavie": "Stronger dollar keeps gold from making headway",
    "vryzka": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVDlodS1qUU5ud1RNYUZuVXYxUDRoQmFxMmpIdjFjU3FZNWpqVlBaRVQ3YWYyZTNkb2tjMVctMldvczl6OVZJRGRONzRBWXdkSzllMHViV25QYzNoYjd3UmNEZGpvM1BPNE9vZHZ5b3ljMS1wc2E5dXZaR2lWc21Cd3R2OXZFWFFTdkxQOGRrNkh5UzZENi15YWNUY2tVMWxn?oc=5",
@@ -98,19 +115,6 @@
    "duma": "rate",
    "zashto": "Лихвите са прекият съперник на златото: то не носи доход и поевтинява, когато другаде плащат повече.",
    "bg": "Цената на златото днес"
-  },
-  {
-   "zaglavie": "Gold Price Forecast: Strong Dollar Raises Risk of Another Selloff",
-   "vryzka": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNR3dUY3l2NDh1M0ZUOEppaDkzdUVfZjJKN0k2TXhjaXdKY09JMlI1c0daMnpGdUIyWElfdjdmN1MyWFJac0dlYzVLbFVWX1dxWUMyUThFTTFIZWNoOW1vbktMaDNUVzAxWWtna2owT1dLSi16X1p1VDFTQVRFZ2lEekRZU1ZHOEQ4WW10bThqc2thRG1CSTJLdlJoUERDU3V3QmMwVV9tWjk4Ym5DaXF4a0dORlJydw?oc=5",
-   "izvor": "FXEmpire",
-   "chas": "2026-12-20T21:05:29Z",
-   "vazhnost": 2,
-   "za": "злато",
-   "emisiya": "Google злато",
-   "chas_ot_iztochnika": true,
-   "duma": "gold",
-   "zashto": "Пряко за златото.",
-   "bg": "Анализ и прогноза за златото"
   },
   {
    "zaglavie": "Dubai’s New Stablecoin Rules Could Give RLUSD an Edge Over USDT. What Does It Mean for XRP?",
@@ -894,8 +898,8 @@
   },
   {
    "zaglavie": "Fed Rate Hike Keeps Mortgages Over 7%, Leaving Houston Sellers Outnumbering Buyers",
-   "vryzka": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOYm03UEMwd1ZiM3pzRXZQV0h1SEJOTE55allNZkVkN0FyX01fMnppcG5BelNENEdtMlc4MTZROVFPUV91d1VYQ281ZXB4c2c1VzdYSnJ0WG1xS3JncUtKT2lFeXQ4bTJHS0lhUlpFX1dOLUZVNmMyRDkwcmlmM0lsMm5MdVVUT3Zid2hORE9XV29BalB6S2RjOVZZSlNJWWZhUHY2LWtmVnVkLXFsbUJ3UTJaeVliQWEzX0N5YU9OOWdHX2lYVFE?oc=5",
-   "izvor": "EIN Presswire",
+   "vryzka": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQb291cFl5M1M4UXJ4N3E4b1h3aEJrTERkZUVIbjh4cVdHZTR2T0dpTV81NUQ2T1JJcERrMVh4VV9GVDFmbWlYdlh0VTNBMTVKQ0lrbXlPdjZTS1F1M0dDZGllWnlQalR3bjhlV25IRG16N1VFNmktdW8xcXRnRGJQVFE0Zzk2MzFCNGFYcjhxVnJpck9kMFJwM2xGUExDOGQyTm5iNy1SWElzMWxaN29Pc0ppWkl3aG0yVDN4eTZ5TQ?oc=5",
+   "izvor": "EIN News",
    "chas": "2026-12-20T14:44:00Z",
    "vazhnost": 3,
    "za": "лихви",
@@ -1011,9 +1015,9 @@
   },
   {
    "zaglavie": "Will Higher Interest Rates Trigger a Bear Market in 2027? Here's What History Says.",
-   "vryzka": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQZEp6UTkxa1dmQWNJUFl2cG9fUm9iMlp2bF9jcGFQTUdCUHpPaE9ZbHE5dVJkSFJwY19pN3JjN000VWNIaXFDVVhhUlZhMXUxdV9jTG9KclVPbEhTVlVHa0FoVEZiYnJFRjR6MzZfQUo4ZGp1VjVUSWJTV0ZGOGlxUkpNc2p3eUFqWDBKcjF4bXVTRy1yMHNyVWxTZmhYd09mWlA0RGhMd0RIWVBMaW9lUnB0WXZYamN1RzZiMzVvbnplRUpBTVdjVEgyaXJ0VXJtUU9VY3ZONXFkNXpuVHpLbFNfMWgzNGpJcWVTVzVrSDdlUkFWT2xMWWJncw?oc=5",
+   "vryzka": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPMnRMRlZOeHRiQlY1UGdLeXlDX0ZiRkdnZVZYTDVVcWg5OHgwbFJxU0U4R1hUMzZaWXN3ODk1eWpqaGtBMHR2d1d3bzNia0JyNjZZTWtKN3hTQ2RfVXhNMnBOQ0h0S2tUWnZlM3JfOWk3RWtoSUMxMm1iRnhzVWRvNFhRNjJaOFAtaWVPdUFVaDQ4amFlMEFtTl9aWU1WbE12MVhaUC1fZGxsWE81S251ZVprdkdxb0ZqX0k3TjFLRVNYOTcwSzZpWjAtS3FjMHFDR3BBX0RmOUR5SHlhQ0VtUENxblZaeU1kYTloUFdnMFdsZ1U4UXN1aQ?oc=5",
    "izvor": "The Globe and Mail",
-   "chas": "2026-12-20T13:49:30Z",
+   "chas": "2026-12-20T13:58:23Z",
    "vazhnost": 3,
    "za": "лихви",
    "emisiya": "Google Fed",
