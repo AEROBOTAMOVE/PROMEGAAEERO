@@ -1,37 +1,44 @@
 {
- "kogato": "2026-12-21T13:50:50Z",
- "sekundi": 0.44,
+ "kogato": "2026-12-21T14:01:23Z",
+ "sekundi": 0.64,
  "broi": 200,
  "novi_tozi_pyt": 0,
  "iztochnici_ok": [
-  "MarketWatch",
-  "Fed речи",
-  "Google злато",
-  "Yahoo долар",
-  "Yahoo злато",
-  "Investing",
   "Fed всички",
+  "Fed речи",
   "Fed политика",
+  "Investing",
   "Mining.com",
+  "Yahoo долар",
   "CNBC",
-  "FT пазари",
-  "Google Fed"
+  "Yahoo злато",
+  "MarketWatch",
+  "FT пазари"
  ],
- "iztochnici_padnali": [],
+ "iztochnici_padnali": [
+  {
+   "ime": "Google злато",
+   "greshka": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "ime": "Google Fed",
+   "greshka": "HTTPError: HTTP Error 429: Too Many Requests"
+  }
+ ],
  "belezhki": [
-  "новини · CNBC · 30 бр. за 0.21с",
-  "новини · FT пазари · 25 бр. за 0.29с",
-  "новини · Fed всички · 12 бр. за 0.14с",
-  "новини · Fed политика · 15 бр. за 0.14с",
-  "новини · Fed речи · 15 бр. за 0.04с",
-  "новини · Google Fed · 40 бр. за 0.36с",
-  "новини · Google злато · 40 бр. за 0.05с",
+  "новини · CNBC · 30 бр. за 0.15с",
+  "новини · FT пазари · 25 бр. за 0.53с",
+  "новини · Fed всички · 12 бр. за 0.08с",
+  "новини · Fed политика · 15 бр. за 0.08с",
+  "новини · Fed речи · 15 бр. за 0.08с",
+  "новини · Google Fed · ПАДНА: HTTPError: HTTP Error 429: Too Many Requests",
+  "новини · Google злато · ПАДНА: HTTPError: HTTP Error 429: Too Many Requests",
   "новини · Investing · 10 бр. за 0.11с",
-  "новини · MarketWatch · 10 бр. за 0.03с",
-  "новини · Mining.com · 36 бр. за 0.14с",
-  "новини · Yahoo долар · 17 бр. за 0.1с",
-  "новини · Yahoo злато · 20 бр. за 0.1с",
-  "новини · български ред: 113 от 200 · махнати по език: 3"
+  "новини · MarketWatch · 10 бр. за 0.17с",
+  "новини · Mining.com · 36 бр. за 0.13с",
+  "новини · Yahoo долар · 17 бр. за 0.16с",
+  "новини · Yahoo злато · 20 бр. за 0.17с",
+  "новини · български ред: 113 от 200 · махнати по език: 0"
  ],
  "novini": [
   {
@@ -204,19 +211,6 @@
    "bg": "Тръмп и лихвата на Фед"
   },
   {
-   "zaglavie": "Andean Precious Metals Reports Updated Technical Studies for the Golden Queen Mine",
-   "vryzka": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOT1hnQUJHa2dzajNlRTJCTFIzOXlDSWFiMExubmhDaDNLQUQzbjBwQjYxRXVfb1NSdjZybGpqU0xlNF9uQWdfYVQwc0RsNUhrY1ZrSjJtejl1T1NUQlIwZEh0UjlIakFxdlo2VEJpZFNrSEpLelJFVzRNZm5OSFUxdTJtNEI1UVBlQmU1bG03Nk5jN1JvSzlKSi1tN0poNVlDRjVqNzA4eFZRcFQ3MHJ2eldaaFZESWtIblllcXN0WXA1cWRMWTRheHBnSXJ2MjFlR1dJR3RGTTJtelUt?oc=5",
-   "izvor": "Morningstar",
-   "chas": "2026-12-21T12:30:00Z",
-   "vazhnost": 1,
-   "za": "злато",
-   "emisiya": "Google злато",
-   "chas_ot_iztochnika": true,
-   "duma": null,
-   "zashto": null,
-   "bg": null
-  },
-  {
    "zaglavie": "Goldsky Resources Commences Preliminary Economic Assessment for the Barsele Gold Project in Sweden",
    "vryzka": "https://finance.yahoo.com/news/goldsky-resources-commences-preliminary-economic-123000397.html?.tsrc=rss",
    "izvor": "Yahoo Finance",
@@ -282,6 +276,19 @@
    "bg": null
   },
   {
+   "zaglavie": "Andean Precious Metals Reports Updated Technical Studies for the Golden Queen Mine",
+   "vryzka": "https://finance.yahoo.com/markets/commodities/articles/andean-precious-metals-reports-updated-123000175.html?.tsrc=rss",
+   "izvor": "Yahoo Finance",
+   "chas": "2026-12-21T12:30:00Z",
+   "vazhnost": 1,
+   "za": "злато",
+   "emisiya": "Yahoo злато",
+   "chas_ot_iztochnika": true,
+   "duma": null,
+   "zashto": null,
+   "bg": null
+  },
+  {
    "zaglavie": "Trump economic adviser is pre-blaming the Federal Reserve for a possible recession next year",
    "vryzka": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPT1hyRzBoc3RhbzFrTklRT2xRdTRmOXJibVk4RUxoeUJkenl6ZDdJbXhGVldvd3Q5emNsdUNTZ05URzBza3Z3eHg2eDlMaEJNVHRhR3Y0TkNVZ2k3YzRGX1hFaTYtX3o3eU4wYm9OeEJuOUhxdjRZTlc2MG53Z1ZWbXhRTHdEOWFibnc3UDdoaU9FbHJHSVFNY1o1cWtoeEpI?oc=5",
    "izvor": "Yahoo Finance",
@@ -296,12 +303,12 @@
   },
   {
    "zaglavie": "Gold prices today, Monday, December 21, 2026: Gold prices down nearly 16% year over year this morning",
-   "vryzka": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNeTBUQ2Q2a1ZjT3B0RzVJSDRieTV0TXg3M3ZvUDlIdTZnRlNPREhtVXFKSUpocHpuV2FhZVJNNldzNEVndUNpVlVWVVFoS0lReU4xZUc0bmlCMmJSSUp6aG9qSFFQRU5WMjAyRnNQSEc4akRyVW5WV3FVb1YxbmROUUVFeE9EQnNzSFFCLWRvV0JJQ0RqWHFleHN4WWw1TTFzS3NGOHI4Y2hSdFN0Vk80d21MbmRubmJreWx1ZkJLcTZCQmw1bkNKdmhtQVRZSzkwalczV1BWLXpCYXRuSlAxemYxZHNENXdROE5GNG5xMlUyRFdkY09ZdTVkMFBZaXBHaXc?oc=5",
+   "vryzka": "https://finance.yahoo.com/personal-finance/investing/article/gold-prices-today-monday-december-21-2026-gold-prices-down-nearly-16-year-over-year-this-morning-122919276.html?.tsrc=rss",
    "izvor": "Yahoo Finance",
    "chas": "2026-12-21T12:29:19Z",
    "vazhnost": 2,
    "za": "злато",
-   "emisiya": "Google злато",
+   "emisiya": "Yahoo злато",
    "chas_ot_iztochnika": true,
    "duma": "gold",
    "zashto": "Пряко за златото.",
@@ -399,19 +406,6 @@
    "bg": null
   },
   {
-   "zaglavie": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-   "vryzka": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-   "izvor": "MarketWatch",
-   "chas": "2026-12-21T12:15:00Z",
-   "vazhnost": 1,
-   "za": "общо",
-   "emisiya": "MarketWatch",
-   "chas_ot_iztochnika": true,
-   "duma": null,
-   "zashto": null,
-   "bg": null
-  },
-  {
    "zaglavie": "An Alabama HOA owed a homeowner $200K for his flooded yard — so it filed for bankruptcy and started a new HOA instead",
    "vryzka": "https://finance.yahoo.com/real-estate/articles/alabama-hoa-owed-homeowner-200k-121500127.html?.tsrc=rss",
    "izvor": "Yahoo Finance",
@@ -419,6 +413,19 @@
    "vazhnost": 1,
    "za": "злато",
    "emisiya": "Yahoo злато",
+   "chas_ot_iztochnika": true,
+   "duma": null,
+   "zashto": null,
+   "bg": null
+  },
+  {
+   "zaglavie": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+   "vryzka": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+   "izvor": "MarketWatch",
+   "chas": "2026-12-21T12:15:00Z",
+   "vazhnost": 1,
+   "za": "общо",
+   "emisiya": "MarketWatch",
    "chas_ot_iztochnika": true,
    "duma": null,
    "zashto": null,
@@ -451,13 +458,13 @@
    "bg": "Златото поевтинява на фона на очакванията за по-висока лихва от Фед, преди данните за инфлацията в САЩ"
   },
   {
-   "zaglavie": "How to take Warren Buffett’s advice — and provide a child with a gift to lower their financial stress, possibly for a lifetime",
-   "vryzka": "https://www.marketwatch.com/story/how-to-take-warren-buffetts-advice-and-provide-a-child-with-a-gift-to-lower-their-financial-stress-possibly-for-a-lifetime-f4ffcc82?mod=mw_rss_topstories",
-   "izvor": "MarketWatch",
+   "zaglavie": "Power squeeze threatens metals supply growth in 2027",
+   "vryzka": "https://www.mining.com/power-squeeze-threatens-metals-supply-growth-in-2027/",
+   "izvor": "Mining.com",
    "chas": "2026-12-21T12:00:00Z",
    "vazhnost": 1,
-   "za": "общо",
-   "emisiya": "MarketWatch",
+   "za": "злато",
+   "emisiya": "Mining.com",
    "chas_ot_iztochnika": true,
    "duma": null,
    "zashto": null,
@@ -542,13 +549,13 @@
    "bg": "Минна компания съобщава резултати от сондажи за злато"
   },
   {
-   "zaglavie": "Power squeeze threatens metals supply growth in 2027",
-   "vryzka": "https://www.mining.com/power-squeeze-threatens-metals-supply-growth-in-2027/",
-   "izvor": "Mining.com",
+   "zaglavie": "How to take Warren Buffett’s advice — and provide a child with a gift to lower their financial stress, possibly for a lifetime",
+   "vryzka": "https://www.marketwatch.com/story/how-to-take-warren-buffetts-advice-and-provide-a-child-with-a-gift-to-lower-their-financial-stress-possibly-for-a-lifetime-f4ffcc82?mod=mw_rss_topstories",
+   "izvor": "MarketWatch",
    "chas": "2026-12-21T12:00:00Z",
    "vazhnost": 1,
-   "za": "злато",
-   "emisiya": "Mining.com",
+   "za": "общо",
+   "emisiya": "MarketWatch",
    "chas_ot_iztochnika": true,
    "duma": null,
    "zashto": null,
@@ -2636,5 +2643,5 @@
   }
  ],
  "s_bg_red": 113,
- "mahnati_ezik": 3
+ "mahnati_ezik": 0
 }
