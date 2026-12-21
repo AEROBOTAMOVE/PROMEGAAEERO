@@ -1,39 +1,59 @@
 {
- "kogato": "2026-12-21T15:35:56Z",
- "sekundi": 0.67,
+ "kogato": "2026-12-21T15:46:04Z",
+ "sekundi": 0.39,
  "broi": 200,
- "novi_tozi_pyt": 7,
+ "novi_tozi_pyt": 1,
  "iztochnici_ok": [
   "MarketWatch",
-  "Google злато",
   "Fed политика",
   "Fed речи",
   "Fed всички",
-  "Mining.com",
-  "Investing",
-  "Yahoo долар",
-  "CNBC",
   "Yahoo злато",
-  "FT пазари",
-  "Google Fed"
+  "Yahoo долар",
+  "Investing",
+  "Mining.com",
+  "CNBC",
+  "FT пазари"
  ],
- "iztochnici_padnali": [],
+ "iztochnici_padnali": [
+  {
+   "ime": "Google злато",
+   "greshka": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "ime": "Google Fed",
+   "greshka": "HTTPError: HTTP Error 429: Too Many Requests"
+  }
+ ],
  "belezhki": [
-  "новини · CNBC · 30 бр. за 0.26с",
-  "новини · FT пазари · 25 бр. за 0.37с",
-  "новини · Fed всички · 12 бр. за 0.09с",
-  "новини · Fed политика · 15 бр. за 0.09с",
-  "новини · Fed речи · 15 бр. за 0.09с",
-  "новини · Google Fed · 40 бр. за 0.58с",
-  "новини · Google злато · 40 бр. за 0.07с",
-  "новини · Investing · 10 бр. за 0.17с",
-  "новини · MarketWatch · 10 бр. за 0.04с",
-  "новини · Mining.com · 36 бр. за 0.17с",
-  "новини · Yahoo долар · 17 бр. за 0.26с",
-  "новини · Yahoo злато · 17 бр. за 0.28с",
-  "новини · български ред: 102 от 200 · махнати по език: 2"
+  "новини · CNBC · 30 бр. за 0.23с",
+  "новини · FT пазари · 25 бр. за 0.33с",
+  "новини · Fed всички · 12 бр. за 0.05с",
+  "новини · Fed политика · 15 бр. за 0.04с",
+  "новини · Fed речи · 15 бр. за 0.04с",
+  "новини · Google Fed · ПАДНА: HTTPError: HTTP Error 429: Too Many Requests",
+  "новини · Google злато · ПАДНА: HTTPError: HTTP Error 429: Too Many Requests",
+  "новини · Investing · 10 бр. за 0.1с",
+  "новини · MarketWatch · 10 бр. за 0.03с",
+  "новини · Mining.com · 36 бр. за 0.14с",
+  "новини · Yahoo долар · 17 бр. за 0.08с",
+  "новини · Yahoo злато · 17 бр. за 0.08с",
+  "новини · български ред: 101 от 200 · махнати по език: 0"
  ],
  "novini": [
+  {
+   "zaglavie": "Ready to retire? Answer these 5 questions to make sure your life after work is a happy one.",
+   "vryzka": "https://www.marketwatch.com/story/ready-to-retire-answer-these-5-questions-to-make-sure-your-life-after-work-is-a-happy-one-ad372f87?mod=mw_rss_topstories",
+   "izvor": "MarketWatch",
+   "chas": "2026-12-21T15:39:00Z",
+   "vazhnost": 1,
+   "za": "общо",
+   "emisiya": "MarketWatch",
+   "chas_ot_iztochnika": true,
+   "duma": null,
+   "zashto": null,
+   "bg": null
+  },
   {
    "zaglavie": "Anthropic’s stock heads for worst day since IPO as Nasdaq-100 inclusion fails to provide a lift",
    "vryzka": "https://www.marketwatch.com/story/anthropics-stock-heads-for-worst-day-since-ipo-as-nasdaq-100-inclusion-fails-to-provide-a-lift-3a2d2f85?mod=mw_rss_topstories",
@@ -282,19 +302,6 @@
    "bg": "Златото поевтинява на фона на данните за инфлацията в САЩ и доходността на облигациите"
   },
   {
-   "zaglavie": "Capital One to buy Cars.com for about $993 million",
-   "vryzka": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
-   "izvor": "CNBC",
-   "chas": "2026-12-21T14:43:00Z",
-   "vazhnost": 1,
-   "za": "общо",
-   "emisiya": "CNBC",
-   "chas_ot_iztochnika": true,
-   "duma": null,
-   "zashto": null,
-   "bg": null
-  },
-  {
    "zaglavie": "Dynamite Market Forecast to Grow from $17.6 Billion (2025) to $26.1 Billion by 2032, Profiling Austin Powder, Enaex, EPC Groupe & Other Key Players",
    "vryzka": "https://finance.yahoo.com/markets/commodities/articles/dynamite-market-forecast-grow-17-144300817.html?.tsrc=rss",
    "izvor": "Yahoo Finance",
@@ -302,6 +309,19 @@
    "vazhnost": 1,
    "za": "злато",
    "emisiya": "Yahoo злато",
+   "chas_ot_iztochnika": true,
+   "duma": null,
+   "zashto": null,
+   "bg": null
+  },
+  {
+   "zaglavie": "Capital One to buy Cars.com for about $993 million",
+   "vryzka": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
+   "izvor": "CNBC",
+   "chas": "2026-12-21T14:43:00Z",
+   "vazhnost": 1,
+   "za": "общо",
+   "emisiya": "CNBC",
    "chas_ot_iztochnika": true,
    "duma": null,
    "zashto": null,
@@ -781,8 +801,8 @@
    "izvor": "Yahoo Finance",
    "chas": "2026-12-21T13:00:37Z",
    "vazhnost": 1,
-   "za": "долар",
-   "emisiya": "Yahoo долар",
+   "za": "злато",
+   "emisiya": "Yahoo злато",
    "chas_ot_iztochnika": true,
    "duma": null,
    "zashto": null,
@@ -906,19 +926,6 @@
    "bg": "Цената на златото днес"
   },
   {
-   "zaglavie": "Andean Precious Metals Reports Updated Technical Studies for the Golden Queen Mine",
-   "vryzka": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOT1hnQUJHa2dzajNlRTJCTFIzOXlDSWFiMExubmhDaDNLQUQzbjBwQjYxRXVfb1NSdjZybGpqU0xlNF9uQWdfYVQwc0RsNUhrY1ZrSjJtejl1T1NUQlIwZEh0UjlIakFxdlo2VEJpZFNrSEpLelJFVzRNZm5OSFUxdTJtNEI1UVBlQmU1bG03Nk5jN1JvSzlKSi1tN0poNVlDRjVqNzA4eFZRcFQ3MHJ2eldaaFZESWtIblllcXN0WXA1cWRMWTRheHBnSXJ2MjFlR1dJR3RGTTJtelUt?oc=5",
-   "izvor": "Morningstar",
-   "chas": "2026-12-21T12:30:00Z",
-   "vazhnost": 1,
-   "za": "злато",
-   "emisiya": "Google злато",
-   "chas_ot_iztochnika": true,
-   "duma": null,
-   "zashto": null,
-   "bg": null
-  },
-  {
    "zaglavie": "Big Gold Moves into Newfoundland's Gander Belt, Signs LOI to Acquire Large Gold Land Package",
    "vryzka": "https://finance.yahoo.com/markets/commodities/articles/big-gold-moves-newfoundlands-gander-123000417.html?.tsrc=rss",
    "izvor": "Yahoo Finance",
@@ -943,6 +950,19 @@
    "duma": "gold",
    "zashto": "Пряко за златото.",
    "bg": "Новина от минния бранш (злато)"
+  },
+  {
+   "zaglavie": "Andean Precious Metals Reports Updated Technical Studies for the Golden Queen Mine",
+   "vryzka": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOT1hnQUJHa2dzajNlRTJCTFIzOXlDSWFiMExubmhDaDNLQUQzbjBwQjYxRXVfb1NSdjZybGpqU0xlNF9uQWdfYVQwc0RsNUhrY1ZrSjJtejl1T1NUQlIwZEh0UjlIakFxdlo2VEJpZFNrSEpLelJFVzRNZm5OSFUxdTJtNEI1UVBlQmU1bG03Nk5jN1JvSzlKSi1tN0poNVlDRjVqNzA4eFZRcFQ3MHJ2eldaaFZESWtIblllcXN0WXA1cWRMWTRheHBnSXJ2MjFlR1dJR3RGTTJtelUt?oc=5",
+   "izvor": "Morningstar",
+   "chas": "2026-12-21T12:30:00Z",
+   "vazhnost": 1,
+   "za": "злато",
+   "emisiya": "Google злато",
+   "chas_ot_iztochnika": true,
+   "duma": null,
+   "zashto": null,
+   "bg": null
   },
   {
    "zaglavie": "Trump economic adviser is pre-blaming the Federal Reserve for a possible recession next year",
@@ -2518,19 +2538,6 @@
    "bg": null
   },
   {
-   "zaglavie": "Gold price prediction today: What's the gold outlook for December 21, 2026 week?",
-   "vryzka": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxPZ0t2QkVSdHVXVXdBWm9fTXlJdGtDX3pDMlgyc2dILXdneXFKQnJidmlWdTVzVlJYRFpMYVFGaDhBb2NuSEpsQVNCWDllUGFmdXBJUGc5Nno2U18zYk5KTk9fVmhkY0FHVkJTZlgySWk2dkp2UWlmdVZveGdQZVBZd18tSzNJaEh5SjliTlRhZXZrdkphMngzMFRZeDlrbTVYdHlfMjRRTnZXNzZvbTkzTmJPVG9zV21YRml5Y3FiV3lFREsyQ2xEak5PYi1aajRZdnAyS1M5RXhXVGZaemNmME95dEJEVU1GanhHZXlucEFhWGdmVl80dUhybFg4eVNSQTZvQzN3RXRmcUFFWEd5WkF0c1BTdkZCclZLaVRTN2NjeXFGOTB4TGhoZDhYekpwZzVSZXNET3FDQ3RJNzdfdXVVakdRYThlWGR3bjJnSXZiQUhnVFJrbWNUM2Q0aTg?oc=5",
-   "izvor": "The Times of India",
-   "chas": "2026-12-21T05:53:00Z",
-   "vazhnost": 2,
-   "za": "злато",
-   "emisiya": "Google злато",
-   "chas_ot_iztochnika": true,
-   "duma": "gold",
-   "zashto": "Пряко за златото.",
-   "bg": "Анализ и прогноза за златото"
-  },
-  {
    "zaglavie": "Bowman, Opening Remarks",
    "vryzka": "https://www.federalreserve.gov/newsevents/speech/bowman20261218a.htm",
    "izvor": "Fed",
@@ -2635,6 +2642,6 @@
    "bg": "Съобщение на Фед — централната банка на САЩ"
   }
  ],
- "s_bg_red": 102,
- "mahnati_ezik": 2
+ "s_bg_red": 101,
+ "mahnati_ezik": 0
 }
