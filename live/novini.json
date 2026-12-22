@@ -1,37 +1,41 @@
 {
- "kogato": "2026-12-22T03:50:22Z",
- "sekundi": 1.97,
+ "kogato": "2026-12-22T04:00:24Z",
+ "sekundi": 0.75,
  "broi": 200,
- "novi_tozi_pyt": 3,
+ "novi_tozi_pyt": 1,
  "iztochnici_ok": [
-  "Fed политика",
-  "Fed всички",
-  "Fed речи",
   "MarketWatch",
+  "Fed речи",
+  "Fed политика",
   "Investing",
+  "Yahoo долар",
+  "Yahoo злато",
   "Mining.com",
   "CNBC",
   "FT пазари",
   "Google злато",
-  "Google Fed",
-  "Yahoo долар",
-  "Yahoo злато"
+  "Google Fed"
  ],
- "iztochnici_padnali": [],
+ "iztochnici_padnali": [
+  {
+   "ime": "Fed всички",
+   "greshka": "HTTPError: HTTP Error 404: Not Found"
+  }
+ ],
  "belezhki": [
-  "новини · CNBC · 30 бр. за 0.27с",
-  "новини · FT пазари · 25 бр. за 0.28с",
-  "новини · Fed всички · 13 бр. за 0.08с",
-  "новини · Fed политика · 15 бр. за 0.07с",
-  "новини · Fed речи · 15 бр. за 0.08с",
-  "новини · Google Fed · 40 бр. за 0.52с",
-  "новини · Google злато · 40 бр. за 0.44с",
-  "новини · Investing · 10 бр. за 0.12с",
-  "новини · MarketWatch · 10 бр. за 0.08с",
-  "новини · Mining.com · 36 бр. за 0.17с",
-  "новини · Yahoo долар · 19 бр. за 1.92с",
-  "новини · Yahoo злато · 19 бр. за 1.92с",
-  "новини · български ред: 100 от 200 · махнати по език: 0"
+  "новини · CNBC · 30 бр. за 0.26с",
+  "новини · FT пазари · 25 бр. за 0.4с",
+  "новини · Fed всички · ПАДНА: HTTPError: HTTP Error 404: Not Found",
+  "новини · Fed политика · 15 бр. за 0.08с",
+  "новини · Fed речи · 15 бр. за 0.07с",
+  "новини · Google Fed · 40 бр. за 0.64с",
+  "новини · Google злато · 40 бр. за 0.46с",
+  "новини · Investing · 10 бр. за 0.11с",
+  "новини · MarketWatch · 10 бр. за 0.04с",
+  "новини · Mining.com · 36 бр. за 0.18с",
+  "новини · Yahoo долар · 19 бр. за 0.13с",
+  "новини · Yahoo злато · 19 бр. за 0.14с",
+  "новини · български ред: 100 от 200 · махнати по език: 1"
  ],
  "novini": [
   {
@@ -140,7 +144,7 @@
   },
   {
    "zaglavie": "Gold, silver prices today, 22 December: Check retail rates of 24K, 22K, 18K gold, 999 fine silver—Chennai, Mumbai, Delhi",
-   "vryzka": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNWGJjallBRnR2Wnp5aHJDREN2WERLaDQ3SVRoMWVLb2c2MkFHOXVBQ0x5cXluNXhvX0ZSX0F5VDBkZE0tMkxKMm9mWVdJTWlOQmROR241SmpZR2hIMUlfbENLSm02bU0wRjBxOERCUE9qYUI3TV93SksySnZETUpIdVQ3emJkdTAxbUtDQ05fM1RXY2JoV2ZZRldyUlBRdEh4Q2ZDVUk3M1pNLWtnNHJ2RVZKVl91MWNzTFZMWm1pSzlnYm9qUlJVcURSeUloUUdpSURBNEVkUU13eHFfTDRHYk94WkVQaVhPUU1PSEdGZVpwclkzVURRc29pWGpyR18t?oc=5",
+   "vryzka": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNWGJjallBRnR2Wnp5aHJDREN2WERLaDQ3SVRoMWVLb2c2MkFHOXVBQ0x5cXluNXhvX0ZSX0F5VDBkZE0tMkxKMm9mWVdJTWlOQmROR241SmpZR2hIMUlfbENLSm02bU0wRjBxOERCUE9qYUI3TV93SksySnZETUpIdVQ3emJkdTAxbUtDQ05fM1RXY2JoV2ZZRldyUlBRdEh4Q2ZDVUk3M1pNLWtnNHJ2RVZKVl91MWNzTFZMWm1pSzlnYm9qUlJVcURSeUloUUdpSURBNEVkUU13eHFfTDRHYk94WkVQaVhPUU1PSEdGZVpwclkzVURRc29pWGpyR18t0gGGAkFVX3lxTE9UelNOXy14MkJueThDbHNNOWExWXo1NFppOG9sRW9XQnhBYTRBM3lLdWVTeWFjWjU5WURvekZvOFpYV3VPbzd1MlUza1VjYjh1VTFxY0hpU2ZfWU5aaFVULXVPVlBhaXNnMTVJOUM4OXFja1kyZmJzcFZ3QWxFdzl0R2Q2M3JuNlBFNDZ5YVRHZUJ4WlluX2pNamIxVjN",
    "izvor": "Livemint",
    "chas": "2026-12-22T02:30:34Z",
    "vazhnost": 3,
@@ -269,6 +273,19 @@
    "bg": "Доларът е без голяма промяна преди данните за инфлацията в САЩ"
   },
   {
+   "zaglavie": "Gold Feb 27 (GC=F) stock price, news, quote and history",
+   "vryzka": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1xLW1QQ1gyME1yZEo3VEJKRUoyZW82SzF1VzZaMHJZV1ItanRRam0xVWhKZGpXaEJSZk05TUQzSTlxZEtOSTBMakFFOUZXdmxzNkdZTQ?oc=5",
+   "izvor": "Yahoo Finance Singapore",
+   "chas": "2026-12-22T01:45:57Z",
+   "vazhnost": 2,
+   "za": "злато",
+   "emisiya": "Google злато",
+   "chas_ot_iztochnika": true,
+   "duma": "gold",
+   "zashto": "Пряко за златото.",
+   "bg": null
+  },
+  {
    "zaglavie": "Indian stocks reverse all of year’s losses on ‘anti-AI trade’",
    "vryzka": "https://www.ft.com/content/eeeb63b5-ffcd-4fb1-9e59-ab2dc2bca602?syn-25a6b1a6=1",
    "izvor": "Financial Times",
@@ -282,19 +299,6 @@
    "bg": null
   },
   {
-   "zaglavie": "Gold prices in 2027 may swing 15% lower or rise 20%, says World Gold Council",
-   "vryzka": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNMTRISHYzQkJZbEdlQWx3ck4xU1V4NlgydzA0Z0VPSjg0dU1JUUJsdHoyOUhCLTlha2xSbS1UZ2FsQTNQbEFaZzA0QnRQTEk2MVdyTTcwZXhUSDBvQm0wcHV1b1ZMVi1ITUZWVlB4MzJ5Znh6ekhZRms5blZRd05HcWJEZmFlQ1VveDhXN3NBREdmRlVPVVpueWVzTUpEMk1RLWR1VTZPeDNSQmpLMkh2YU5aZklOZGNiODY1cW5WaFo3NlVjbnM1ZlpWSdIB0gFBVV95cUxOQ2xxVlBoejFCN2VJQ1NRaWpLeTZMQnRpemVPaVVBaFo3VzVPMUZGdDlHcTI2aUxQR05ReGZmemUyRG9nQWwtdWJ4WFJabFNPSGdWdklPMThhdEMwRHFmbWxLOXc1VTV0RWtHcE1YbXZpNmJNNDdpNGw0RG5leDlYZXBvQS1wT3BENlJmNllDd3B3UHFkWVJGNUtDQnZLNDJ6dVU4dUlCTzBPYnhCazdXSWgyZGFxOHRmM2JNNVd3NW1jeHRZZzdCN21HcWp4dGIyaXc",
-   "izvor": "The Financial Express",
-   "chas": "2026-12-22T01:37:00Z",
-   "vazhnost": 2,
-   "za": "злато",
-   "emisiya": "Google злато",
-   "chas_ot_iztochnika": true,
-   "duma": "gold",
-   "zashto": "Пряко за златото.",
-   "bg": null
-  },
-  {
    "zaglavie": "Alkane Resources targets next phase of gold growth after transformational year - ICYMI",
    "vryzka": "https://www.proactiveinvestors.com/companies/news/1103940/alkane-resources-targets-next-phase-of-gold-growth-after-transformational-year-icymi-1103940.html?.tsrc=rss",
    "izvor": "Yahoo Finance",
@@ -302,6 +306,19 @@
    "vazhnost": 2,
    "za": "злато",
    "emisiya": "Yahoo злато",
+   "chas_ot_iztochnika": true,
+   "duma": "gold",
+   "zashto": "Пряко за златото.",
+   "bg": null
+  },
+  {
+   "zaglavie": "Gold prices in 2027 may swing 15% lower or rise 20%, says World Gold Council",
+   "vryzka": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNMTRISHYzQkJZbEdlQWx3ck4xU1V4NlgydzA0Z0VPSjg0dU1JUUJsdHoyOUhCLTlha2xSbS1UZ2FsQTNQbEFaZzA0QnRQTEk2MVdyTTcwZXhUSDBvQm0wcHV1b1ZMVi1ITUZWVlB4MzJ5Znh6ekhZRms5blZRd05HcWJEZmFlQ1VveDhXN3NBREdmRlVPVVpueWVzTUpEMk1RLWR1VTZPeDNSQmpLMkh2YU5aZklOZGNiODY1cW5WaFo3NlVjbnM1ZlpWSdIB0gFBVV95cUxOQ2xxVlBoejFCN2VJQ1NRaWpLeTZMQnRpemVPaVVBaFo3VzVPMUZGdDlHcTI2aUxQR05ReGZmemUyRG9nQWwtdWJ4WFJabFNPSGdWdklPMThhdEMwRHFmbWxLOXc1VTV0RWtHcE1YbXZpNmJNNDdpNGw0RG5leDlYZXBvQS1wT3BENlJmNllDd3B3UHFkWVJGNUtDQnZLNDJ6dVU4dUlCTzBPYnhCazdXSWgyZGFxOHRmM2JNNVd3NW1jeHRZZzdCN21HcWp4dGIyaXc",
+   "izvor": "The Financial Express",
+   "chas": "2026-12-22T01:37:00Z",
+   "vazhnost": 2,
+   "za": "злато",
+   "emisiya": "Google злато",
    "chas_ot_iztochnika": true,
    "duma": "gold",
    "zashto": "Пряко за златото.",
@@ -1127,19 +1144,6 @@
    "bg": "Съобщение на Фед — централната банка на САЩ"
   },
   {
-   "zaglavie": "Pentagon lifts Yukon tungsten backing to $29.5 million",
-   "vryzka": "https://www.mining.com/pentagon-lifts-yukon-tungsten-backing-to-29-5-million/",
-   "izvor": "Mining.com",
-   "chas": "2026-12-21T21:00:00Z",
-   "vazhnost": 1,
-   "za": "злато",
-   "emisiya": "Mining.com",
-   "chas_ot_iztochnika": true,
-   "duma": null,
-   "zashto": null,
-   "bg": null
-  },
-  {
    "zaglavie": "Gold giant steps in as China retreats from U.S. debt",
    "vryzka": "https://www.thestreet.com/crypto/markets/gold-giant-steps-in-as-china-retreats-from-u-s-debt?.tsrc=rss",
    "izvor": "Yahoo Finance",
@@ -1150,6 +1154,19 @@
    "chas_ot_iztochnika": true,
    "duma": "gold",
    "zashto": "Пряко за златото.",
+   "bg": null
+  },
+  {
+   "zaglavie": "Pentagon lifts Yukon tungsten backing to $29.5 million",
+   "vryzka": "https://www.mining.com/pentagon-lifts-yukon-tungsten-backing-to-29-5-million/",
+   "izvor": "Mining.com",
+   "chas": "2026-12-21T21:00:00Z",
+   "vazhnost": 1,
+   "za": "злато",
+   "emisiya": "Mining.com",
+   "chas_ot_iztochnika": true,
+   "duma": null,
+   "zashto": null,
    "bg": null
   },
   {
@@ -2518,19 +2535,6 @@
    "bg": null
   },
   {
-   "zaglavie": "Buy-now-pay-later is a ‘slippery slope’ for teens learning to use money",
-   "vryzka": "https://www.marketwatch.com/story/buy-now-pay-later-is-a-slippery-slope-for-teens-learning-to-use-money-f8f56c24?mod=mw_rss_topstories",
-   "izvor": "MarketWatch",
-   "chas": "2026-12-21T14:59:00Z",
-   "vazhnost": 1,
-   "za": "общо",
-   "emisiya": "MarketWatch",
-   "chas_ot_iztochnika": true,
-   "duma": null,
-   "zashto": null,
-   "bg": null
-  },
-  {
    "zaglavie": "Bowman, Opening Remarks",
    "vryzka": "https://www.federalreserve.gov/newsevents/speech/bowman20261218a.htm",
    "izvor": "Fed",
@@ -2636,5 +2640,5 @@
   }
  ],
  "s_bg_red": 100,
- "mahnati_ezik": 0
+ "mahnati_ezik": 1
 }
