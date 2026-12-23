@@ -1,39 +1,72 @@
 {
- "kogato": "2026-12-23T14:19:26Z",
- "sekundi": 0.54,
+ "kogato": "2026-12-23T14:29:59Z",
+ "sekundi": 8.27,
  "broi": 200,
- "novi_tozi_pyt": 5,
+ "novi_tozi_pyt": 3,
  "iztochnici_ok": [
+  "MarketWatch",
+  "Fed речи",
+  "Investing",
   "Fed политика",
   "Fed всички",
-  "Fed речи",
-  "MarketWatch",
-  "Investing",
   "Yahoo злато",
   "Yahoo долар",
-  "CNBC",
   "Mining.com",
-  "FT пазари",
-  "Google злато",
-  "Google Fed"
+  "CNBC",
+  "FT пазари"
  ],
- "iztochnici_padnali": [],
+ "iztochnici_padnali": [
+  {
+   "ime": "Google Fed",
+   "greshka": "HTTPError: HTTP Error 503: Service Unavailable"
+  },
+  {
+   "ime": "Google злато",
+   "greshka": "HTTPError: HTTP Error 503: Service Unavailable"
+  }
+ ],
  "belezhki": [
-  "новини · CNBC · 30 бр. за 0.3с",
-  "новини · FT пазари · 25 бр. за 0.35с",
-  "новини · Fed всички · 13 бр. за 0.07с",
-  "новини · Fed политика · 15 бр. за 0.07с",
-  "новини · Fed речи · 15 бр. за 0.08с",
-  "новини · Google Fed · 40 бр. за 0.42с",
-  "новини · Google злато · 40 бр. за 0.45с",
-  "новини · Investing · 10 бр. за 0.12с",
-  "новини · MarketWatch · 10 бр. за 0.1с",
-  "новини · Mining.com · 36 бр. за 0.32с",
-  "новини · Yahoo долар · 17 бр. за 0.15с",
-  "новини · Yahoo злато · 20 бр. за 0.14с",
-  "новини · български ред: 119 от 200 · махнати по език: 0"
+  "новини · CNBC · 30 бр. за 0.23с",
+  "новини · FT пазари · 25 бр. за 0.32с",
+  "новини · Fed всички · 13 бр. за 0.14с",
+  "новини · Fed политика · 15 бр. за 0.14с",
+  "новини · Fed речи · 15 бр. за 0.05с",
+  "новини · Google Fed · ПАДНА: HTTPError: HTTP Error 503: Service Unavailable",
+  "новини · Google злато · ПАДНА: HTTPError: HTTP Error 503: Service Unavailable",
+  "новини · Investing · 10 бр. за 0.1с",
+  "новини · MarketWatch · 10 бр. за 0.03с",
+  "новини · Mining.com · 36 бр. за 0.17с",
+  "новини · Yahoo долар · 17 бр. за 0.16с",
+  "новини · Yahoo злато · 20 бр. за 0.15с",
+  "новини · български ред: 117 от 200 · махнати по език: 0"
  ],
  "novini": [
+  {
+   "zaglavie": "Cheaper gas took the edge off inflation in November, but price pressures still bedevil the economy",
+   "vryzka": "https://www.marketwatch.com/story/cheaper-gas-took-the-edge-off-inflation-in-november-but-price-pressures-still-bedevil-the-economy-96e96df3?mod=mw_rss_topstories",
+   "izvor": "MarketWatch",
+   "chas": "2026-12-23T14:25:00Z",
+   "vazhnost": 3,
+   "za": "лихви",
+   "emisiya": "MarketWatch",
+   "chas_ot_iztochnika": true,
+   "duma": "inflation",
+   "zashto": "Инфлацията е основната причина да се държи злато — то пази стойност, когато парите я губят.",
+   "bg": null
+  },
+  {
+   "zaglavie": "Gold Investors Face an Unexpected Inflation Twist",
+   "vryzka": "https://finance.yahoo.com/markets/commodities/articles/gold-investors-face-unexpected-inflation-142134600.html?.tsrc=rss",
+   "izvor": "Yahoo Finance",
+   "chas": "2026-12-23T14:21:34Z",
+   "vazhnost": 3,
+   "za": "злато",
+   "emisiya": "Yahoo злато",
+   "chas_ot_iztochnika": true,
+   "duma": "inflation",
+   "zashto": "Инфлацията е основната причина да се държи злато — то пази стойност, когато парите я губят.",
+   "bg": null
+  },
   {
    "zaglavie": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
    "vryzka": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
@@ -152,6 +185,19 @@
    "bg": "Очаквания за по-висока лихва от Фед"
   },
   {
+   "zaglavie": "American Eagle Gold Corp. (TSXV: AE) Reflects on Successful 2026, Expands Drill Program, and Invites Investors to Ore Day Vancouver",
+   "vryzka": "https://canadianmarkets.news/american-eagle-gold-corp-tsxv-ae-reflects-on-successful-2026-expands-drill-program-and-invites-investors-to-ore-day-vancouver/?.tsrc=rss",
+   "izvor": "Yahoo Finance",
+   "chas": "2026-12-23T13:51:20Z",
+   "vazhnost": 2,
+   "za": "злато",
+   "emisiya": "Yahoo злато",
+   "chas_ot_iztochnika": true,
+   "duma": "gold",
+   "zashto": "Пряко за златото.",
+   "bg": "Новина от минния бранш (злато)"
+  },
+  {
    "zaglavie": "History Says Fed Rate Hikes End Booms. Will 2027 End the AI Boom?",
    "vryzka": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMmpITVlxVEtTRlRsWmp6TmNsbGZUcXNLSl9hMnBJcXF0VUNxMlFFWWlhZE9NY05pSV84ZS11X3BoMm1vbkljWk5SVWgzdUl5ZGFaSXRDdjlYa1A3emppNC0td21mbThkdnNmYkJuUGQyNy1kdE0tZjFwZmdQNzRRTkZIb0xBWTBydTRHVzhyRHVhdzd3RkJF?oc=5",
    "izvor": "Yahoo Finance",
@@ -267,19 +313,6 @@
    "duma": "pce",
    "zashto": "Това е измерването на инфлацията, което Fed гледа най-внимателно при решението за лихвата.",
    "bg": "Цената на златото днес"
-  },
-  {
-   "zaglavie": "Cheaper gas took the edge off inflation in November, but price pressures still bedevil the economy",
-   "vryzka": "https://www.marketwatch.com/story/cheaper-gas-took-the-edge-off-inflation-in-november-but-price-pressures-still-bedevil-the-economy-96e96df3?mod=mw_rss_topstories",
-   "izvor": "MarketWatch",
-   "chas": "2026-12-23T13:36:00Z",
-   "vazhnost": 3,
-   "za": "лихви",
-   "emisiya": "MarketWatch",
-   "chas_ot_iztochnika": true,
-   "duma": "inflation",
-   "zashto": "Инфлацията е основната причина да се държи злато — то пази стойност, когато парите я губят.",
-   "bg": null
   },
   {
    "zaglavie": "Wall Street's 2027 Wish List Is Out: 2% Inflation, S&P 500 at 8,000, 6% Mortgage Rates — but the Fed Isn't Delivering Gifts",
@@ -789,19 +822,6 @@
    "bg": null
   },
   {
-   "zaglavie": "3 Forces Could Lift Gold in 2027, but 3 Hurdles Come First",
-   "vryzka": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5PZmRkRVhYVDRFb2pBcHJDcTV4bzRVbjZPdUozVzd1QW1Ec1ZQci1HMk9nNDBVdW5SaF9kYU1OdUNVUVNxZUViMHVkUzRfRTlIVThiTjhpcGtPQmFjU2pQR0VFNWotTmRRZ3c?oc=5",
-   "izvor": "BeInCrypto",
-   "chas": "2026-12-23T12:00:00Z",
-   "vazhnost": 2,
-   "za": "злато",
-   "emisiya": "Google злато",
-   "chas_ot_iztochnika": true,
-   "duma": "gold",
-   "zashto": "Пряко за златото.",
-   "bg": null
-  },
-  {
    "zaglavie": "US Core PCE inflation set to edge lower, leaving hawkish Fed outlook intact",
    "vryzka": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNd2pkbnlIelBOTXpCNnAwZ1JjOE1WMDBCUXk4Wlk1RUlVWmQyWmNqQnJJZnBwNm5BM05qY2xJZ2tPWG9hOVZBbUxkRTlCdEQwQ21xb3gtVHZWX1BUNS11emQwaXRGQndRd0J2SVM2VENSbjlER0hvODlYS0JRbC1KMkNwZjJRM0tPTHJkX21Sc1c3TUw4Sjk3TUNTS0k5U2FjUkNjNFY0Q0xWSkVGT1hSTTlMcnNwY2tOMTRzcHZVdmozRXp3UjM1dnR5RWtReFEt?oc=5",
    "izvor": "FXStreet",
@@ -877,6 +897,19 @@
    "chas_ot_iztochnika": true,
    "duma": "war",
    "zashto": "Война значи страх, а страхът гони парите към златото.",
+   "bg": null
+  },
+  {
+   "zaglavie": "Anglo American CEO faces Chile prosecutors over Los Bronces",
+   "vryzka": "https://www.mining.com/anglo-american-ceo-faces-prosecutors-over-los-bronces/",
+   "izvor": "Mining.com",
+   "chas": "2026-12-23T11:45:00Z",
+   "vazhnost": 1,
+   "za": "злато",
+   "emisiya": "Mining.com",
+   "chas_ot_iztochnika": true,
+   "duma": null,
+   "zashto": null,
    "bg": null
   },
   {
@@ -984,19 +1017,6 @@
    "bg": "Очакванията за лихвата на Фед"
   },
   {
-   "zaglavie": "Gold Price Today on December 23, 2026",
-   "vryzka": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZEJWOXNTbGg1dmcyR094cEpHMU9saUhpN05BYlB5SElzai0yQ2ZZSldvQy04MkxENkQ1dzVyd1FXUWg2aWV1REdiQ3BQLWNTSFd0RjdyRUxkZ0NkMEhFZDYwTUNGdUFaM2g5WFFtZ18yb3o5TGFXRElCcTBYbnVCSWtjMDVmOUtnMGhVUW5lZXdqa2t2cnQwT2xRb3AtM00xQlJJ?oc=5",
-   "izvor": "USA Today",
-   "chas": "2026-12-23T11:12:11Z",
-   "vazhnost": 2,
-   "za": "злато",
-   "emisiya": "Google злато",
-   "chas_ot_iztochnika": true,
-   "duma": "gold",
-   "zashto": "Пряко за златото.",
-   "bg": "Цената на златото днес"
-  },
-  {
    "zaglavie": "Silver (XAG) Forecast: Fed Rate Bets Keep Dollar and Yields Firm Ahead of PCE",
    "vryzka": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNm03YnJiTEdEcXBZRUktelN4UHdpMWpGb0JCVGxzSUxfMXYtR0pkdnlzb01oNWZzZks1NkpPWnE4Zk5Rd1Y1RkQ0eVAxNktzNzU2V3Z4UG44b3p5T2dqSmRMQVBFVVA5QUNBNkgxZU1CRXZCOWpZMEFJdEJNV1YzQnZ1ME9pOC1rSVBocTJyaWJkS281QnA5VTBzVFp5TWpRVGlxdUtreFNIeGl3WkFqNlpBWVlVTTRZRE9ucU1KUkp6RHc?oc=5",
    "izvor": "FXEmpire",
@@ -1021,6 +1041,19 @@
    "duma": "inflation",
    "zashto": "Инфлацията е основната причина да се държи злато — то пази стойност, когато парите я губят.",
    "bg": "Златото поскъпва на фона на цената на петрола, преди данните за инфлацията в САЩ"
+  },
+  {
+   "zaglavie": "Gold Price Today on December 23, 2026",
+   "vryzka": "https://www.usatoday.com/story/money/investing/2026/12/23/gold-price-on-december-23-2026/93358870007/?.tsrc=rss",
+   "izvor": "Yahoo Finance",
+   "chas": "2026-12-23T11:09:49Z",
+   "vazhnost": 2,
+   "za": "злато",
+   "emisiya": "Yahoo злато",
+   "chas_ot_iztochnika": true,
+   "duma": "gold",
+   "zashto": "Пряко за златото.",
+   "bg": "Цената на златото днес"
   },
   {
    "zaglavie": "Federal Reserve gets set for a bumpy 2027",
@@ -1068,7 +1101,7 @@
    "chas": "2026-12-23T11:00:00Z",
    "vazhnost": 3,
    "za": "злато",
-   "emisiya": "Yahoo злато",
+   "emisiya": "Yahoo долар",
    "chas_ot_iztochnika": true,
    "duma": "rates",
    "zashto": "Лихвите са прекият съперник на златото: то не носи доход и поевтинява, когато другаде плащат повече.",
@@ -1476,6 +1509,19 @@
    "duma": "rate",
    "zashto": "Лихвите са прекият съперник на златото: то не носи доход и поевтинява, когато другаде плащат повече.",
    "bg": "Цената на златото днес"
+  },
+  {
+   "zaglavie": "3 Forces Could Lift Gold in 2027, but 3 Hurdles Come First",
+   "vryzka": "https://beincrypto.com/gold-price-3-hurdles-2027-recovery/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+   "izvor": "Yahoo Finance",
+   "chas": "2026-12-23T08:00:00Z",
+   "vazhnost": 3,
+   "za": "злато",
+   "emisiya": "Yahoo долар",
+   "chas_ot_iztochnika": true,
+   "duma": "fed",
+   "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
+   "bg": null
   },
   {
    "zaglavie": "Gold Fields: My New Position Ahead Of Gold's Next Bull Run",
@@ -2492,45 +2538,6 @@
    "bg": null
   },
   {
-   "zaglavie": "Gold Rate Today In Delhi-NCR, December 23: Check 24K, 22K And 18K Gold Prices",
-   "vryzka": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQd2JlRlpUanJ3U0ZDMnBjZFNSV2k2cS1jRnlhWWZzNjgzRjkwQ1BIekFtZTk0c2RFLUNwZHhCSXgtRjVjNjczcmxyNjBBTV8wTDlhTl9zdXVrLWxDNW5ZM2J3VW5KdE1fQlI4TktfTzF0RUl2NkZsUzlOSV9mOXh1NTBHSXExRkpzYUwxaWdYWVJ1dHlFbFllR3NnZU10LWpOYkc5RWxSdVNia0prR1VUa3g4MUhhS0hhenfSAcIBQVVfeXFMT01kMl83UEFTRnV2QVVaekhlRmZRdTVobXA3MXQxbHo0VzlqaFQ4YnFabUFUdElrVm5qNUFkRFI2cDU5bThTVlpUS1RVTmhfZF9BaGR1Ty1pOTcyWUZVWWZKV1hiQTB3dnJSRE5CSWVQSmM4Y1dHN0RnSElyTFBwaEltdzJGd2FRQUpKbWR2ZW94Z3NRWklPRXRXcHRGTW9ibkFtSy00UFYwRmdmdFZxekRFQUdhaDFaNjcta3gzX2hXNHc?oc=5",
-   "izvor": "NDTV Profit",
-   "chas": "2026-12-23T01:31:12Z",
-   "vazhnost": 3,
-   "za": "злато",
-   "emisiya": "Google злато",
-   "chas_ot_iztochnika": true,
-   "duma": "rate",
-   "zashto": "Лихвите са прекият съперник на златото: то не носи доход и поевтинява, когато другаде плащат повече.",
-   "bg": "Цената на златото днес"
-  },
-  {
-   "zaglavie": "Gold Rate Today In Maharashtra, December 23: Check 18K, 22K And 24K Gold Prices In Mumbai, Pune, Nagpur And Other Cities",
-   "vryzka": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPWWNBNDZQaVBfQnVFSFlieno1dmdobG90X1RhVFlGOWhVYjRWYmhyM3BUOUJCdVVMYzc4ZE9vc3BEZ3ppT0JTRVZNTHlhUjc2NUVseGFiT3NZZ2pINU4wLXN1NzRLdUk5c1g5dnJVVmZQOTgtd01sSFA1RUlUejZrUjlkM2twbERMZklpSjR2cS1LazYtcU1iYUljc0tWZ2ZhTXczQkdkcElPSDUyMnJ6cWlYNDE0Ny1HRUtQWFlaSEJWVGRoTEpYcXhWazlaWkw5amhEaWVPT2tIWG95VkVIUklFM2JHM3NvelJnZENZSkjSAfgBQVVfeXFMTzlPWVZ1UkNONm56Q2ppbXhMV29WZWR3dmk3dzJVNjBZOUJlZWNQUWpCUnQ2TFlub3RqZEVLRGFFLXdOcFByMjNWSFMxVXdNbkREcjRvTWpfSlNNRU95UlFVWUhOQUw3dFZ6VG0zejNtU1gzVWhZVTRPa1I4ZXRfRnljN3lzamZWVzhYMFFJazdJcmRzNFFWSU04bThMeWhTOXBLTDlSaUYwbk82eFJ",
-   "izvor": "NDTV Profit",
-   "chas": "2026-12-23T01:28:33Z",
-   "vazhnost": 3,
-   "za": "злато",
-   "emisiya": "Google злато",
-   "chas_ot_iztochnika": true,
-   "duma": "rate",
-   "zashto": "Лихвите са прекият съперник на златото: то не носи доход и поевтинява, когато другаде плащат повече.",
-   "bg": "Цената на златото днес"
-  },
-  {
-   "zaglavie": "Gold Rate Today, December 23: Check 24K, 18K, 22K Gold Prices In Mumbai, Hyderabad, Chennai, Bengaluru, Kochi And Other Indian Cities",
-   "vryzka": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPM1gta2d6SnhaU2dZVC1iRWhrcU5WeXBZVzN0QXZfRjBsN0NKMnd4b0s4TTZ6czl6VGpVVG5DcnNCazJsZ1U2QmFEUFFhUnRFMDNmaDNHZkZSQy1taUZLcklTLWd4TEw4Y0I5b2I4ZElaMjMzWFdmWldVOTExMlFzUVlfMWxZRUQ5a1p6T1pCcnBZRWZXeHlKUGtrYXh6YVo0clZQSWFXTmo1V0kzWG9pWmhoRU5NYkpDaWZoVU9EWWthSzRiR2hhdjhjOHpLTkg4T0xfSFFaTzNqWUNRSHdPakRPTk5DdE9tT19ZSDM3aW8zTjVBZEhnOU9PWDQ0QdIBhgJBVV95cUxQb0k2dDJuZHprT2NzTTk2T0MtM1pJaV9JT2FmNlhQWGMzV3ZCaFlKbFpsYW5LMXdIRlFTcHl6STl2SXFEWmhWZE8zS2tWODdFaVdCOHpwSnd3UXpNeGVNN3VMb0VEYTRmWHNtckFKc2x0dFVzYm5YZnNkNGZQVHhDLWZxRWZqN2FWb2hxODlycGFaSVNzVEd3d0tzWnN4b0s",
-   "izvor": "NDTV Profit",
-   "chas": "2026-12-23T01:11:08Z",
-   "vazhnost": 3,
-   "za": "злато",
-   "emisiya": "Google злато",
-   "chas_ot_iztochnika": true,
-   "duma": "rate",
-   "zashto": "Лихвите са прекият съперник на златото: то не носи доход и поевтинява, когато другаде плащат повече.",
-   "bg": "Цената на златото днес"
-  },
-  {
    "zaglavie": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement ta",
    "vryzka": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
    "izvor": "Fed",
@@ -2635,6 +2642,6 @@
    "bg": "Прогнозите на Фед за икономиката и лихвата (FOMC)"
   }
  ],
- "s_bg_red": 119,
+ "s_bg_red": 117,
  "mahnati_ezik": 0
 }
