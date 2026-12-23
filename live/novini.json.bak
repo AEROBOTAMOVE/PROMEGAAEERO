@@ -1,39 +1,69 @@
 {
- "kogato": "2026-12-23T00:30:05Z",
- "sekundi": 0.56,
+ "kogato": "2026-12-23T00:40:58Z",
+ "sekundi": 0.49,
  "broi": 200,
- "novi_tozi_pyt": 0,
+ "novi_tozi_pyt": 3,
  "iztochnici_ok": [
   "Fed речи",
-  "Fed политика",
-  "MarketWatch",
-  "Google злато",
   "Fed всички",
-  "Investing",
-  "Yahoo долар",
+  "Fed политика",
   "Yahoo злато",
+  "Yahoo долар",
+  "MarketWatch",
+  "Investing",
   "Mining.com",
   "CNBC",
   "FT пазари",
-  "Google Fed"
+  "Google злато"
  ],
- "iztochnici_padnali": [],
+ "iztochnici_padnali": [
+  {
+   "ime": "Google Fed",
+   "greshka": "HTTPError: HTTP Error 429: Too Many Requests"
+  }
+ ],
  "belezhki": [
-  "новини · CNBC · 30 бр. за 0.29с",
-  "новини · FT пазари · 25 бр. за 0.36с",
-  "новини · Fed всички · 13 бр. за 0.13с",
-  "новини · Fed политика · 15 бр. за 0.08с",
-  "новини · Fed речи · 15 бр. за 0.08с",
-  "новини · Google Fed · 40 бр. за 0.43с",
-  "новини · Google злато · 40 бр. за 0.1с",
-  "новини · Investing · 10 бр. за 0.13с",
-  "новини · MarketWatch · 10 бр. за 0.1с",
-  "новини · Mining.com · 36 бр. за 0.29с",
-  "новини · Yahoo долар · 20 бр. за 0.15с",
-  "новини · Yahoo злато · 20 бр. за 0.16с",
-  "новини · български ред: 94 от 200 · махнати по език: 0"
+  "новини · CNBC · 30 бр. за 0.31с",
+  "новини · FT пазари · 25 бр. за 0.34с",
+  "новини · Fed всички · 13 бр. за 0.06с",
+  "новини · Fed политика · 15 бр. за 0.07с",
+  "новини · Fed речи · 15 бр. за 0.06с",
+  "новини · Google Fed · ПАДНА: HTTPError: HTTP Error 429: Too Many Requests",
+  "новини · Google злато · 40 бр. за 0.43с",
+  "новини · Investing · 10 бр. за 0.14с",
+  "новини · MarketWatch · 10 бр. за 0.12с",
+  "новини · Mining.com · 36 бр. за 0.28с",
+  "новини · Yahoo долар · 20 бр. за 0.11с",
+  "новини · Yahoo злато · 20 бр. за 0.11с",
+  "новини · български ред: 93 от 200 · махнати по език: 0"
  ],
  "novini": [
+  {
+   "zaglavie": "Yields Top 5%! Gold Prices Test $3,600, Can Silver Prices Hold $41? | Metals Minute Phil Streible",
+   "vryzka": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNcG02VHk4TVdEOG9VcmlfN3VnWjM2MkpXYkhzSzdoUEF2S0FGaUxnVS1peGdWM0U2alROZkFaR25kaXJQR0U4NXdQV1B0VFBTUjhrVHl5MjE0SDl6bHhrTmh4ZzVNd0oxNFdWYXEwc29CNjB2cE4wcmRMd2d2ZTlfZDdlVl85UW16NFdueUVHLXdxRUZHLVdGbUw5cFdjT2hDb3BtLXJmUkVkbjRTdVdNcFJ0Z1Bpb1BkMEt1VDFIQWNCdkJwME5PN19LLWN0UTRBSGFHS0c0SHlWN2FqZ1RueHNjcnE0RHoxYXM3N2tXSXlzbnExUW55dXJhMlFFOEN5ZmNoYVgwaHB4eTNs?oc=5",
+   "izvor": "The Globe and Mail",
+   "chas": "2026-12-23T00:38:11Z",
+   "vazhnost": 2,
+   "za": "злато",
+   "emisiya": "Google злато",
+   "chas_ot_iztochnika": true,
+   "duma": "yields",
+   "zashto": "Доходността другаде е цената, която златото плаща — то самò не плаща лихва.",
+   "bg": null
+  },
+  {
+   "zaglavie": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+   "vryzka": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+   "izvor": "MarketWatch",
+   "chas": "2026-12-23T00:30:00Z",
+   "vazhnost": 1,
+   "za": "общо",
+   "emisiya": "MarketWatch",
+   "chas_ot_iztochnika": true,
+   "duma": null,
+   "zashto": null,
+   "bg": null
+  },
   {
    "zaglavie": "My friend of 35 years is obsessed with other people’s mortgages and homes. Should I end the friendship?",
    "vryzka": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
@@ -178,6 +208,19 @@
    "bg": null
   },
   {
+   "zaglavie": "Gold Rate Today in Greater Mumbai (23 Dec 2026)",
+   "vryzka": "https://news.google.com/rss/articles/CBMiekFVX3lxTE91WGI4YXppSGhINVBKa0Z5YTQ4TkdJbjZkR0NlVDFmRUp0clJQYU9DNkFDaU5Fclh4SjY2cTNyelpvcW80TExyeVZMM2RuVFprR2tiTVNJZXZ1YURaNTVHWFp1SnNjN00wOGU2bzB2Vi1pYlhVVUdmeDFn?oc=5",
+   "izvor": "Kotak Neo",
+   "chas": "2026-12-22T22:51:24Z",
+   "vazhnost": 3,
+   "za": "злато",
+   "emisiya": "Google злато",
+   "chas_ot_iztochnika": true,
+   "duma": "rate",
+   "zashto": "Лихвите са прекият съперник на златото: то не носи доход и поевтинява, когато другаде плащат повече.",
+   "bg": "Цената на златото днес"
+  },
+  {
    "zaglavie": "Nvidia and other chip stocks slide after the Match Act passes. China’s next move is the big question.",
    "vryzka": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories",
    "izvor": "MarketWatch",
@@ -223,7 +266,7 @@
    "chas": "2026-12-22T22:30:04Z",
    "vazhnost": 2,
    "za": "злато",
-   "emisiya": "Yahoo долар",
+   "emisiya": "Yahoo злато",
    "chas_ot_iztochnika": true,
    "duma": "gold",
    "zashto": "Пряко за златото.",
@@ -2258,19 +2301,6 @@
    "bg": null
   },
   {
-   "zaglavie": "Silver Outlook Darkens as US-China Chip Tensions Threaten $40 Support",
-   "vryzka": "https://www.investing.com/analysis/silver-outlook-darkens-as-uschina-chip-tensions-threaten-40-support-200694096",
-   "izvor": "Investing.com",
-   "chas": "2026-12-22T13:05:00Z",
-   "vazhnost": 1,
-   "za": "злато",
-   "emisiya": "Investing",
-   "chas_ot_iztochnika": true,
-   "duma": null,
-   "zashto": null,
-   "bg": "Анализ и прогноза за среброто"
-  },
-  {
    "zaglavie": "Newmont vs. Agnico Eagle: Which Gold Mining Stock is Shining Brighter?",
    "vryzka": "https://finance.yahoo.com/markets/commodities/articles/newmont-vs-agnico-eagle-gold-130500047.html?.tsrc=rss",
    "izvor": "Yahoo Finance",
@@ -2284,13 +2314,26 @@
    "bg": "Новина от минния бранш (злато)"
   },
   {
+   "zaglavie": "Silver Outlook Darkens as US-China Chip Tensions Threaten $40 Support",
+   "vryzka": "https://www.investing.com/analysis/silver-outlook-darkens-as-uschina-chip-tensions-threaten-40-support-200694096",
+   "izvor": "Investing.com",
+   "chas": "2026-12-22T13:05:00Z",
+   "vazhnost": 1,
+   "za": "злато",
+   "emisiya": "Investing",
+   "chas_ot_iztochnika": true,
+   "duma": null,
+   "zashto": null,
+   "bg": "Анализ и прогноза за среброто"
+  },
+  {
    "zaglavie": "Gold hit a wall in 2026 — here's where strategists think it's headed next year",
-   "vryzka": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOSzVuUFlFejJneGFHNE9obkxrVEpra1BHUG5PQlh2eHg4RU4yZ2N4cElZRnc5T21OUFFyQ3d0ZFVTaEVETjZFZWZjTkwtTjRQV0JYNXEzLXlhWHJhbmJVMlpZZEppQ3RDYkZsZVRadTg1THBtRHQ1WkxPTDdkcTNoODlmOU1Pd241c2ZnZGpweF91ZDFJQ0x4QklEOG51ZG1mS3hYOS1OenhTQ2hQb1ZIekpwai1lcTVObGJVNHhmMzBXeUVsT2R3ay0xY1VVb0NWOFRDcHctMEo?oc=5",
+   "vryzka": "https://finance.yahoo.com/markets/article/gold-hit-a-wall-in-2026-this-is-what-wall-street-sees-for-the-precious-metal-in-2027-130432939.html?.tsrc=rss",
    "izvor": "Yahoo Finance",
    "chas": "2026-12-22T13:04:32Z",
    "vazhnost": 2,
    "za": "злато",
-   "emisiya": "Google злато",
+   "emisiya": "Yahoo долар",
    "chas_ot_iztochnika": true,
    "duma": "gold",
    "zashto": "Пряко за златото.",
@@ -2492,45 +2535,6 @@
    "bg": "Минна компания съобщава резултати от сондажи за злато"
   },
   {
-   "zaglavie": "TARGA DRILLS MORE GOLD AT OPINACA, EXTENDING GOLD MINERALIZED FOOTPRINT TO 5.1 KM",
-   "vryzka": "https://finance.yahoo.com/markets/commodities/articles/targa-drills-more-gold-opinaca-123000442.html?.tsrc=rss",
-   "izvor": "Yahoo Finance",
-   "chas": "2026-12-22T12:30:00Z",
-   "vazhnost": 2,
-   "za": "злато",
-   "emisiya": "Yahoo злато",
-   "chas_ot_iztochnika": true,
-   "duma": "gold",
-   "zashto": "Пряко за златото.",
-   "bg": "Новина от минния бранш (злато)"
-  },
-  {
-   "zaglavie": "Gold price today, Tuesday, December 22, 2026: Gold is down nearly 17% in the past year as investors look to 2027",
-   "vryzka": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNWDZWaDM5MU93QTFRN0N3MlAyM3p3N0JHVjB4aTVPajRRaGVERTBfTVd1VWpBZmJNc1BlV0ZNYXI1eVRMZ0FUUWt0MW9wcnlXWjE2Q1drR1E2QklhWHhvR21YbmFDRUt4RDNtNml5WFgxbDZ1TkV6NnBwQXk0ZFdISm1TR0hZOFJtSUswdEZINjBMX0VheHRnRzB5alRfd2xpVFFKM2wtWWJCNmFTNklncWpfT3pDOEZFMEktRjR6a2VFUmFkLVJxSjJKOVE3TjNMeXhwOTZXRnFxZGlTeWRCOExqd1VQMWN4RGs1dmtNT2VlaUhiRzJyc2ZDTXRCc2lxTVdHR2xjRGVJTWd3Y0FlUw?oc=5",
-   "izvor": "Yahoo Finance",
-   "chas": "2026-12-22T12:23:00Z",
-   "vazhnost": 2,
-   "za": "злато",
-   "emisiya": "Google злато",
-   "chas_ot_iztochnika": true,
-   "duma": "gold",
-   "zashto": "Пряко за златото.",
-   "bg": "Цената на златото днес"
-  },
-  {
-   "zaglavie": "Angkor Resources Corp. Implements Sorbie Financing with First Monthly Settlement Received (TSXV: ANK)",
-   "vryzka": "https://canadianmarkets.news/angkor-resources-corp-implements-sorbie-financing-with-first-monthly-settlement-received-tsxv-ank/?.tsrc=rss",
-   "izvor": "Yahoo Finance",
-   "chas": "2026-12-22T12:15:10Z",
-   "vazhnost": 1,
-   "za": "злато",
-   "emisiya": "Yahoo злато",
-   "chas_ot_iztochnika": true,
-   "duma": null,
-   "zashto": null,
-   "bg": null
-  },
-  {
    "zaglavie": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement ta",
    "vryzka": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
    "izvor": "Fed",
@@ -2615,10 +2619,10 @@
    "chas": "2026-12-09T19:00:00Z",
    "vazhnost": 3,
    "za": "лихви",
-   "emisiya": "Fed политика",
+   "emisiya": "Fed всички",
    "chas_ot_iztochnika": true,
    "duma": "fomc",
-   "zashto": "Решение или изявление на Фед за паричната политика — най-силният лост върху златото.",
+   "zashto": "Съобщение на Фед — лихвите и парите в САЩ стигат до златото.",
    "bg": "Решението на Фед за лихвата (изявлението на FOMC)"
   },
   {
@@ -2628,13 +2632,13 @@
    "chas": "2026-12-09T19:00:00Z",
    "vazhnost": 3,
    "za": "лихви",
-   "emisiya": "Fed политика",
+   "emisiya": "Fed всички",
    "chas_ot_iztochnika": true,
    "duma": "fomc",
-   "zashto": "Решение или изявление на Фед за паричната политика — най-силният лост върху златото.",
+   "zashto": "Съобщение на Фед — лихвите и парите в САЩ стигат до златото.",
    "bg": "Прогнозите на Фед за икономиката и лихвата (FOMC)"
   }
  ],
- "s_bg_red": 94,
+ "s_bg_red": 93,
  "mahnati_ezik": 0
 }
