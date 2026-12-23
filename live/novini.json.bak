@@ -1,39 +1,56 @@
 {
- "kogato": "2026-12-23T12:03:45Z",
- "sekundi": 0.54,
+ "kogato": "2026-12-23T12:14:44Z",
+ "sekundi": 0.5,
  "broi": 200,
- "novi_tozi_pyt": 7,
+ "novi_tozi_pyt": 4,
  "iztochnici_ok": [
-  "Fed политика",
-  "Fed речи",
   "Fed всички",
-  "Investing",
+  "Fed речи",
   "MarketWatch",
-  "Yahoo злато",
+  "Investing",
+  "Fed политика",
   "Yahoo долар",
+  "Yahoo злато",
   "CNBC",
   "Mining.com",
   "FT пазари",
-  "Google злато",
   "Google Fed"
  ],
- "iztochnici_padnali": [],
+ "iztochnici_padnali": [
+  {
+   "ime": "Google злато",
+   "greshka": "HTTPError: HTTP Error 429: Too Many Requests"
+  }
+ ],
  "belezhki": [
-  "новини · CNBC · 30 бр. за 0.18с",
-  "новини · FT пазари · 25 бр. за 0.37с",
-  "новини · Fed всички · 13 бр. за 0.08с",
-  "новини · Fed политика · 15 бр. за 0.07с",
-  "новини · Fed речи · 15 бр. за 0.07с",
-  "новини · Google Fed · 40 бр. за 0.42с",
-  "новини · Google злато · 40 бр. за 0.39с",
-  "новини · Investing · 10 бр. за 0.13с",
-  "новини · MarketWatch · 10 бр. за 0.14с",
-  "новини · Mining.com · 36 бр. за 0.28с",
+  "новини · CNBC · 30 бр. за 0.2с",
+  "новини · FT пазари · 25 бр. за 0.33с",
+  "новини · Fed всички · 13 бр. за 0.07с",
+  "новини · Fed политика · 15 бр. за 0.13с",
+  "новини · Fed речи · 15 бр. за 0.08с",
+  "новини · Google Fed · 40 бр. за 0.38с",
+  "новини · Google злато · ПАДНА: HTTPError: HTTP Error 429: Too Many Requests",
+  "новини · Investing · 10 бр. за 0.11с",
+  "новини · MarketWatch · 10 бр. за 0.08с",
+  "новини · Mining.com · 36 бр. за 0.29с",
   "новини · Yahoo долар · 17 бр. за 0.15с",
-  "новини · Yahoo злато · 20 бр. за 0.14с",
-  "новини · български ред: 118 от 200 · махнати по език: 1"
+  "новини · Yahoo злато · 20 бр. за 0.17с",
+  "новини · български ред: 120 от 200 · махнати по език: 1"
  ],
  "novini": [
+  {
+   "zaglavie": "The S&P 500 winning streak was snapped. Here’s why 309 stocks tell a different story.",
+   "vryzka": "https://www.marketwatch.com/story/the-s-p-500-winning-streak-was-snapped-heres-why-309-stocks-tell-a-different-story-152b2b96?mod=mw_rss_topstories",
+   "izvor": "MarketWatch",
+   "chas": "2026-12-23T12:05:00Z",
+   "vazhnost": 1,
+   "za": "общо",
+   "emisiya": "MarketWatch",
+   "chas_ot_iztochnika": true,
+   "duma": null,
+   "zashto": null,
+   "bg": null
+  },
   {
    "zaglavie": "IAMGOLD Files Technical Report for the Côté Gold Project",
    "vryzka": "https://finance.yahoo.com/markets/commodities/articles/iamgold-files-technical-report-c-120000270.html?.tsrc=rss",
@@ -59,6 +76,19 @@
    "duma": "gold",
    "zashto": "Пряко за златото.",
    "bg": null
+  },
+  {
+   "zaglavie": "Goldera Exploration Program at Egan Outlines a 1-Kilometre Gold Trend and Additional Untested Gold-in Soil Anomaly up to 134 ppb Au",
+   "vryzka": "https://finance.yahoo.com/markets/commodities/articles/goldera-exploration-program-egan-outlines-120000265.html?.tsrc=rss",
+   "izvor": "Yahoo Finance",
+   "chas": "2026-12-23T12:00:00Z",
+   "vazhnost": 2,
+   "za": "злато",
+   "emisiya": "Yahoo злато",
+   "chas_ot_iztochnika": true,
+   "duma": "gold",
+   "zashto": "Пряко за златото.",
+   "bg": "Новина от минния бранш (злато)"
   },
   {
    "zaglavie": "W2 Critical Minerals Corp. Provides Overview of its Critical Mineral Property Portfolio Following Completion of Spin-Out from White Gold Corp.",
@@ -87,6 +117,19 @@
    "bg": null
   },
   {
+   "zaglavie": "Consumer confidence tumbles 10 points in December as inflation and rate fears bite",
+   "vryzka": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOZ0E5WERINk02em5hUV95QVRHN0hQOWI4bWhLVEdhTWs0c2dmdWpRYTE3ODljQUV1bENTdHNsRGh3NnA2OXJCRkVXRkNfNjNUemVmRnRyNi00cm5IOUx3QUdNLUl6VG1RTVZRRks1N0g3WFZKX3JTWlF2SkM0SEtFYnRKT21XcVpVRDE4aUlZdkhWTC1sR21sclU1bEZ0NFdiNTNlbHc1OXdhU3hJbTI0c3BZTmhqU0I0anVwRGNCTktEcHdTdFNGNm1DQk5CdFJ1SGNzS1NVZw?oc=5",
+   "izvor": "InvestmentNews",
+   "chas": "2026-12-23T12:00:00Z",
+   "vazhnost": 3,
+   "za": "лихви",
+   "emisiya": "Google Fed",
+   "chas_ot_iztochnika": true,
+   "duma": "inflation",
+   "zashto": "Инфлацията е основната причина да се държи злато — то пази стойност, когато парите я губят.",
+   "bg": "Данни за доверието на потребителите"
+  },
+  {
    "zaglavie": "Largest U.S. grid operator misses power target again as AI demand outpaces new supply 2-to-1",
    "vryzka": "https://www.marketwatch.com/story/largest-u-s-grid-operator-misses-power-target-again-as-ai-demand-outpaces-new-supply-2-to-1-e491d5d5?mod=mw_rss_topstories",
    "izvor": "MarketWatch",
@@ -111,6 +154,19 @@
    "duma": "gold",
    "zashto": "Пряко за златото.",
    "bg": null
+  },
+  {
+   "zaglavie": "Treasuries Steady as Traders Await Release of PCE Inflation Data",
+   "vryzka": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQzlNMGxoOU9qWVFlWWR1NU5LYTVBaXNRcnpLNnc5YmdZci0xM3hKWWNlMU84UXhPa0lEX05lTnRrUE5FS3c3S2RBVHV3dGZqVWxhOFI4dGJIVlQyTlc1UFhHV1JwQWhwNGp4b0RsTUZidlNMQTNPQmN3T0FVUFZkYldaMTZYRVh1T2RORmk3bFVvVmNNUE15amZTcDJuSzV2YktlOHUyNExabE9XY1dSeWk3MWtDdw?oc=5",
+   "izvor": "Bloomberg.com",
+   "chas": "2026-12-23T11:33:12Z",
+   "vazhnost": 3,
+   "za": "лихви",
+   "emisiya": "Google Fed",
+   "chas_ot_iztochnika": true,
+   "duma": "pce",
+   "zashto": "Това е измерването на инфлацията, което Fed гледа най-внимателно при решението за лихвата.",
+   "bg": "Данни за инфлацията в САЩ (PCE)"
   },
   {
    "zaglavie": "Aura Minerals Secures Exclusive Copper and Gold Rights in the Carajás Mineral Province in Brazil",
@@ -223,7 +279,7 @@
    "chas": "2026-12-23T11:11:17Z",
    "vazhnost": 3,
    "za": "злато",
-   "emisiya": "Google злато",
+   "emisiya": "Google Fed",
    "chas_ot_iztochnika": true,
    "duma": "inflation",
    "zashto": "Инфлацията е основната причина да се държи злато — то пази стойност, когато парите я губят.",
@@ -231,12 +287,12 @@
   },
   {
    "zaglavie": "Gold Price Today on December 23, 2026",
-   "vryzka": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZEJWOXNTbGg1dmcyR094cEpHMU9saUhpN05BYlB5SElzai0yQ2ZZSldvQy04MkxENkQ1dzVyd1FXUWg2aWV1REdiQ3BQLWNTSFd0RjdyRUxkZ0NkMEhFZDYwTUNGdUFaM2g5WFFtZ18yb3o5TGFXRElCcTBYbnVCSWtjMDVmOUtnMGhVUW5lZXdqa2t2cnQwT2xRb3AtM00xQlJJ?oc=5",
-   "izvor": "USA Today",
-   "chas": "2026-12-23T11:11:00Z",
+   "vryzka": "https://www.usatoday.com/story/money/investing/2026/12/23/gold-price-on-december-23-2026/93358870007/?.tsrc=rss",
+   "izvor": "Yahoo Finance",
+   "chas": "2026-12-23T11:09:49Z",
    "vazhnost": 2,
    "za": "злато",
-   "emisiya": "Google злато",
+   "emisiya": "Yahoo злато",
    "chas_ot_iztochnika": true,
    "duma": "gold",
    "zashto": "Пряко за златото.",
@@ -256,6 +312,19 @@
    "bg": null
   },
   {
+   "zaglavie": "Investors are hoping gold prices rebound, but some clear challenges lie ahead",
+   "vryzka": "https://financialpost.com/economy/investors-gold-prices-rebound-clear-challenges-lie-ahead/?.tsrc=rss",
+   "izvor": "Yahoo Finance",
+   "chas": "2026-12-23T11:00:00Z",
+   "vazhnost": 3,
+   "za": "злато",
+   "emisiya": "Yahoo долар",
+   "chas_ot_iztochnika": true,
+   "duma": "rates",
+   "zashto": "Лихвите са прекият съперник на златото: то не носи доход и поевтинява, когато другаде плащат повече.",
+   "bg": null
+  },
+  {
    "zaglavie": "Hannan's Previsto Gold System Keeps Growing: 1,078 of 1,078 Channel Samples Mineralized, Open in All Directions",
    "vryzka": "https://finance.yahoo.com/markets/commodities/articles/hannans-previsto-gold-system-keeps-110000027.html?.tsrc=rss",
    "izvor": "Yahoo Finance",
@@ -267,19 +336,6 @@
    "duma": "gold",
    "zashto": "Пряко за златото.",
    "bg": "Новина от минния бранш (злато)"
-  },
-  {
-   "zaglavie": "Investors are hoping gold prices rebound, but some clear challenges lie ahead",
-   "vryzka": "https://financialpost.com/economy/investors-gold-prices-rebound-clear-challenges-lie-ahead/?.tsrc=rss",
-   "izvor": "Yahoo Finance",
-   "chas": "2026-12-23T11:00:00Z",
-   "vazhnost": 3,
-   "za": "злато",
-   "emisiya": "Yahoo злато",
-   "chas_ot_iztochnika": true,
-   "duma": "rates",
-   "zashto": "Лихвите са прекият съперник на златото: то не носи доход и поевтинява, когато другаде плащат повече.",
-   "bg": null
   },
   {
    "zaglavie": "SoftBank’s $200 billion OpenAI bet: Why Masayoshi Son isn’t worried about a dot-com repeat",
@@ -535,7 +591,7 @@
    "chas": "2026-12-23T09:28:23Z",
    "vazhnost": 3,
    "za": "лихви",
-   "emisiya": "Yahoo злато",
+   "emisiya": "Yahoo долар",
    "chas_ot_iztochnika": true,
    "duma": "pce",
    "zashto": "Това е измерването на инфлацията, което Fed гледа най-внимателно при решението за лихвата.",
@@ -717,7 +773,7 @@
    "chas": "2026-12-23T08:00:00Z",
    "vazhnost": 3,
    "za": "злато",
-   "emisiya": "Yahoo злато",
+   "emisiya": "Yahoo долар",
    "chas_ot_iztochnika": true,
    "duma": "fed",
    "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
@@ -886,7 +942,7 @@
    "chas": "2026-12-23T06:59:00Z",
    "vazhnost": 3,
    "za": "долар",
-   "emisiya": "Yahoo злато",
+   "emisiya": "Yahoo долар",
    "chas_ot_iztochnika": true,
    "duma": "pce",
    "zashto": "Това е измерването на инфлацията, което Fed гледа най-внимателно при решението за лихвата.",
@@ -964,7 +1020,7 @@
    "chas": "2026-12-23T06:23:41Z",
    "vazhnost": 3,
    "za": "злато",
-   "emisiya": "Google злато",
+   "emisiya": "Google Fed",
    "chas_ot_iztochnika": true,
    "duma": "rates",
    "zashto": "Лихвите са прекият съперник на златото: то не носи доход и поевтинява, когато другаде плащат повече.",
@@ -1809,7 +1865,7 @@
    "chas": "2026-12-23T00:58:01Z",
    "vazhnost": 3,
    "za": "лихви",
-   "emisiya": "Yahoo злато",
+   "emisiya": "Yahoo долар",
    "chas_ot_iztochnika": true,
    "duma": "inflation",
    "zashto": "Инфлацията е основната причина да се държи злато — то пази стойност, когато парите я губят.",
@@ -2479,58 +2535,6 @@
    "bg": "Доларът е под натиск на фона на данните за доверието на потребителите в САЩ"
   },
   {
-   "zaglavie": "Trump Says US Could Make $20 Trillion Over 10 Years If Fed Cuts Rates by 3 Points: ‘Serious Money’",
-   "vryzka": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMXBpZGs5OGNGdEVzVE1YajMtQzdrSWp1eExkQmJMd2QzVWIybUZISVp5aGdwbnZieGZ2UTVHcEFHQ0pPYjRmZ1ZPcXRVU0pkTnBLMzVOeGEzaHBFMGt4WVlGYzR3NjVHS01Zdmwtbk9aZWZIbjBfMG5vMVllOWdqT2V6aXo5X0cxWDVIMk5qLXc?oc=5",
-   "izvor": "Yahoo Finance",
-   "chas": "2026-12-22T20:30:05Z",
-   "vazhnost": 3,
-   "za": "лихви",
-   "emisiya": "Google Fed",
-   "chas_ot_iztochnika": true,
-   "duma": "fed",
-   "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
-   "bg": "Тръмп и лихвата на Фед"
-  },
-  {
-   "zaglavie": "CLEAR GOLD RES INC (CFAGF) Stock Price and Data",
-   "vryzka": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9HbGRIS09xNWp3S0ZzcGhHeXBPbzYtOGNnVFR4TWxMRkNsMGxvaG50S3FPUmp1NDliQ0FIZUdTSUM5ZXNHOTlHRjd2a2p4eUxiWE5SLXVUSEtLNWVCa1BodXd6STU4TnA4R3c?oc=5",
-   "izvor": "Business Insider",
-   "chas": "2026-12-22T20:21:59Z",
-   "vazhnost": 2,
-   "za": "злато",
-   "emisiya": "Google злато",
-   "chas_ot_iztochnika": true,
-   "duma": "gold",
-   "zashto": "Пряко за златото.",
-   "bg": null
-  },
-  {
-   "zaglavie": "Moderna is leading the S&P 500 this year. Here’s what next for its personalized cancer vaccine.",
-   "vryzka": "https://www.marketwatch.com/story/moderna-is-this-years-top-stock-heres-what-next-for-its-personalized-cancer-vaccine-08fabd3c?mod=mw_rss_topstories",
-   "izvor": "MarketWatch",
-   "chas": "2026-12-22T20:19:00Z",
-   "vazhnost": 1,
-   "za": "общо",
-   "emisiya": "MarketWatch",
-   "chas_ot_iztochnika": true,
-   "duma": null,
-   "zashto": null,
-   "bg": null
-  },
-  {
-   "zaglavie": "Moderna is this year’s top stock. Here’s what next for its personalized cancer vaccine.",
-   "vryzka": "https://www.marketwatch.com/story/moderna-is-this-years-top-stock-heres-what-next-for-its-personalized-cancer-vaccine-08fabd3c?mod=mw_rss_topstories",
-   "izvor": "MarketWatch",
-   "chas": "2026-12-22T20:19:00Z",
-   "vazhnost": 1,
-   "za": "общо",
-   "emisiya": "MarketWatch",
-   "chas_ot_iztochnika": true,
-   "duma": null,
-   "zashto": null,
-   "bg": null
-  },
-  {
    "zaglavie": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement ta",
    "vryzka": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
    "izvor": "Fed",
@@ -2615,10 +2619,10 @@
    "chas": "2026-12-09T19:00:00Z",
    "vazhnost": 3,
    "za": "лихви",
-   "emisiya": "Fed политика",
+   "emisiya": "Fed всички",
    "chas_ot_iztochnika": true,
    "duma": "fomc",
-   "zashto": "Решение или изявление на Фед за паричната политика — най-силният лост върху златото.",
+   "zashto": "Съобщение на Фед — лихвите и парите в САЩ стигат до златото.",
    "bg": "Решението на Фед за лихвата (изявлението на FOMC)"
   },
   {
@@ -2628,13 +2632,13 @@
    "chas": "2026-12-09T19:00:00Z",
    "vazhnost": 3,
    "za": "лихви",
-   "emisiya": "Fed политика",
+   "emisiya": "Fed всички",
    "chas_ot_iztochnika": true,
    "duma": "fomc",
-   "zashto": "Решение или изявление на Фед за паричната политика — най-силният лост върху златото.",
+   "zashto": "Съобщение на Фед — лихвите и парите в САЩ стигат до златото.",
    "bg": "Прогнозите на Фед за икономиката и лихвата (FOMC)"
   }
  ],
- "s_bg_red": 118,
+ "s_bg_red": 120,
  "mahnati_ezik": 1
 }
