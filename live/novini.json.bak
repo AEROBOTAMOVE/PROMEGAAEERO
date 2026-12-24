@@ -1,52 +1,46 @@
 {
- "kogato": "2026-12-24T17:13:00Z",
- "sekundi": 0.48,
+ "kogato": "2026-12-24T17:23:08Z",
+ "sekundi": 7.03,
  "broi": 200,
- "novi_tozi_pyt": 2,
+ "novi_tozi_pyt": 0,
  "iztochnici_ok": [
-  "MarketWatch",
   "Fed политика",
   "Fed всички",
+  "MarketWatch",
+  "Fed речи",
   "Yahoo долар",
   "Yahoo злато",
   "Investing",
-  "Fed речи",
   "Mining.com",
   "CNBC",
-  "FT пазари",
-  "Google злато",
-  "Google Fed"
+  "FT пазари"
  ],
- "iztochnici_padnali": [],
+ "iztochnici_padnali": [
+  {
+   "ime": "Google злато",
+   "greshka": "HTTPError: HTTP Error 503: Service Unavailable"
+  },
+  {
+   "ime": "Google Fed",
+   "greshka": "HTTPError: HTTP Error 503: Service Unavailable"
+  }
+ ],
  "belezhki": [
-  "новини · CNBC · 30 бр. за 0.21с",
+  "новини · CNBC · 30 бр. за 0.22с",
   "новини · FT пазари · 25 бр. за 0.3с",
   "новини · Fed всички · 13 бр. за 0.05с",
   "новини · Fed политика · 15 бр. за 0.05с",
-  "новини · Fed речи · 15 бр. за 0.13с",
-  "новини · Google Fed · 40 бр. за 0.4с",
-  "новини · Google злато · 40 бр. за 0.42с",
-  "новини · Investing · 10 бр. за 0.11с",
+  "новини · Fed речи · 15 бр. за 0.05с",
+  "новини · Google Fed · ПАДНА: HTTPError: HTTP Error 503: Service Unavailable",
+  "новини · Google злато · ПАДНА: HTTPError: HTTP Error 503: Service Unavailable",
+  "новини · Investing · 10 бр. за 0.1с",
   "новини · MarketWatch · 10 бр. за 0.04с",
-  "новини · Mining.com · 36 бр. за 0.15с",
+  "новини · Mining.com · 36 бр. за 0.17с",
   "новини · Yahoo долар · 14 бр. за 0.08с",
-  "новини · Yahoo злато · 19 бр. за 0.09с",
-  "новини · български ред: 103 от 200 · махнати по език: 1"
+  "новини · Yahoo злато · 19 бр. за 0.08с",
+  "новини · български ред: 103 от 200 · махнати по език: 0"
  ],
  "novini": [
-  {
-   "zaglavie": "Gold Price Today on December 24, 2026",
-   "vryzka": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONGVqM0pPWF83X1JpSG1JR25zYWpmLVBvR3lUVzdDQlFUQk9wUWlyM1EyeS0yOWVtMzNNWDRxbjh0NFZWc1Bya3hONkhJbEF4Wm83MkdENEhTOHdXVDN5V2RxNUtmellaMWVkbHZxbDV1Q3hJNUpJRUxmY1NaYnllbkFSV1R6QUhmQU9rU3BEZ3M2amUtcDJTQmZnbk54THktcFlj?oc=5",
-   "izvor": "USA Today",
-   "chas": "2026-12-24T17:08:00Z",
-   "vazhnost": 2,
-   "za": "злато",
-   "emisiya": "Google злато",
-   "chas_ot_iztochnika": true,
-   "duma": "gold",
-   "zashto": "Пряко за златото.",
-   "bg": "Цената на златото днес"
-  },
   {
    "zaglavie": "Limited Edition Collectibles: When 'Limited' Actually Means Worthless",
    "vryzka": "https://moneylion.com/trending/money/limited-edition-collectibles-or-worthless-trash?.tsrc=rss",
@@ -217,19 +211,6 @@
    "bg": null
   },
   {
-   "zaglavie": "The record, the plunge and the heists: Most popular stories of gold’s worst year since 2013",
-   "vryzka": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5raTVsVHNpRnBMZ2h6WUNRdGdVYnM1MVRxMkV3cW5vYWdFYlQ4dUsydDkxeTlESGY0YkN1WWVYeUZqclMyeGl4cUpydl9xMk14Y2ZFVjQ4Z25ZdmVrUy1weGZnSG85OVY5Tm1iLQ?oc=5",
-   "izvor": "Mining.com",
-   "chas": "2026-12-24T16:07:30Z",
-   "vazhnost": 2,
-   "za": "злато",
-   "emisiya": "Google злато",
-   "chas_ot_iztochnika": true,
-   "duma": "gold",
-   "zashto": "Пряко за златото.",
-   "bg": null
-  },
-  {
    "zaglavie": "Gifting $19,000 tax-free sounds simple — until family expectations and strings attached get in the way",
    "vryzka": "https://www.marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235?mod=mw_rss_topstories",
    "izvor": "MarketWatch",
@@ -240,6 +221,19 @@
    "chas_ot_iztochnika": true,
    "duma": null,
    "zashto": null,
+   "bg": null
+  },
+  {
+   "zaglavie": "The record, the plunge and the heists: Most popular stories of gold’s worst year since 2013",
+   "vryzka": "https://www.mining.com/gold-price-most-popular-stories-2026/",
+   "izvor": "Mining.com",
+   "chas": "2026-12-24T16:01:24Z",
+   "vazhnost": 2,
+   "za": "злато",
+   "emisiya": "Mining.com",
+   "chas_ot_iztochnika": true,
+   "duma": "gold",
+   "zashto": "Пряко за златото.",
    "bg": null
   },
   {
@@ -1254,6 +1248,19 @@
    "chas_ot_iztochnika": true,
    "duma": "rate",
    "zashto": "Лихвите са прекият съперник на златото: то не носи доход и поевтинява, когато другаде плащат повече.",
+   "bg": "Цената на златото днес"
+  },
+  {
+   "zaglavie": "Gold Price Today on December 24, 2026",
+   "vryzka": "https://www.usatoday.com/story/money/investing/2026/12/24/gold-price-on-december-24-2026/93370194007/?.tsrc=rss",
+   "izvor": "Yahoo Finance",
+   "chas": "2026-12-24T11:09:15Z",
+   "vazhnost": 2,
+   "za": "злато",
+   "emisiya": "Yahoo злато",
+   "chas_ot_iztochnika": true,
+   "duma": "gold",
+   "zashto": "Пряко за златото.",
    "bg": "Цената на златото днес"
   },
   {
@@ -2636,5 +2643,5 @@
   }
  ],
  "s_bg_red": 103,
- "mahnati_ezik": 1
+ "mahnati_ezik": 0
 }
