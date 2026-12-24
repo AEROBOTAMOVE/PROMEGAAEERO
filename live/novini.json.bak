@@ -1,36 +1,40 @@
 {
- "kogato": "2026-12-24T07:08:59Z",
- "sekundi": 0.47,
+ "kogato": "2026-12-24T07:19:00Z",
+ "sekundi": 0.55,
  "broi": 200,
  "novi_tozi_pyt": 1,
  "iztochnici_ok": [
   "MarketWatch",
-  "Fed всички",
-  "Google злато",
-  "Yahoo злато",
-  "Investing",
-  "Yahoo долар",
-  "Fed политика",
   "Fed речи",
+  "Fed политика",
   "Mining.com",
+  "Investing",
+  "Yahoo злато",
+  "Yahoo долар",
   "CNBC",
   "FT пазари",
+  "Google злато",
   "Google Fed"
  ],
- "iztochnici_padnali": [],
+ "iztochnici_padnali": [
+  {
+   "ime": "Fed всички",
+   "greshka": "HTTPError: HTTP Error 404: Not Found"
+  }
+ ],
  "belezhki": [
-  "новини · CNBC · 30 бр. за 0.28с",
-  "новини · FT пазари · 25 бр. за 0.29с",
-  "новини · Fed всички · 13 бр. за 0.06с",
-  "новини · Fed политика · 15 бр. за 0.14с",
-  "новини · Fed речи · 15 бр. за 0.15с",
-  "новини · Google Fed · 40 бр. за 0.39с",
-  "новини · Google злато · 40 бр. за 0.05с",
+  "новини · CNBC · 30 бр. за 0.26с",
+  "новини · FT пазари · 25 бр. за 0.28с",
+  "новини · Fed всички · ПАДНА: HTTPError: HTTP Error 404: Not Found",
+  "новини · Fed политика · 15 бр. за 0.06с",
+  "новини · Fed речи · 15 бр. за 0.06с",
+  "новини · Google Fed · 40 бр. за 0.44с",
+  "новини · Google злато · 40 бр. за 0.41с",
   "новини · Investing · 10 бр. за 0.11с",
-  "новини · MarketWatch · 10 бр. за 0.03с",
-  "новини · Mining.com · 36 бр. за 0.15с",
-  "новини · Yahoo долар · 15 бр. за 0.14с",
-  "новини · Yahoo злато · 20 бр. за 0.09с",
+  "новини · MarketWatch · 10 бр. за 0.05с",
+  "новини · Mining.com · 36 бр. за 0.09с",
+  "новини · Yahoo долар · 15 бр. за 0.2с",
+  "новини · Yahoo злато · 20 бр. за 0.14с",
   "новини · български ред: 120 от 200 · махнати по език: 2"
  ],
  "novini": [
@@ -46,6 +50,19 @@
    "duma": "fed",
    "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
    "bg": "Златото и очакванията за по-висока лихва от Фед"
+  },
+  {
+   "zaglavie": "Gold drifts higher as dollar rally pauses",
+   "vryzka": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMm9VQ2lwUVVmdXVrd0h5V0F0aHh0LWVPVjN2S1ljN0pTMVNBdy04YTFiNXpZcDVOVERVbDhqME5qSjkzY2FQQjl2MzEtRFE1ZHJrVllWdGxHWXVFOG9jYmJadVlqM28yeUVFcEhycHZWQzhxaWRpdkxLcTRsSzQtOGdsakZaXzNpdVc3S0tsRGxFNEpqZ1pWODRkU1o2bTZKeFhFbk5oaV9IcW1qY25z?oc=5",
+   "izvor": "Reuters",
+   "chas": "2026-12-24T07:03:17Z",
+   "vazhnost": 2,
+   "za": "злато",
+   "emisiya": "Google злато",
+   "chas_ot_iztochnika": true,
+   "duma": "gold",
+   "zashto": "Пряко за златото.",
+   "bg": "Златото леко поскъпва на фона на движението на долара"
   },
   {
    "zaglavie": "Gold (XAUUSD) & Silver Price Forecast: Gold Breaks Trendline, Is $3,688.49 Next?",
@@ -2518,19 +2535,6 @@
    "bg": "Данни за инфлацията в САЩ"
   },
   {
-   "zaglavie": "Seabridge Gold stock jumps as BC reaffirms KSM mine certificate",
-   "vryzka": "https://finance.yahoo.com/markets/stocks/articles/seabridge-gold-stock-jumps-bc-163813999.html?.tsrc=rss",
-   "izvor": "Yahoo Finance",
-   "chas": "2026-12-23T16:38:13Z",
-   "vazhnost": 2,
-   "za": "злато",
-   "emisiya": "Yahoo злато",
-   "chas_ot_iztochnika": true,
-   "duma": "gold",
-   "zashto": "Пряко за златото.",
-   "bg": "Новина от минния бранш (злато)"
-  },
-  {
    "zaglavie": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement ta",
    "vryzka": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
    "izvor": "Fed",
@@ -2615,10 +2619,10 @@
    "chas": "2026-12-09T19:00:00Z",
    "vazhnost": 3,
    "za": "лихви",
-   "emisiya": "Fed всички",
+   "emisiya": "Fed политика",
    "chas_ot_iztochnika": true,
    "duma": "fomc",
-   "zashto": "Съобщение на Фед — лихвите и парите в САЩ стигат до златото.",
+   "zashto": "Решение или изявление на Фед за паричната политика — най-силният лост върху златото.",
    "bg": "Решението на Фед за лихвата (изявлението на FOMC)"
   },
   {
@@ -2628,10 +2632,10 @@
    "chas": "2026-12-09T19:00:00Z",
    "vazhnost": 3,
    "za": "лихви",
-   "emisiya": "Fed всички",
+   "emisiya": "Fed политика",
    "chas_ot_iztochnika": true,
    "duma": "fomc",
-   "zashto": "Съобщение на Фед — лихвите и парите в САЩ стигат до златото.",
+   "zashto": "Решение или изявление на Фед за паричната политика — най-силният лост върху златото.",
    "bg": "Прогнозите на Фед за икономиката и лихвата (FOMC)"
   }
  ],
