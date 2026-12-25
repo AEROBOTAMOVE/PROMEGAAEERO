@@ -1,39 +1,56 @@
 {
- "kogato": "2026-12-25T07:20:07Z",
- "sekundi": 0.51,
+ "kogato": "2026-12-25T07:30:08Z",
+ "sekundi": 0.45,
  "broi": 200,
  "novi_tozi_pyt": 1,
  "iztochnici_ok": [
-  "MarketWatch",
   "Fed всички",
-  "Fed речи",
   "Fed политика",
+  "Fed речи",
+  "MarketWatch",
   "Investing",
-  "Yahoo злато",
-  "Yahoo долар",
   "Mining.com",
+  "Yahoo долар",
+  "Yahoo злато",
   "FT пазари",
   "CNBC",
-  "Google злато",
-  "Google Fed"
+  "Google злато"
  ],
- "iztochnici_padnali": [],
+ "iztochnici_padnali": [
+  {
+   "ime": "Google Fed",
+   "greshka": "HTTPError: HTTP Error 429: Too Many Requests"
+  }
+ ],
  "belezhki": [
-  "новини · CNBC · 30 бр. за 0.25с",
+  "новини · CNBC · 30 бр. за 0.37с",
   "новини · FT пазари · 25 бр. за 0.23с",
-  "новини · Fed всички · 13 бр. за 0.06с",
-  "новини · Fed политика · 15 бр. за 0.07с",
-  "новини · Fed речи · 15 бр. за 0.06с",
-  "новини · Google Fed · 40 бр. за 0.39с",
-  "новини · Google злато · 40 бр. за 0.36с",
-  "новини · Investing · 10 бр. за 0.1с",
-  "новини · MarketWatch · 10 бр. за 0.04с",
-  "новини · Mining.com · 36 бр. за 0.18с",
+  "новини · Fed всички · 13 бр. за 0.05с",
+  "новини · Fed политика · 15 бр. за 0.05с",
+  "новини · Fed речи · 15 бр. за 0.07с",
+  "новини · Google Fed · ПАДНА: HTTPError: HTTP Error 429: Too Many Requests",
+  "новини · Google злато · 40 бр. за 0.38с",
+  "новини · Investing · 10 бр. за 0.09с",
+  "новини · MarketWatch · 10 бр. за 0.09с",
+  "новини · Mining.com · 36 бр. за 0.11с",
   "новини · Yahoo долар · 17 бр. за 0.14с",
-  "новини · Yahoo злато · 19 бр. за 0.14с",
-  "новини · български ред: 115 от 200 · махнати по език: 2"
+  "новини · Yahoo злато · 19 бр. за 0.17с",
+  "новини · български ред: 115 от 200 · махнати по език: 0"
  ],
  "novini": [
+  {
+   "zaglavie": "Newmont (NEM) Could Be 63% Overvalued On Gold Price Rebound And Margin Debate",
+   "vryzka": "https://finance.yahoo.com/markets/stocks/articles/newmont-nem-could-63-overvalued-070908295.html?.tsrc=rss",
+   "izvor": "Yahoo Finance",
+   "chas": "2026-12-25T07:09:08Z",
+   "vazhnost": 2,
+   "za": "злато",
+   "emisiya": "Yahoo злато",
+   "chas_ot_iztochnika": true,
+   "duma": "gold",
+   "zashto": "Пряко за златото.",
+   "bg": null
+  },
   {
    "zaglavie": "Gold rate in Hyderabad today, December 25: 24K gold remains above ₹1.29 lakh per 10 grams; check 22K, 20K and 18K prices",
    "vryzka": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNcm5SdzRCOTd1cXFjY0pYeXBQdjdia3VuSGIyVTJZVVh1TS1KSDBWdlhnNTZyOUhNb2RxdFVCQ3FKbzZQckVaUzhyOU5sNjhueDN0YUN0UkMydm9hckNrNDNIY1hqZEhPdGdqTTRCQWhtVmpRNUtxSzFSYlJxeVJ3NzNEa3EtdElEWVFQX2pwclhUNFo4UXV1ZlI4Tm9xNVNsalF3b2RUU1J1RHBkdkExLW11cWRwdWd0MW5UMzFqc3FJWV9kS0x0SVQycEJsdkhudDlIVGxUSTJINFM2RDVBMk1pcGhPbVZkZDNmRG9WT1dlV2xidHJSSjJrQnk3UlFSelljaFNqaW9lS2tiSHFobtIBlgJBVV95cUxNbXNYUzdCU0JkbXh4RzRnUWR0ZjNRNlljN0toekNNN3lSSU9pZHV4NDlOWVg0R0o2VzAzdUdDRmMtVzE2R1hDNWlnRzdaeUZ3ZlhzNy1MdEptcHYxVFJ1YmwzWmJ2dzRFTlh0NllZRUlfcjdWS1BhMGxIWndCUndhOWUzdkZmaUswM1ZSSnd",
@@ -1353,8 +1370,8 @@
    "izvor": "Yahoo Finance",
    "chas": "2026-12-24T19:32:47Z",
    "vazhnost": 1,
-   "za": "злато",
-   "emisiya": "Yahoo злато",
+   "za": "долар",
+   "emisiya": "Yahoo долар",
    "chas_ot_iztochnika": true,
    "duma": null,
    "zashto": null,
@@ -1991,7 +2008,7 @@
    "chas": "2026-12-24T15:52:02Z",
    "vazhnost": 3,
    "za": "злато",
-   "emisiya": "Yahoo злато",
+   "emisiya": "Yahoo долар",
    "chas_ot_iztochnika": true,
    "duma": "inflation",
    "zashto": "Инфлацията е основната причина да се държи злато — то пази стойност, когато парите я губят.",
@@ -2160,7 +2177,7 @@
    "chas": "2026-12-24T15:10:00Z",
    "vazhnost": 3,
    "za": "злато",
-   "emisiya": "Yahoo злато",
+   "emisiya": "Yahoo долар",
    "chas_ot_iztochnika": true,
    "duma": "fed",
    "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
@@ -2518,19 +2535,6 @@
    "bg": null
   },
   {
-   "zaglavie": "I’m the Secret Santa for an unpopular coworker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People?’",
-   "vryzka": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
-   "izvor": "MarketWatch",
-   "chas": "2026-12-24T13:15:00Z",
-   "vazhnost": 1,
-   "za": "общо",
-   "emisiya": "MarketWatch",
-   "chas_ot_iztochnika": true,
-   "duma": null,
-   "zashto": null,
-   "bg": null
-  },
-  {
    "zaglavie": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement ta",
    "vryzka": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
    "izvor": "Fed",
@@ -2636,5 +2640,5 @@
   }
  ],
  "s_bg_red": 115,
- "mahnati_ezik": 2
+ "mahnati_ezik": 0
 }
