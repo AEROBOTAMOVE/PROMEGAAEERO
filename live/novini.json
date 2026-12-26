@@ -1,39 +1,56 @@
 {
- "kogato": "2026-12-26T10:00:20Z",
- "sekundi": 0.47,
+ "kogato": "2026-12-26T10:11:20Z",
+ "sekundi": 0.61,
  "broi": 200,
  "novi_tozi_pyt": 1,
  "iztochnici_ok": [
   "Fed речи",
   "Fed политика",
   "Fed всички",
-  "Mining.com",
   "Investing",
-  "Yahoo злато",
+  "Mining.com",
   "Yahoo долар",
+  "Yahoo злато",
   "MarketWatch",
   "CNBC",
-  "FT пазари",
   "Google Fed",
-  "Google злато"
+  "FT пазари"
  ],
- "iztochnici_padnali": [],
+ "iztochnici_padnali": [
+  {
+   "ime": "Google злато",
+   "greshka": "HTTPError: HTTP Error 429: Too Many Requests"
+  }
+ ],
  "belezhki": [
-  "новини · CNBC · 30 бр. за 0.21с",
-  "новини · FT пазари · 25 бр. за 0.24с",
+  "новини · CNBC · 30 бр. за 0.22с",
+  "новини · FT пазари · 25 бр. за 0.56с",
   "новини · Fed всички · 13 бр. за 0.06с",
   "новини · Fed политика · 15 бр. за 0.05с",
-  "новини · Fed речи · 15 бр. за 0.05с",
-  "новини · Google Fed · 40 бр. за 0.25с",
-  "новини · Google злато · 40 бр. за 0.41с",
-  "новини · Investing · 10 бр. за 0.11с",
-  "новини · MarketWatch · 10 бр. за 0.19с",
-  "новини · Mining.com · 36 бр. за 0.1с",
-  "новини · Yahoo долар · 16 бр. за 0.14с",
-  "новини · Yahoo злато · 19 бр. за 0.14с",
-  "новини · български ред: 147 от 200 · махнати по език: 3"
+  "новини · Fed речи · 15 бр. за 0.04с",
+  "новини · Google Fed · 40 бр. за 0.32с",
+  "новини · Google злато · ПАДНА: HTTPError: HTTP Error 429: Too Many Requests",
+  "новини · Investing · 10 бр. за 0.08с",
+  "новини · MarketWatch · 10 бр. за 0.2с",
+  "новини · Mining.com · 36 бр. за 0.16с",
+  "новини · Yahoo долар · 16 бр. за 0.17с",
+  "новини · Yahoo злато · 19 бр. за 0.18с",
+  "новини · български ред: 147 от 200 · махнати по език: 2"
  ],
  "novini": [
+  {
+   "zaglavie": "Fed Raised Rates Despite Job Losses, Echoing a 2005 Move That Preceded an S&P 500 Drawdown",
+   "vryzka": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWWlPRzZEdWlyakVudW5ubDlLVWZxRFVFRjlBUDhkYnBCUy1pem43UlZwV0ZjeGdIcF94YnFpWGFVTkRxRTFxcEZTYm5DazM5c3N6bmd2bEl5T0REemEzZXFmSlJyZTFSVm5SaUJUTHZrRllIcGw0QnB6NjZuZ2tvcWRDZWRvYlJpRGZscHFGd0dLZWRsSS1XLTFUOVBobUszeFZNcTRrcndnQQ?oc=5",
+   "izvor": "PrimeXBT",
+   "chas": "2026-12-26T10:01:46Z",
+   "vazhnost": 3,
+   "za": "лихви",
+   "emisiya": "Google Fed",
+   "chas_ot_iztochnika": true,
+   "duma": "fed",
+   "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
+   "bg": "Фед вдигна лихвата"
+  },
   {
    "zaglavie": "Fed may raise rates further in 2027 amid persistent inflation",
    "vryzka": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQ3VGXzNrN0NhUUQ5UVdtakk2RFlKdVJzd0RQM0kzWXNXMzZIYVQySTBVdG0xUTdJamFKMzk0ZUlxSHl2WWVucnVwSjRVRG10bVlFcHc5dDdzUm9SM1d2VVc0YnBCdnBndUtsUG80LVNxM25LbWJ5cU16U01Dal9ZMkwyU3NnWWxhQ0xWdXJ3d0xFaEQtQWRLelFVZjVQWTNQYWdtNThfMFFMV0VMS0w4NEViQTRHV1RpMnZYQ3ln?oc=5",
@@ -1153,19 +1170,6 @@
    "bg": "Цената на златото днес"
   },
   {
-   "zaglavie": "Beyond Fed Rate Hikes: Why Gold ETFs Are Still Worth Buying - TalkMarkets",
-   "vryzka": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1uLUdNMlVSMmlKZzNDN0E0bUJmd3k4RXNlU0p4eFcyVEYtdDZIZzNuRk56aHVlUzVJY05B?oc=5",
-   "izvor": "Howl.link",
-   "chas": "2026-12-26T01:00:00Z",
-   "vazhnost": 3,
-   "za": "злато",
-   "emisiya": "Google злато",
-   "chas_ot_iztochnika": true,
-   "duma": "fed",
-   "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
-   "bg": "Златото и решенията на Фед за лихвата"
-  },
-  {
    "zaglavie": "Gold Rate Today in Darjeeling (26 Dec 2026)",
    "vryzka": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1Fa0xXLUxTcFFET2JLZU5lZ3pYMGlKd2lfODg0U0FwYmJNRXIycHhRTEJxY0p3Rmx6SFdZRU0wTmZyazFRMDV2dHVsTldJX3lTbHZRM2ZCWllzOS1tUXh4SlFiZjBPbE0tTlhINU9CemF3c0F4?oc=5",
    "izvor": "Kotak Neo",
@@ -2121,7 +2125,7 @@
    "chas": "2026-12-25T15:20:00Z",
    "vazhnost": 3,
    "za": "злато",
-   "emisiya": "Yahoo злато",
+   "emisiya": "Yahoo долар",
    "chas_ot_iztochnika": true,
    "duma": "fed",
    "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
@@ -2636,5 +2640,5 @@
   }
  ],
  "s_bg_red": 147,
- "mahnati_ezik": 3
+ "mahnati_ezik": 2
 }
