@@ -1,37 +1,41 @@
 {
- "kogato": "2026-12-26T21:45:45Z",
- "sekundi": 0.44,
+ "kogato": "2026-12-26T22:01:25Z",
+ "sekundi": 0.6,
  "broi": 200,
- "novi_tozi_pyt": 3,
+ "novi_tozi_pyt": 0,
  "iztochnici_ok": [
-  "MarketWatch",
   "Fed всички",
-  "Google злато",
-  "Investing",
   "Fed речи",
   "Fed политика",
-  "Mining.com",
+  "Investing",
   "Yahoo злато",
-  "CNBC",
   "Yahoo долар",
+  "MarketWatch",
+  "Mining.com",
+  "CNBC",
   "FT пазари",
   "Google Fed"
  ],
- "iztochnici_padnali": [],
+ "iztochnici_padnali": [
+  {
+   "ime": "Google злато",
+   "greshka": "HTTPError: HTTP Error 429: Too Many Requests"
+  }
+ ],
  "belezhki": [
-  "новини · CNBC · 30 бр. за 0.3с",
-  "новини · FT пазари · 25 бр. за 0.32с",
-  "новини · Fed всички · 13 бр. за 0.08с",
-  "новини · Fed политика · 15 бр. за 0.16с",
-  "новини · Fed речи · 15 бр. за 0.15с",
-  "новини · Google Fed · 40 бр. за 0.34с",
-  "новини · Google злато · 40 бр. за 0.08с",
-  "новини · Investing · 10 бр. за 0.13с",
-  "новини · MarketWatch · 10 бр. за 0.05с",
-  "новини · Mining.com · 36 бр. за 0.16с",
-  "новини · Yahoo долар · 16 бр. за 0.31с",
-  "новини · Yahoo злато · 19 бр. за 0.31с",
-  "новини · български ред: 136 от 200 · махнати по език: 3"
+  "новини · CNBC · 30 бр. за 0.31с",
+  "новини · FT пазари · 25 бр. за 0.4с",
+  "новини · Fed всички · 13 бр. за 0.12с",
+  "новини · Fed политика · 15 бр. за 0.13с",
+  "новини · Fed речи · 15 бр. за 0.12с",
+  "новини · Google Fed · 39 бр. за 0.43с",
+  "новини · Google злато · ПАДНА: HTTPError: HTTP Error 429: Too Many Requests",
+  "новини · Investing · 10 бр. за 0.16с",
+  "новини · MarketWatch · 10 бр. за 0.22с",
+  "новини · Mining.com · 36 бр. за 0.26с",
+  "новини · Yahoo долар · 16 бр. за 0.18с",
+  "новини · Yahoo злато · 19 бр. за 0.17с",
+  "новини · български ред: 136 от 200 · махнати по език: 2"
  ],
  "novini": [
   {
@@ -386,6 +390,19 @@
    "bg": "Пари влизат в борсовите фондове за златото (ETF)"
   },
   {
+   "zaglavie": "Fed’s 2027 voter rotation may tilt policy toward the doves",
+   "vryzka": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBVS01aSDJUbllwcWJBREhTOGhFdXUyV181dVhNWXNmdUl6bFRqdEJ3SUNCWmU5aUYxSXFWbkZDSDlXeENUdkxibHJmVzZIeEJfT0tEbXNuUmpSQjh0YXhaaU9RNk1MMTlMUGppVTZ5dHhic0E?oc=5",
+   "izvor": "Cryptopolitan",
+   "chas": "2026-12-26T16:21:22Z",
+   "vazhnost": 3,
+   "za": "лихви",
+   "emisiya": "Google Fed",
+   "chas_ot_iztochnika": true,
+   "duma": "fed",
+   "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
+   "bg": "За лихвата на Фед"
+  },
+  {
    "zaglavie": "Gold Rate Today in Hyderabad (26 Dec 2026)",
    "vryzka": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1EOGVFUHN2dE5VSnUtelpmSXJvdFhoQ2FzMk1aTnN6bEE2T21mWEgtcHdjQU43bHd4dWNwY0lnd01qZ0V2OGpOeGdHVkduQ2hrcGpsVVl0cU81M0JQNmJmYUQxTXBiMmtqVmxiNG1DakZQY3c?oc=5",
    "izvor": "Kotak Neo",
@@ -514,19 +531,6 @@
    "duma": "gold",
    "zashto": "Пряко за златото.",
    "bg": null
-  },
-  {
-   "zaglavie": "Fed’s 2027 voter rotation may tilt policy toward the doves",
-   "vryzka": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBVS01aSDJUbllwcWJBREhTOGhFdXUyV181dVhNWXNmdUl6bFRqdEJ3SUNCWmU5aUYxSXFWbkZDSDlXeENUdkxibHJmVzZIeEJfT0tEbXNuUmpSQjh0YXhaaU9RNk1MMTlMUGppVTZ5dHhic0E?oc=5",
-   "izvor": "Cryptopolitan",
-   "chas": "2026-12-26T15:20:33Z",
-   "vazhnost": 3,
-   "za": "лихви",
-   "emisiya": "Google Fed",
-   "chas_ot_iztochnika": true,
-   "duma": "fed",
-   "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
-   "bg": "За лихвата на Фед"
   },
   {
    "zaglavie": "‘Should I retire to become a babysitting grandma?’ was our most popular retirement question this year",
@@ -2089,13 +2093,13 @@
    "bg": "Цената на златото днес"
   },
   {
-   "zaglavie": "Five Grandchildren Found a 1-Ounce Gold Coin in Their Christmas Stockings in 2005, When Gold Was $500. Their 88-Year-Old Grandfather's Gift Is Now Worth About $18,288",
-   "vryzka": "https://news.google.com/rss/articles/CBMitgJBVV95cUxNR2JSVTB5SGhQT0lxMThZanN5RGt5RXVpMDVzbjRBM1BLWnVvZ0xiWUg3emFmMHRMOENZZTJMWVBIYWg2RXpHVU1Db0NkZ1lPcjUtODFzVEVpdDUwNU95d0VUN3lEWkYwRmxrUDM5aS00WE1Ha0F5Z2p1RlEyem10Q0ZtYl9yUEl2VFRYaTJGRDRJM1BKNkNuai11TVFZeDRoNk52QVRpcTdNRXBFREVkVHpnZ3J2S2hzRmJSdzFiVVFMYkRrY3BWZ1BWLVRHbTd6Z05uRUpKc2FqdHNCRVNibkVFSXFuU0tIMC00QnlQNGlSeUNGdGQwVVpqS2F6ZG5wRE5uT1dvWXI2MV9LaTZyNkEwTG5yVXpqOUtXUEZUU3pVWHc0WXJKWmtXakFRc0lCSmpXbHRR?oc=5",
-   "izvor": "24/7 Wall St.",
+   "zaglavie": "Five Grandchildren Found a 1-Ounce Gold Coin in Their Christmas Stockings in 2005, When Gold Was $500. Their 88-Year-Old Grandfather’s Gift Is Now Worth About $18,288",
+   "vryzka": "https://247wallst.com/personal-finance/2026/12/25/five-grandchildren-found-a-1-ounce-gold-coin-in-their-christmas-stockings-in-2005-when-gold-was-500-their-88-year-old-grandfathers-gift-is-now-worth-about-18288/?.tsrc=rss",
+   "izvor": "Yahoo Finance",
    "chas": "2026-12-26T04:22:00Z",
    "vazhnost": 2,
    "za": "злато",
-   "emisiya": "Google злато",
+   "emisiya": "Yahoo злато",
    "chas_ot_iztochnika": true,
    "duma": "gold",
    "zashto": "Пряко за златото.",
@@ -2472,7 +2476,7 @@
    "chas": "2026-12-26T00:26:00Z",
    "vazhnost": 2,
    "za": "злато",
-   "emisiya": "Google злато",
+   "emisiya": "Google Fed",
    "chas_ot_iztochnika": true,
    "duma": "gold",
    "zashto": "Пряко за златото.",
@@ -2636,5 +2640,5 @@
   }
  ],
  "s_bg_red": 136,
- "mahnati_ezik": 3
+ "mahnati_ezik": 2
 }
