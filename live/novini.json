@@ -1,37 +1,41 @@
 {
- "kogato": "2026-12-27T01:12:35Z",
- "sekundi": 0.46,
+ "kogato": "2026-12-27T01:22:35Z",
+ "sekundi": 0.64,
  "broi": 200,
  "novi_tozi_pyt": 1,
  "iztochnici_ok": [
-  "Fed всички",
+  "Fed политика",
   "Fed речи",
   "MarketWatch",
-  "Fed политика",
-  "Google злато",
-  "Investing",
-  "Google Fed",
-  "Yahoo злато",
-  "Yahoo долар",
   "Mining.com",
+  "Investing",
+  "Yahoo долар",
+  "Yahoo злато",
+  "Google Fed",
   "CNBC",
+  "Google злато",
   "FT пазари"
  ],
- "iztochnici_padnali": [],
+ "iztochnici_padnali": [
+  {
+   "ime": "Fed всички",
+   "greshka": "HTTPError: HTTP Error 404: Not Found"
+  }
+ ],
  "belezhki": [
-  "новини · CNBC · 30 бр. за 0.36с",
-  "новини · FT пазари · 25 бр. за 0.38с",
-  "новини · Fed всички · 13 бр. за 0.07с",
-  "новини · Fed политика · 15 бр. за 0.09с",
-  "новини · Fed речи · 15 бр. за 0.07с",
-  "новини · Google Fed · 40 бр. за 0.04с",
-  "новини · Google злато · 40 бр. за 0.07с",
-  "новини · Investing · 10 бр. за 0.09с",
-  "новини · MarketWatch · 10 бр. за 0.07с",
-  "новини · Mining.com · 36 бр. за 0.26с",
-  "новини · Yahoo долар · 16 бр. за 0.22с",
-  "новини · Yahoo злато · 19 бр. за 0.21с",
-  "новини · български ред: 143 от 200 · махнати по език: 3"
+  "новини · CNBC · 30 бр. за 0.46с",
+  "новини · FT пазари · 25 бр. за 0.56с",
+  "новини · Fed всички · ПАДНА: HTTPError: HTTP Error 404: Not Found",
+  "новини · Fed политика · 15 бр. за 0.06с",
+  "новини · Fed речи · 15 бр. за 0.06с",
+  "новини · Google Fed · 40 бр. за 0.4с",
+  "новини · Google злато · 40 бр. за 0.51с",
+  "новини · Investing · 10 бр. за 0.16с",
+  "новини · MarketWatch · 10 бр. за 0.14с",
+  "новини · Mining.com · 36 бр. за 0.16с",
+  "новини · Yahoo долар · 16 бр. за 0.19с",
+  "новини · Yahoo злато · 19 бр. за 0.2с",
+  "новини · български ред: 144 от 200 · махнати по език: 4"
  ],
  "novini": [
   {
@@ -59,6 +63,19 @@
    "duma": "gold",
    "zashto": "Пряко за златото.",
    "bg": null
+  },
+  {
+   "zaglavie": "Gold Rate Today in Dahod (27 Dec 2026)",
+   "vryzka": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5DT0J6LVRXNHhFRzdLYUthVmNiX0pZM0ZlY2ttaXZMSlMzT1huVUNRR0lQWGF5SGpqUi1fWGtiWDI3X3J6b3d1eWF2cE9DYXUwelZzOXM1MndRQm9PZ0dSNmZpZG10WUlVbTE1dTZB?oc=5",
+   "izvor": "Kotak Neo",
+   "chas": "2026-12-27T00:23:04Z",
+   "vazhnost": 3,
+   "za": "злато",
+   "emisiya": "Google злато",
+   "chas_ot_iztochnika": true,
+   "duma": "rate",
+   "zashto": "Лихвите са прекият съперник на златото: то не носи доход и поевтинява, когато другаде плащат повече.",
+   "bg": "Цената на златото днес"
   },
   {
    "zaglavie": "US jobless claims will test the case for a January Fed rate rise",
@@ -101,12 +118,12 @@
   },
   {
    "zaglavie": "What Investors Got Wrong About Gold Royalty (GROY) Before The Drop",
-   "vryzka": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcVAtVUxTNHlnVVk0d2NDWXV4MHNvZmpJQjEwUjc2azBId1gwdzBBbC13d245a2xKNkplOXI1eW1NbnBpYkVmYkV0by1sLWdZbjk2TkM2MWJjN1dWUG1WVTNuX01nUXoyU1pGTnljSE5ZT2lQbUllcUlNUzlBOF9NSUVaSWttUUZuTC1ETGpaT0ZHY1RQdjEyclhKT3E1Zw?oc=5",
+   "vryzka": "https://finance.yahoo.com/markets/stocks/articles/investors-got-wrong-gold-royalty-230741758.html?.tsrc=rss",
    "izvor": "Yahoo Finance",
    "chas": "2026-12-26T23:07:41Z",
    "vazhnost": 2,
    "za": "злато",
-   "emisiya": "Google злато",
+   "emisiya": "Yahoo злато",
    "chas_ot_iztochnika": true,
    "duma": "gold",
    "zashto": "Пряко за златото.",
@@ -2518,19 +2535,6 @@
    "bg": "Цената на златото днес"
   },
   {
-   "zaglavie": "Five Grandchildren Found a 1-Ounce Gold Coin in Their Christmas Stockings in 2005, When Gold Was $500. Their 88-Year-Old Grandfather's Gift Is Now Worth About $18,288",
-   "vryzka": "https://news.google.com/rss/articles/CBMitgJBVV95cUxNR2JSVTB5SGhQT0lxMThZanN5RGt5RXVpMDVzbjRBM1BLWnVvZ0xiWUg3emFmMHRMOENZZTJMWVBIYWg2RXpHVU1Db0NkZ1lPcjUtODFzVEVpdDUwNU95d0VUN3lEWkYwRmxrUDM5aS00WE1Ha0F5Z2p1RlEyem10Q0ZtYl9yUEl2VFRYaTJGRDRJM1BKNkNuai11TVFZeDRoNk52QVRpcTdNRXBFREVkVHpnZ3J2S2hzRmJSdzFiVVFMYkRrY3BWZ1BWLVRHbTd6Z05uRUpKc2FqdHNCRVNibkVFSXFuU0tIMC00QnlQNGlSeUNGdGQwVVpqS2F6ZG5wRE5uT1dvWXI2MV9LaTZyNkEwTG5yVXpqOUtXUEZUU3pVWHc0WXJKWmtXakFRc0lCSmpXbHRR?oc=5",
-   "izvor": "24/7 Wall St.",
-   "chas": "2026-12-26T04:22:00Z",
-   "vazhnost": 2,
-   "za": "злато",
-   "emisiya": "Google злато",
-   "chas_ot_iztochnika": true,
-   "duma": "gold",
-   "zashto": "Пряко за златото.",
-   "bg": null
-  },
-  {
    "zaglavie": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement ta",
    "vryzka": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
    "izvor": "Fed",
@@ -2615,10 +2619,10 @@
    "chas": "2026-12-09T19:00:00Z",
    "vazhnost": 3,
    "za": "лихви",
-   "emisiya": "Fed всички",
+   "emisiya": "Fed политика",
    "chas_ot_iztochnika": true,
    "duma": "fomc",
-   "zashto": "Съобщение на Фед — лихвите и парите в САЩ стигат до златото.",
+   "zashto": "Решение или изявление на Фед за паричната политика — най-силният лост върху златото.",
    "bg": "Решението на Фед за лихвата (изявлението на FOMC)"
   },
   {
@@ -2628,13 +2632,13 @@
    "chas": "2026-12-09T19:00:00Z",
    "vazhnost": 3,
    "za": "лихви",
-   "emisiya": "Fed всички",
+   "emisiya": "Fed политика",
    "chas_ot_iztochnika": true,
    "duma": "fomc",
-   "zashto": "Съобщение на Фед — лихвите и парите в САЩ стигат до златото.",
+   "zashto": "Решение или изявление на Фед за паричната политика — най-силният лост върху златото.",
    "bg": "Прогнозите на Фед за икономиката и лихвата (FOMC)"
   }
  ],
- "s_bg_red": 143,
- "mahnati_ezik": 3
+ "s_bg_red": 144,
+ "mahnati_ezik": 4
 }
