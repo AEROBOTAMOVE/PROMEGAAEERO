@@ -1,37 +1,44 @@
 {
- "kogato": "2026-12-27T09:23:52Z",
- "sekundi": 0.42,
+ "kogato": "2026-12-27T09:39:58Z",
+ "sekundi": 8.69,
  "broi": 200,
- "novi_tozi_pyt": 1,
+ "novi_tozi_pyt": 0,
  "iztochnici_ok": [
+  "MarketWatch",
   "Fed политика",
   "Fed всички",
-  "Google злато",
-  "MarketWatch",
-  "Investing",
   "Fed речи",
-  "Yahoo долар",
-  "Yahoo злато",
-  "CNBC",
   "Mining.com",
-  "Google Fed",
+  "Investing",
+  "CNBC",
+  "Yahoo злато",
+  "Yahoo долар",
   "FT пазари"
  ],
- "iztochnici_padnali": [],
+ "iztochnici_padnali": [
+  {
+   "ime": "Google Fed",
+   "greshka": "HTTPError: HTTP Error 503: Service Unavailable"
+  },
+  {
+   "ime": "Google злато",
+   "greshka": "HTTPError: HTTP Error 503: Service Unavailable"
+  }
+ ],
  "belezhki": [
-  "новини · CNBC · 30 бр. за 0.3с",
-  "новини · FT пазари · 25 бр. за 0.35с",
-  "новини · Fed всички · 13 бр. за 0.08с",
-  "новини · Fed политика · 15 бр. за 0.08с",
-  "новини · Fed речи · 15 бр. за 0.16с",
-  "новини · Google Fed · 40 бр. за 0.28с",
-  "новини · Google злато · 40 бр. за 0.07с",
-  "новини · Investing · 10 бр. за 0.15с",
-  "новини · MarketWatch · 10 бр. за 0.12с",
-  "новини · Mining.com · 36 бр. за 0.32с",
-  "новини · Yahoo долар · 16 бр. за 0.2с",
-  "новини · Yahoo злато · 20 бр. за 0.2с",
-  "новини · български ред: 152 от 200 · махнати по език: 2"
+  "новини · CNBC · 30 бр. за 0.1с",
+  "новини · FT пазари · 25 бр. за 0.46с",
+  "новини · Fed всички · 13 бр. за 0.04с",
+  "новини · Fed политика · 15 бр. за 0.03с",
+  "новини · Fed речи · 15 бр. за 0.03с",
+  "новини · Google Fed · ПАДНА: HTTPError: HTTP Error 503: Service Unavailable",
+  "новини · Google злато · ПАДНА: HTTPError: HTTP Error 503: Service Unavailable",
+  "новини · Investing · 10 бр. за 0.07с",
+  "новини · MarketWatch · 10 бр. за 0.02с",
+  "новини · Mining.com · 36 бр. за 0.05с",
+  "новини · Yahoo долар · 16 бр. за 0.11с",
+  "новини · Yahoo злато · 20 бр. за 0.11с",
+  "новини · български ред: 152 от 200 · махнати по език: 0"
  ],
  "novini": [
   {
@@ -1271,12 +1278,12 @@
   },
   {
    "zaglavie": "What Investors Got Wrong About Gold Royalty (GROY) Before The Drop",
-   "vryzka": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcVAtVUxTNHlnVVk0d2NDWXV4MHNvZmpJQjEwUjc2azBId1gwdzBBbC13d245a2xKNkplOXI1eW1NbnBpYkVmYkV0by1sLWdZbjk2TkM2MWJjN1dWUG1WVTNuX01nUXoyU1pGTnljSE5ZT2lQbUllcUlNUzlBOF9NSUVaSWttUUZuTC1ETGpaT0ZHY1RQdjEyclhKT3E1Zw?oc=5",
+   "vryzka": "https://finance.yahoo.com/markets/stocks/articles/investors-got-wrong-gold-royalty-230741758.html?.tsrc=rss",
    "izvor": "Yahoo Finance",
    "chas": "2026-12-26T23:07:41Z",
    "vazhnost": 2,
    "za": "злато",
-   "emisiya": "Google злато",
+   "emisiya": "Yahoo злато",
    "chas_ot_iztochnika": true,
    "duma": "gold",
    "zashto": "Пряко за златото.",
@@ -2636,5 +2643,5 @@
   }
  ],
  "s_bg_red": 152,
- "mahnati_ezik": 2
+ "mahnati_ezik": 0
 }
