@@ -1,39 +1,95 @@
 {
- "kogato": "2026-12-30T16:35:19Z",
- "sekundi": 0.53,
+ "kogato": "2026-12-30T16:46:13Z",
+ "sekundi": 0.58,
  "broi": 200,
- "novi_tozi_pyt": 1,
+ "novi_tozi_pyt": 4,
  "iztochnici_ok": [
+  "MarketWatch",
   "Fed политика",
   "Fed всички",
   "Fed речи",
   "Investing",
-  "MarketWatch",
-  "Yahoo злато",
-  "CNBC",
-  "Yahoo долар",
   "Mining.com",
+  "Yahoo злато",
+  "Yahoo долар",
   "FT пазари",
-  "Google злато",
-  "Google Fed"
+  "CNBC",
+  "Google злато"
  ],
- "iztochnici_padnali": [],
+ "iztochnici_padnali": [
+  {
+   "ime": "Google Fed",
+   "greshka": "HTTPError: HTTP Error 429: Too Many Requests"
+  }
+ ],
  "belezhki": [
-  "новини · CNBC · 30 бр. за 0.2с",
-  "новини · FT пазари · 25 бр. за 0.3с",
-  "новини · Fed всички · 13 бр. за 0.05с",
-  "новини · Fed политика · 15 бр. за 0.05с",
-  "новини · Fed речи · 15 бр. за 0.05с",
-  "новини · Google Fed · 40 бр. за 0.42с",
-  "новини · Google злато · 40 бр. за 0.41с",
-  "новини · Investing · 10 бр. за 0.11с",
-  "новини · MarketWatch · 10 бр. за 0.11с",
-  "новини · Mining.com · 36 бр. за 0.23с",
-  "новини · Yahoo долар · 15 бр. за 0.21с",
-  "новини · Yahoo злато · 18 бр. за 0.15с",
-  "новини · български ред: 112 от 200 · махнати по език: 0"
+  "новини · CNBC · 30 бр. за 0.26с",
+  "новини · FT пазари · 25 бр. за 0.25с",
+  "новини · Fed всички · 13 бр. за 0.07с",
+  "новини · Fed политика · 15 бр. за 0.06с",
+  "новини · Fed речи · 15 бр. за 0.06с",
+  "новини · Google Fed · ПАДНА: HTTPError: HTTP Error 429: Too Many Requests",
+  "новини · Google злато · 40 бр. за 0.46с",
+  "новини · Investing · 10 бр. за 0.07с",
+  "новини · MarketWatch · 10 бр. за 0.04с",
+  "новини · Mining.com · 36 бр. за 0.12с",
+  "новини · Yahoo долар · 15 бр. за 0.17с",
+  "новини · Yahoo злато · 18 бр. за 0.13с",
+  "новини · български ред: 114 от 200 · махнати по език: 0"
  ],
  "novini": [
+  {
+   "zaglavie": "How far is the Fed willing to go to smother inflation? Meeting minutes may offer more clues about the December vote — and the next one.",
+   "vryzka": "https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories",
+   "izvor": "MarketWatch",
+   "chas": "2026-12-30T16:41:00Z",
+   "vazhnost": 3,
+   "za": "лихви",
+   "emisiya": "MarketWatch",
+   "chas_ot_iztochnika": true,
+   "duma": "fed",
+   "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
+   "bg": "Протоколът от заседанието на Фед за лихвата (FOMC)"
+  },
+  {
+   "zaglavie": "Gold price steadies ahead of Fed minutes as annual losses mount",
+   "vryzka": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9tUV9DeVFoaU5wVkZyd2FZR04zMWVHdDg3eTJySm5jaWxNRVF2aExZbDFGOVdzUFUzWHp1Z000Uzk3YUtMdWZtNmRDY25WZlg4S2x1eGJPMzc3WTJFTTUyV3Ewdkw3RFVWZWUzaA?oc=5",
+   "izvor": "Mining.com.au",
+   "chas": "2026-12-30T16:36:01Z",
+   "vazhnost": 3,
+   "za": "злато",
+   "emisiya": "Google злато",
+   "chas_ot_iztochnika": true,
+   "duma": "fed",
+   "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
+   "bg": "Златото е без голяма промяна на фона на протокола от заседанието на Фед"
+  },
+  {
+   "zaglavie": "How do you stack up financially against your peers? Our most-read money stories answer that question and nine more worth asking in 2027.",
+   "vryzka": "https://www.marketwatch.com/story/how-do-you-stack-up-financially-against-your-peers-our-most-read-money-stories-answer-that-question-and-nine-more-worth-asking-in-2027-f98418ca?mod=mw_rss_topstories",
+   "izvor": "MarketWatch",
+   "chas": "2026-12-30T16:34:00Z",
+   "vazhnost": 1,
+   "za": "общо",
+   "emisiya": "MarketWatch",
+   "chas_ot_iztochnika": true,
+   "duma": null,
+   "zashto": null,
+   "bg": null
+  },
+  {
+   "zaglavie": "The Energy Report: Strategic Adaptability",
+   "vryzka": "https://www.investing.com/analysis/the-energy-report-strategic-adaptability-200694457",
+   "izvor": "Investing.com",
+   "chas": "2026-12-30T16:20:00Z",
+   "vazhnost": 1,
+   "za": "общо",
+   "emisiya": "Investing",
+   "chas_ot_iztochnika": true,
+   "duma": null,
+   "zashto": null,
+   "bg": null
+  },
   {
    "zaglavie": "Op-Ed: Reko Diq exposes the limits of mineral wealth",
    "vryzka": "https://www.mining.com/op-ed-reko-diq-exposes-the-limits-of-mineral-wealth/",
@@ -906,19 +962,6 @@
    "bg": "Новина от минния бранш (злато)"
   },
   {
-   "zaglavie": "6 stocks that look attractive because they are beaten down by tax-loss selling",
-   "vryzka": "https://www.marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457?mod=mw_rss_topstories",
-   "izvor": "MarketWatch",
-   "chas": "2026-12-30T12:30:00Z",
-   "vazhnost": 1,
-   "za": "общо",
-   "emisiya": "MarketWatch",
-   "chas_ot_iztochnika": true,
-   "duma": null,
-   "zashto": null,
-   "bg": null
-  },
-  {
    "zaglavie": "Revival Gold 2026 Year in Review",
    "vryzka": "https://finance.yahoo.com/markets/commodities/articles/revival-gold-2026-review-123000919.html?.tsrc=rss",
    "izvor": "Yahoo Finance",
@@ -952,6 +995,19 @@
    "vazhnost": 1,
    "za": "долар",
    "emisiya": "Yahoo долар",
+   "chas_ot_iztochnika": true,
+   "duma": null,
+   "zashto": null,
+   "bg": null
+  },
+  {
+   "zaglavie": "6 stocks that look attractive because they are beaten down by tax-loss selling",
+   "vryzka": "https://www.marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457?mod=mw_rss_topstories",
+   "izvor": "MarketWatch",
+   "chas": "2026-12-30T12:30:00Z",
+   "vazhnost": 1,
+   "za": "общо",
+   "emisiya": "MarketWatch",
    "chas_ot_iztochnika": true,
    "duma": null,
    "zashto": null,
@@ -2466,58 +2522,6 @@
    "bg": null
   },
   {
-   "zaglavie": "Wild swings in metals markets leave traders bracing for turbulence ahead",
-   "vryzka": "https://www.ft.com/content/b793f35d-f81d-440b-bd7c-e6813d89abee?syn-25a6b1a6=1",
-   "izvor": "Financial Times",
-   "chas": "2026-12-30T05:00:13Z",
-   "vazhnost": 1,
-   "za": "общо",
-   "emisiya": "FT пазари",
-   "chas_ot_iztochnika": true,
-   "duma": null,
-   "zashto": null,
-   "bg": null
-  },
-  {
-   "zaglavie": "AI boom puts five tech giants on track to outspend rest of S&P 500 combined",
-   "vryzka": "https://www.ft.com/content/ff4d3c82-e08a-4ffb-958d-26a6047f9a55?syn-25a6b1a6=1",
-   "izvor": "Financial Times",
-   "chas": "2026-12-30T05:00:13Z",
-   "vazhnost": 1,
-   "za": "общо",
-   "emisiya": "FT пазари",
-   "chas_ot_iztochnika": true,
-   "duma": null,
-   "zashto": null,
-   "bg": null
-  },
-  {
-   "zaglavie": "Biggest hedge funds thrive in banner fundraising year for sector",
-   "vryzka": "https://www.ft.com/content/78924e1b-5bf2-4922-8d6f-031efb6d3e99?syn-25a6b1a6=1",
-   "izvor": "Financial Times",
-   "chas": "2026-12-30T05:00:13Z",
-   "vazhnost": 1,
-   "za": "общо",
-   "emisiya": "FT пазари",
-   "chas_ot_iztochnika": true,
-   "duma": null,
-   "zashto": null,
-   "bg": null
-  },
-  {
-   "zaglavie": "Year in a word: Chokepoint",
-   "vryzka": "https://www.ft.com/content/84dd0eeb-50b0-4b0b-adf9-3bbbe10e7c5a?syn-25a6b1a6=1",
-   "izvor": "Financial Times",
-   "chas": "2026-12-30T05:00:13Z",
-   "vazhnost": 1,
-   "za": "общо",
-   "emisiya": "FT пазари",
-   "chas_ot_iztochnika": true,
-   "duma": null,
-   "zashto": null,
-   "bg": null
-  },
-  {
    "zaglavie": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
    "vryzka": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm",
    "izvor": "Fed",
@@ -2635,6 +2639,6 @@
    "bg": "Прогнозите на Фед за икономиката и лихвата (FOMC)"
   }
  ],
- "s_bg_red": 112,
+ "s_bg_red": 114,
  "mahnati_ezik": 0
 }
