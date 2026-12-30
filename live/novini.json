@@ -1,41 +1,37 @@
 {
- "kogato": "2026-12-30T08:45:00Z",
- "sekundi": 1.0,
+ "kogato": "2026-12-30T08:55:46Z",
+ "sekundi": 0.58,
  "broi": 200,
  "novi_tozi_pyt": 1,
  "iztochnici_ok": [
-  "MarketWatch",
-  "Investing",
   "Fed политика",
   "Fed речи",
   "Fed всички",
-  "CNBC",
-  "Mining.com",
-  "FT пазари",
+  "Investing",
+  "MarketWatch",
   "Yahoo долар",
   "Yahoo злато",
+  "Mining.com",
+  "CNBC",
+  "FT пазари",
+  "Google злато",
   "Google Fed"
  ],
- "iztochnici_padnali": [
-  {
-   "ime": "Google злато",
-   "greshka": "HTTPError: HTTP Error 429: Too Many Requests"
-  }
- ],
+ "iztochnici_padnali": [],
  "belezhki": [
-  "новини · CNBC · 30 бр. за 0.18с",
-  "новини · FT пазари · 25 бр. за 0.34с",
-  "новини · Fed всички · 13 бр. за 0.13с",
-  "новини · Fed политика · 15 бр. за 0.11с",
-  "новини · Fed речи · 15 бр. за 0.13с",
-  "новини · Google Fed · 40 бр. за 0.87с",
-  "новини · Google злато · ПАДНА: HTTPError: HTTP Error 429: Too Many Requests",
-  "новини · Investing · 10 бр. за 0.09с",
-  "новини · MarketWatch · 10 бр. за 0.07с",
+  "новини · CNBC · 30 бр. за 0.27с",
+  "новини · FT пазари · 25 бр. за 0.28с",
+  "новини · Fed всички · 13 бр. за 0.11с",
+  "новини · Fed политика · 15 бр. за 0.06с",
+  "новини · Fed речи · 15 бр. за 0.1с",
+  "новини · Google Fed · 40 бр. за 0.45с",
+  "новини · Google злато · 40 бр. за 0.47с",
+  "новини · Investing · 10 бр. за 0.11с",
+  "новини · MarketWatch · 10 бр. за 0.17с",
   "новини · Mining.com · 36 бр. за 0.26с",
-  "новини · Yahoo долар · 18 бр. за 0.45с",
-  "новини · Yahoo злато · 20 бр. за 0.5с",
-  "новини · български ред: 106 от 200 · махнати по език: 2"
+  "новини · Yahoo долар · 18 бр. за 0.2с",
+  "новини · Yahoo злато · 20 бр. за 0.22с",
+  "новини · български ред: 106 от 200 · махнати по език: 3"
  ],
  "novini": [
   {
@@ -50,6 +46,19 @@
    "duma": "gold",
    "zashto": "Пряко за златото.",
    "bg": "Анализ и прогноза за златото"
+  },
+  {
+   "zaglavie": "Why do gold and silver prices rise or fall, and what factors play major roles",
+   "vryzka": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPc3pLQVoyRFZRTWZ4eG9UMDZ1a2ZUVnhiVDlQSTBOUi1DbXpRZTlXQk5qQVF0bEh4WUUxV3FOY1h0X2xWOVdSdFI2cEU3LVRUSGFzVk5uNVBMaTdaRlpnVkVDT0FCRllrQ1kwVWhUei1PSnMyZ0Jva2N4OVNwVFVDd2RkRzcwTWkxSm9OUkU2d284S1QxamRxLVpaVVBrdFR0OFJzUVlJTzlXM3RwTzNtSm9fbG1idnlxUkHSAb8BQVVfeXFMUHZjYUJxbERWUzZkLTNMS1Z5T0lFRU5hMVNUQnlaN2JvaEhuT0tOd1F6S0g1Rmp4UW1qQmxROURNUmdZSW91LTV5UG5ON2pNU3ZNQ0lIUWhCOXA3RERZZGQwZFlETHNlSDhzOWphUDlRM3VHdWkxZi1tYTEtVWVOV3BWZVpIZF9YTjEwekRwUUllS05wRnNqZV9qRU51ZVdnZjNaWm9IVVpxRnR6RWdtMGhlakhxZmlGNXBheTBvSlE?oc=5",
+   "izvor": "Free Press Kashmir",
+   "chas": "2026-12-30T08:19:47Z",
+   "vazhnost": 2,
+   "za": "злато",
+   "emisiya": "Google злато",
+   "chas_ot_iztochnika": true,
+   "duma": "gold",
+   "zashto": "Пряко за златото.",
+   "bg": null
   },
   {
    "zaglavie": "API Sees US Crude Inventories Surging",
@@ -396,7 +405,7 @@
    "chas": "2026-12-30T06:11:32Z",
    "vazhnost": 3,
    "za": "злато",
-   "emisiya": "Google Fed",
+   "emisiya": "Google злато",
    "chas_ot_iztochnika": true,
    "duma": "fed",
    "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
@@ -2138,7 +2147,7 @@
    "chas": "2026-12-29T17:37:57Z",
    "vazhnost": 2,
    "za": "злато",
-   "emisiya": "Google Fed",
+   "emisiya": "Google злато",
    "chas_ot_iztochnika": true,
    "duma": "gold",
    "zashto": "Пряко за златото.",
@@ -2522,19 +2531,6 @@
    "bg": null
   },
   {
-   "zaglavie": "S&P/TSX Composite Index Flat in Choppy Mid-Morning Trade, Healthcare and Technology Stocks Fall",
-   "vryzka": "https://finance.yahoo.com/markets/world-indices/articles/p-tsx-composite-index-flat-154441340.html?.tsrc=rss",
-   "izvor": "Yahoo Finance",
-   "chas": "2026-12-29T15:44:41Z",
-   "vazhnost": 1,
-   "za": "злато",
-   "emisiya": "Yahoo злато",
-   "chas_ot_iztochnika": true,
-   "duma": null,
-   "zashto": null,
-   "bg": null
-  },
-  {
    "zaglavie": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement ta",
    "vryzka": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
    "izvor": "Fed",
@@ -2640,5 +2636,5 @@
   }
  ],
  "s_bg_red": 106,
- "mahnati_ezik": 2
+ "mahnati_ezik": 3
 }
