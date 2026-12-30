@@ -1,39 +1,56 @@
 {
- "kogato": "2026-12-30T08:34:43Z",
- "sekundi": 0.56,
+ "kogato": "2026-12-30T08:45:00Z",
+ "sekundi": 1.0,
  "broi": 200,
  "novi_tozi_pyt": 1,
  "iztochnici_ok": [
-  "Fed политика",
-  "Fed всички",
-  "Fed речи",
-  "Investing",
   "MarketWatch",
-  "Yahoo долар",
+  "Investing",
+  "Fed политика",
+  "Fed речи",
+  "Fed всички",
   "CNBC",
   "Mining.com",
-  "Yahoo злато",
   "FT пазари",
-  "Google Fed",
-  "Google злато"
+  "Yahoo долар",
+  "Yahoo злато",
+  "Google Fed"
  ],
- "iztochnici_padnali": [],
+ "iztochnici_padnali": [
+  {
+   "ime": "Google злато",
+   "greshka": "HTTPError: HTTP Error 429: Too Many Requests"
+  }
+ ],
  "belezhki": [
-  "новини · CNBC · 30 бр. за 0.2с",
-  "новини · FT пазари · 25 бр. за 0.3с",
-  "новини · Fed всички · 13 бр. за 0.06с",
-  "новини · Fed политика · 15 бр. за 0.05с",
-  "новини · Fed речи · 15 бр. за 0.09с",
-  "новини · Google Fed · 40 бр. за 0.42с",
-  "новини · Google злато · 40 бр. за 0.51с",
+  "новини · CNBC · 30 бр. за 0.18с",
+  "новини · FT пазари · 25 бр. за 0.34с",
+  "новини · Fed всички · 13 бр. за 0.13с",
+  "новини · Fed политика · 15 бр. за 0.11с",
+  "новини · Fed речи · 15 бр. за 0.13с",
+  "новини · Google Fed · 40 бр. за 0.87с",
+  "новини · Google злато · ПАДНА: HTTPError: HTTP Error 429: Too Many Requests",
   "новини · Investing · 10 бр. за 0.09с",
-  "новини · MarketWatch · 10 бр. за 0.12с",
-  "новини · Mining.com · 36 бр. за 0.22с",
-  "новини · Yahoo долар · 18 бр. за 0.2с",
-  "новини · Yahoo злато · 20 бр. за 0.24с",
-  "новини · български ред: 106 от 200 · махнати по език: 3"
+  "новини · MarketWatch · 10 бр. за 0.07с",
+  "новини · Mining.com · 36 бр. за 0.26с",
+  "новини · Yahoo долар · 18 бр. за 0.45с",
+  "новини · Yahoo злато · 20 бр. за 0.5с",
+  "новини · български ред: 106 от 200 · махнати по език: 2"
  ],
  "novini": [
+  {
+   "zaglavie": "Gold Price Outlook 2027: Looking Back at 2026 and the Road Ahead",
+   "vryzka": "https://www.investing.com/analysis/gold-price-outlook-2027--looking-back-at-2026-and-the-road-ahead-200694430",
+   "izvor": "Investing.com",
+   "chas": "2026-12-30T08:21:00Z",
+   "vazhnost": 2,
+   "za": "злато",
+   "emisiya": "Investing",
+   "chas_ot_iztochnika": true,
+   "duma": "gold",
+   "zashto": "Пряко за златото.",
+   "bg": "Анализ и прогноза за златото"
+  },
   {
    "zaglavie": "API Sees US Crude Inventories Surging",
    "vryzka": "https://www.investing.com/analysis/api-sees-us-crude-inventories-surging-200694406",
@@ -1322,19 +1339,6 @@
    "bg": "Златото поевтинява на фона на протокола от заседанието на Фед"
   },
   {
-   "zaglavie": "Key questions facing the Federal Reserve in 2027, from inflation to interest rates",
-   "vryzka": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMXNvRFlwc09acWFEWWpzS1g5VGc2cW9NV3FsSk5GQlVzazNoZDUybUtNdWlNdWlxak5SUkVpQkxhNVRnenk5c1k3d1hENkpOenJVSzh5TkdnTzZJczlzV0lFNVZWamZrSjhUWGxydGUxcmFFMDNjU0Jfc0EyS1ZnZG9sUVpYcDBNNDJfRnJCYmh1ZmhO0gGaAUFVX3lxTE5wbUMzU2FRemRXX2ZKM2Vya2V4TjdSXzM1enlZLXN6VGlKbFg3b1FVcjZrVF9qRnpRczNPNkNEbWZvOVR5TUxZWlRoNi1hUUhQTFZEWDNJamYyeXJYXzBvOGJnUVZNRkdieG1NdTFiMERlWHpIY0swMFc1dHU1bjlmdUtJZXZuVHdzMHFjQXRQaEdkRzB4MVBZakE?oc=5",
-   "izvor": "Forex Factory",
-   "chas": "2026-12-29T22:50:00Z",
-   "vazhnost": 3,
-   "za": "долар",
-   "emisiya": "Google Fed",
-   "chas_ot_iztochnika": true,
-   "duma": "inflation",
-   "zashto": "Инфлацията е основната причина да се държи злато — то пази стойност, когато парите я губят.",
-   "bg": "За лихвата на Фед"
-  },
-  {
    "zaglavie": "Gold falls toward $3,540, silver surrenders gains as U.S. dollar strengthens, Treasury yields climb – Kitco PM Report",
    "vryzka": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYWhmWUtWYmE0NEZuV01HUW9CTmNBQ0ZzQUJOZ1JXWXc2cGRfTk83ZlZvT3ItZFVUd28yc2J2TFFyVDR3a2hXaHB5SngzcFRVUmVHYjhDRU1LbU9VMXZELWh5SFVjcTdfNE43ZmJjQzlUcFZ5SW5oV3Q4NEdtcVhySVAwOEhJXzgwTTQxeGs3aVhUZlY0cFJvaUE2eXMxQU9CeTNWRXYxTW5JbGNyQU15X0dJM1E?oc=5",
    "izvor": "Kitco",
@@ -1829,6 +1833,19 @@
    "bg": "Доларът е на най-високото си ниво от месеци на фона на протокола от заседанието на Фед"
   },
   {
+   "zaglavie": "Key questions facing the Federal Reserve in 2027, from inflation to interest rates",
+   "vryzka": "https://news.google.com/rss/articles/CBMickFVX3lxTFBSSFlVamRIbDZtN29oNFlQWWY2Y2xMNXRtZmUyc1liYU5XRmVQRzNTX3ZBdHN1V0RjeFRidGh1ZDZGUm5DSkQ4VV9MTDgwM2dpQTAtMjhNZUYwN1lFVGtzdnhSNl9iSk1TZ1dRNmN0Wjl3Zw?oc=5",
+   "izvor": "CBS News",
+   "chas": "2026-12-29T19:29:14Z",
+   "vazhnost": 3,
+   "za": "лихви",
+   "emisiya": "Google Fed",
+   "chas_ot_iztochnika": true,
+   "duma": "inflation",
+   "zashto": "Инфлацията е основната причина да се държи злато — то пази стойност, когато парите я губят.",
+   "bg": "За лихвата на Фед"
+  },
+  {
    "zaglavie": "Gold’s safe-haven status can’t shield investors from losses",
    "vryzka": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPa0VORUFnYi1vREFiZms2ZFE1THNhdThlcElHVUd1QzI5T0pMNlhaNHBIX3Z0eHBmNy1Rb1c1LTNoRjQ0alVES3pDSGFRUElkaXUzYVg4djVXeElVU0pzSEFDYnQxdUpqRnZ5TW82aVczOW9uYkpJeUplbnJQVjM4UG1jbG5JaGs?oc=5",
    "izvor": "Ticker News",
@@ -2121,7 +2138,7 @@
    "chas": "2026-12-29T17:37:57Z",
    "vazhnost": 2,
    "za": "злато",
-   "emisiya": "Google злато",
+   "emisiya": "Google Fed",
    "chas_ot_iztochnika": true,
    "duma": "gold",
    "zashto": "Пряко за златото.",
@@ -2518,19 +2535,6 @@
    "bg": null
   },
   {
-   "zaglavie": "Gold Rate Today in Korba, 29 Dec 2026 - Live 18K, 22K & 24K Gold Prices",
-   "vryzka": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1nTXQ0SHVIRnRfMW1RbnlSbjZuX2VTdFY2REpTcEx6YUZKR2ZOODRscTJjUS1fTmpEaFJxQXhpYTdVNTIzYmNhZVBMb01ZZ1RnTXRGWHFUdVIxMG5JSDRCcGVOUmRQc1AtNlAweW1n?oc=5",
-   "izvor": "Kotak Neo",
-   "chas": "2026-12-29T15:42:51Z",
-   "vazhnost": 3,
-   "za": "злато",
-   "emisiya": "Google злато",
-   "chas_ot_iztochnika": true,
-   "duma": "rate",
-   "zashto": "Лихвите са прекият съперник на златото: то не носи доход и поевтинява, когато другаде плащат повече.",
-   "bg": "Цената на златото днес"
-  },
-  {
    "zaglavie": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement ta",
    "vryzka": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
    "izvor": "Fed",
@@ -2636,5 +2640,5 @@
   }
  ],
  "s_bg_red": 106,
- "mahnati_ezik": 3
+ "mahnati_ezik": 2
 }
