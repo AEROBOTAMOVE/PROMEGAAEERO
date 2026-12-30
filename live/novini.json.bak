@@ -1,39 +1,69 @@
 {
- "kogato": "2026-12-30T15:00:59Z",
- "sekundi": 0.56,
+ "kogato": "2026-12-30T15:11:11Z",
+ "sekundi": 0.59,
  "broi": 200,
- "novi_tozi_pyt": 6,
+ "novi_tozi_pyt": 3,
  "iztochnici_ok": [
   "MarketWatch",
+  "Fed политика",
   "Fed речи",
   "Fed всички",
-  "Fed политика",
   "Investing",
-  "Mining.com",
-  "Yahoo злато",
-  "CNBC",
   "Yahoo долар",
+  "Yahoo злато",
+  "Mining.com",
+  "CNBC",
   "FT пазари",
-  "Google Fed",
   "Google злато"
  ],
- "iztochnici_padnali": [],
+ "iztochnici_padnali": [
+  {
+   "ime": "Google Fed",
+   "greshka": "HTTPError: HTTP Error 429: Too Many Requests"
+  }
+ ],
  "belezhki": [
-  "новини · CNBC · 30 бр. за 0.17с",
-  "новини · FT пазари · 25 бр. за 0.25с",
-  "новини · Fed всички · 13 бр. за 0.09с",
-  "новини · Fed политика · 15 бр. за 0.09с",
-  "новини · Fed речи · 15 бр. за 0.08с",
-  "новини · Google Fed · 40 бр. за 0.42с",
-  "новини · Google злато · 40 бр. за 0.5с",
-  "новини · Investing · 10 бр. за 0.13с",
-  "новини · MarketWatch · 10 бр. за 0.07с",
-  "новини · Mining.com · 36 бр. за 0.14с",
-  "новини · Yahoo долар · 16 бр. за 0.21с",
-  "новини · Yahoo злато · 17 бр. за 0.18с",
-  "новини · български ред: 117 от 200 · махнати по език: 2"
+  "новини · CNBC · 30 бр. за 0.22с",
+  "новини · FT пазари · 25 бр. за 0.32с",
+  "новини · Fed всички · 13 бр. за 0.07с",
+  "новини · Fed политика · 15 бр. за 0.06с",
+  "новини · Fed речи · 15 бр. за 0.06с",
+  "новини · Google Fed · ПАДНА: HTTPError: HTTP Error 429: Too Many Requests",
+  "новини · Google злато · 40 бр. за 0.46с",
+  "новини · Investing · 10 бр. за 0.1с",
+  "новини · MarketWatch · 10 бр. за 0.05с",
+  "новини · Mining.com · 36 бр. за 0.2с",
+  "новини · Yahoo долар · 16 бр. за 0.15с",
+  "новини · Yahoo злато · 18 бр. за 0.17с",
+  "новини · български ред: 116 от 200 · махнати по език: 0"
  ],
  "novini": [
+  {
+   "zaglavie": "BC-Gold Futures",
+   "vryzka": "https://finance.yahoo.com/markets/commodities/articles/bc-gold-futures-150022022.html?.tsrc=rss",
+   "izvor": "Yahoo Finance",
+   "chas": "2026-12-30T15:00:22Z",
+   "vazhnost": 2,
+   "za": "злато",
+   "emisiya": "Yahoo злато",
+   "chas_ot_iztochnika": true,
+   "duma": "gold",
+   "zashto": "Пряко за златото.",
+   "bg": null
+  },
+  {
+   "zaglavie": "Before You Sign a Gold IRA Agreement, Read These 5 Clauses",
+   "vryzka": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPQVJwSEpianBGMHJibndoOTNRNFFPT0tISnEyQTI5NTBRSnFCMUJhUjVHZHNnVXIyTk1EVUJrZHI1OGZ4U0U2MTNCMTA5Yjh1T2hnZTluSmpqNEdKcnhXVGdnanpYdmh1dk5MUEl2d29FQUYxeVotRTZ3RDdhSWl6QjhWbThoWENEVTk0MDJ6d2szN2Q0eUtRZFp1VkFQcW1LTjQ4MnFTdkpDbm52?oc=5",
+   "izvor": "24/7 Wall St.",
+   "chas": "2026-12-30T15:00:00Z",
+   "vazhnost": 2,
+   "za": "злато",
+   "emisiya": "Google злато",
+   "chas_ot_iztochnika": true,
+   "duma": "gold",
+   "zashto": "Пряко за златото.",
+   "bg": null
+  },
   {
    "zaglavie": "Silver price today, Wednesday, December 30, 2026: Silver continues to lose momentum as year-end nears",
    "vryzka": "https://finance.yahoo.com/personal-finance/investing/article/silver-price-today-wednesday-december-30-2026-silver-continues-to-lose-momentum-as-year-end-nears-145338201.html?.tsrc=rss",
@@ -41,7 +71,7 @@
    "chas": "2026-12-30T14:53:38Z",
    "vazhnost": 1,
    "za": "злато",
-   "emisiya": "Yahoo злато",
+   "emisiya": "Yahoo долар",
    "chas_ot_iztochnika": true,
    "duma": null,
    "zashto": null,
@@ -49,7 +79,7 @@
   },
   {
    "zaglavie": "Gold price drops to Tk 1.98 lakh a bhari",
-   "vryzka": "https://news.google.com/rss/articles/CBMingFBVV95cUxQOW1mVTFhYy0tVm9BYWwzUWZDQWNqRXNlVkl0NmpnMzk5Rk5HQVZRZWs1UWJ4bFgwS09yZFNsekcycndpTmFtd2JnbjRHU1FDM09pR1NzX3p1S21uQ0ZTbFdhZl9DbEI2QUUzQl9ybzUtTFFULTRqYWNfMlBFYURDaEdNUW94VjR3cWk3YWlGUEZVdjQxVTR1OHJxeWlKUQ?oc=5",
+   "vryzka": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZUQ4ZFFVekoxdE9ZRUpoNGVPa2JfWmdkb1B1NmxwSF9iV3VNTHNQcEhkRVE5NFNhb05Xd2JJdjk0RC12U19xNFFWWTJEaFBjZ19KTVdLVWJyUDR2aHRRMkxwMHdDcTB0QktfNUVuUXFXQUJjYUhWYWdIS3VUZXRmV25LcEt2SHdrTU9iWUFVaHk4MXBxQWhlQTczUWU?oc=5",
    "izvor": "New Age BD",
    "chas": "2026-12-30T14:50:00Z",
    "vazhnost": 2,
@@ -67,7 +97,7 @@
    "chas": "2026-12-30T14:40:26Z",
    "vazhnost": 3,
    "za": "злато",
-   "emisiya": "Yahoo злато",
+   "emisiya": "Yahoo долар",
    "chas_ot_iztochnika": true,
    "duma": "fed",
    "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
@@ -178,6 +208,19 @@
    "bg": "Цената на златото днес"
   },
   {
+   "zaglavie": "George Soros gives Open Society Foundations control of family office",
+   "vryzka": "https://www.ft.com/content/d48689bc-896b-49d0-af7d-1a6423838a2e?syn-25a6b1a6=1",
+   "izvor": "Financial Times",
+   "chas": "2026-12-30T14:00:03Z",
+   "vazhnost": 1,
+   "za": "общо",
+   "emisiya": "FT пазари",
+   "chas_ot_iztochnika": true,
+   "duma": null,
+   "zashto": null,
+   "bg": null
+  },
+  {
    "zaglavie": "Should I dip into my 401(k) to pay my credit-card debt? What happens if I lose my job?",
    "vryzka": "https://www.marketwatch.com/story/should-i-dip-into-my-401-k-to-pay-my-credit-card-debt-what-happens-if-i-lose-my-job-7b7c7327?mod=mw_rss_topstories",
    "izvor": "MarketWatch",
@@ -223,7 +266,7 @@
    "chas": "2026-12-30T13:57:41Z",
    "vazhnost": 3,
    "za": "злато",
-   "emisiya": "Google Fed",
+   "emisiya": "Google злато",
    "chas_ot_iztochnika": true,
    "duma": "rate",
    "zashto": "Лихвите са прекият съперник на златото: то не носи доход и поевтинява, когато другаде плащат повече.",
@@ -490,6 +533,19 @@
    "bg": null
   },
   {
+   "zaglavie": "Manulife Investments Announces Final 2026 Cash Distributions for Manulife Exchange Traded Funds and ETF Series of Manulife Funds",
+   "vryzka": "https://finance.yahoo.com/markets/stocks/articles/manulife-investments-announces-final-2026-123000541.html?.tsrc=rss",
+   "izvor": "Yahoo Finance",
+   "chas": "2026-12-30T12:30:00Z",
+   "vazhnost": 1,
+   "za": "долар",
+   "emisiya": "Yahoo долар",
+   "chas_ot_iztochnika": true,
+   "duma": null,
+   "zashto": null,
+   "bg": null
+  },
+  {
    "zaglavie": "Revival Gold 2026 Year in Review",
    "vryzka": "https://finance.yahoo.com/markets/commodities/articles/revival-gold-2026-review-123000919.html?.tsrc=rss",
    "izvor": "Yahoo Finance",
@@ -514,19 +570,6 @@
    "duma": "gold",
    "zashto": "Пряко за златото.",
    "bg": "Новина от минния бранш (злато)"
-  },
-  {
-   "zaglavie": "Manulife Investments Announces Final 2026 Cash Distributions for Manulife Exchange Traded Funds and ETF Series of Manulife Funds",
-   "vryzka": "https://finance.yahoo.com/markets/stocks/articles/manulife-investments-announces-final-2026-123000541.html?.tsrc=rss",
-   "izvor": "Yahoo Finance",
-   "chas": "2026-12-30T12:30:00Z",
-   "vazhnost": 1,
-   "za": "долар",
-   "emisiya": "Yahoo долар",
-   "chas_ot_iztochnika": true,
-   "duma": null,
-   "zashto": null,
-   "bg": null
   },
   {
    "zaglavie": "Gold Heads into Its Strongest Month of the Year after 33% Drop",
@@ -613,7 +656,7 @@
    "chas": "2026-12-30T12:01:09Z",
    "vazhnost": 2,
    "za": "злато",
-   "emisiya": "Yahoo злато",
+   "emisiya": "Yahoo долар",
    "chas_ot_iztochnika": true,
    "duma": "gold",
    "zashto": "Пряко за златото.",
@@ -860,7 +903,7 @@
    "chas": "2026-12-30T11:29:05Z",
    "vazhnost": 2,
    "za": "злато",
-   "emisiya": "Google Fed",
+   "emisiya": "Google злато",
    "chas_ot_iztochnika": true,
    "duma": "gold",
    "zashto": "Пряко за златото.",
@@ -1011,7 +1054,7 @@
   },
   {
    "zaglavie": "Clifton Mining Company (OTCBB: CFTN) (Clifton) - \"December 2026 Report\"",
-   "vryzka": "https://finance.yahoo.com/markets/commodities/articles/clifton-mining-company-otcbb-cftn-110000632.html?.tsrc=rss",
+   "vryzka": "https://finance.yahoo.com/news/clifton-mining-company-otcbb-cftn-110000850.html?.tsrc=rss",
    "izvor": "Yahoo Finance",
    "chas": "2026-12-30T11:00:00Z",
    "vazhnost": 1,
@@ -2479,45 +2522,6 @@
    "bg": null
   },
   {
-   "zaglavie": "Dow and S&P 500 see their first ‘death crosses’ since April 2025",
-   "vryzka": "https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories",
-   "izvor": "MarketWatch",
-   "chas": "2026-12-30T01:33:00Z",
-   "vazhnost": 1,
-   "za": "общо",
-   "emisiya": "MarketWatch",
-   "chas_ot_iztochnika": true,
-   "duma": null,
-   "zashto": null,
-   "bg": null
-  },
-  {
-   "zaglavie": "Wednesday’s Fed Minutes Could Set the Tone for the Stock Market Heading Into 2027",
-   "vryzka": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSTliRlcyekN2dGJiYmJnb2xzY2N0ZFN4VnhtNG5teHlPcHdGY0x2SllSbGpBT1Q2Q3NGMkRDd1VKbnc3QmRDbjBYcGxIVUFsVnM2ck1UczFTbmpVQXk0WGFBSE1NY1BobFVTWC05WXRvb28tM2F4X2lRUjhkVHF6ajlhSjBadElhWXlWdU91UF91RXZha29UNk9MU3Q?oc=5",
-   "izvor": "Yahoo Finance",
-   "chas": "2026-12-30T01:31:29Z",
-   "vazhnost": 3,
-   "za": "лихви",
-   "emisiya": "Google Fed",
-   "chas_ot_iztochnika": true,
-   "duma": "fed",
-   "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
-   "bg": "Протоколът от заседанието на Фед за лихвата (FOMC)"
-  },
-  {
-   "zaglavie": "Gold Faces Worst Year Since 2013 — Mohamed El-Erian Calls It ‘Attractive’ As History Hints At A 2027 Comeback",
-   "vryzka": "https://stocktwits.com/news-articles/markets/equity/gold-faces-worst-year-since-2013-mohamed-el-erian-calls-it-attractive-as-history-hints-at-a-2027-comeback/cNdySqwRafL?.tsrc=rss",
-   "izvor": "Yahoo Finance",
-   "chas": "2026-12-30T01:28:40Z",
-   "vazhnost": 2,
-   "za": "злато",
-   "emisiya": "Yahoo злато",
-   "chas_ot_iztochnika": true,
-   "duma": "gold",
-   "zashto": "Пряко за златото.",
-   "bg": null
-  },
-  {
    "zaglavie": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
    "vryzka": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm",
    "izvor": "Fed",
@@ -2615,10 +2619,10 @@
    "chas": "2026-12-09T19:00:00Z",
    "vazhnost": 3,
    "za": "лихви",
-   "emisiya": "Fed всички",
+   "emisiya": "Fed политика",
    "chas_ot_iztochnika": true,
    "duma": "fomc",
-   "zashto": "Съобщение на Фед — лихвите и парите в САЩ стигат до златото.",
+   "zashto": "Решение или изявление на Фед за паричната политика — най-силният лост върху златото.",
    "bg": "Решението на Фед за лихвата (изявлението на FOMC)"
   },
   {
@@ -2628,13 +2632,13 @@
    "chas": "2026-12-09T19:00:00Z",
    "vazhnost": 3,
    "za": "лихви",
-   "emisiya": "Fed всички",
+   "emisiya": "Fed политика",
    "chas_ot_iztochnika": true,
    "duma": "fomc",
-   "zashto": "Съобщение на Фед — лихвите и парите в САЩ стигат до златото.",
+   "zashto": "Решение или изявление на Фед за паричната политика — най-силният лост върху златото.",
    "bg": "Прогнозите на Фед за икономиката и лихвата (FOMC)"
   }
  ],
- "s_bg_red": 117,
- "mahnati_ezik": 2
+ "s_bg_red": 116,
+ "mahnati_ezik": 0
 }
