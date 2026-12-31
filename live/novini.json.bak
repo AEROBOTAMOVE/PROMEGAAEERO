@@ -1,37 +1,41 @@
 {
- "kogato": "2026-12-31T05:23:00Z",
- "sekundi": 0.57,
+ "kogato": "2026-12-31T05:33:59Z",
+ "sekundi": 0.59,
  "broi": 200,
- "novi_tozi_pyt": 10,
+ "novi_tozi_pyt": 2,
  "iztochnici_ok": [
-  "MarketWatch",
-  "Fed всички",
   "Fed политика",
+  "Fed всички",
   "Fed речи",
   "Investing",
+  "MarketWatch",
   "Yahoo долар",
-  "Yahoo злато",
-  "Mining.com",
   "CNBC",
+  "Mining.com",
+  "Yahoo злато",
   "FT пазари",
-  "Google Fed",
-  "Google злато"
+  "Google Fed"
  ],
- "iztochnici_padnali": [],
+ "iztochnici_padnali": [
+  {
+   "ime": "Google злато",
+   "greshka": "HTTPError: HTTP Error 429: Too Many Requests"
+  }
+ ],
  "belezhki": [
-  "новини · CNBC · 30 бр. за 0.23с",
-  "новини · FT пазари · 25 бр. за 0.23с",
-  "новини · Fed всички · 13 бр. за 0.05с",
-  "новини · Fed политика · 15 бр. за 0.05с",
-  "новини · Fed речи · 15 бр. за 0.04с",
-  "новини · Google Fed · 40 бр. за 0.42с",
-  "новини · Google злато · 40 бр. за 0.49с",
-  "новини · Investing · 10 бр. за 0.08с",
-  "новини · MarketWatch · 10 бр. за 0.03с",
-  "новини · Mining.com · 36 бр. за 0.22с",
-  "новини · Yahoo долар · 17 бр. за 0.12с",
-  "новини · Yahoo злато · 19 бр. за 0.15с",
-  "новини · български ред: 128 от 200 · махнати по език: 0"
+  "новини · CNBC · 30 бр. за 0.2с",
+  "новини · FT пазари · 25 бр. за 0.27с",
+  "новини · Fed всички · 13 бр. за 0.09с",
+  "новини · Fed политика · 15 бр. за 0.08с",
+  "новини · Fed речи · 15 бр. за 0.11с",
+  "новини · Google Fed · 40 бр. за 0.43с",
+  "новини · Google злато · ПАДНА: HTTPError: HTTP Error 429: Too Many Requests",
+  "новини · Investing · 10 бр. за 0.11с",
+  "новини · MarketWatch · 10 бр. за 0.17с",
+  "новини · Mining.com · 36 бр. за 0.23с",
+  "новини · Yahoo долар · 17 бр. за 0.2с",
+  "новини · Yahoo злато · 19 бр. за 0.25с",
+  "новини · български ред: 127 от 200 · махнати по език: 0"
  ],
  "novini": [
   {
@@ -900,6 +904,32 @@
    "vazhnost": 1,
    "za": "общо",
    "emisiya": "CNBC",
+   "chas_ot_iztochnika": true,
+   "duma": null,
+   "zashto": null,
+   "bg": null
+  },
+  {
+   "zaglavie": "Wheat Firms Late into the Wednesday Close",
+   "vryzka": "https://www.barchart.com/story/news/9486310/wheat-firms-late-into-the-wednesday-close?.tsrc=rss",
+   "izvor": "Yahoo Finance",
+   "chas": "2026-12-30T23:10:53Z",
+   "vazhnost": 1,
+   "za": "долар",
+   "emisiya": "Yahoo долар",
+   "chas_ot_iztochnika": true,
+   "duma": null,
+   "zashto": null,
+   "bg": null
+  },
+  {
+   "zaglavie": "Corn Holds Losses on Wednesday as Ethanol Grind Slips Back",
+   "vryzka": "https://www.barchart.com/story/news/9486290/corn-holds-losses-on-wednesday-as-ethanol-grind-slips-back?.tsrc=rss",
+   "izvor": "Yahoo Finance",
+   "chas": "2026-12-30T23:10:51Z",
+   "vazhnost": 1,
+   "za": "долар",
+   "emisiya": "Yahoo долар",
    "chas_ot_iztochnika": true,
    "duma": null,
    "zashto": null,
@@ -2108,10 +2138,10 @@
    "chas": "2026-12-30T19:00:00Z",
    "vazhnost": 3,
    "za": "лихви",
-   "emisiya": "Fed всички",
+   "emisiya": "Fed политика",
    "chas_ot_iztochnika": true,
    "duma": "fed",
-   "zashto": "Съобщение на Фед — лихвите и парите в САЩ стигат до златото.",
+   "zashto": "Решение или изявление на Фед за паричната политика — най-силният лост върху златото.",
    "bg": "Протоколът от заседанието на Фед за лихвата (FOMC)"
   },
   {
@@ -2518,32 +2548,6 @@
    "bg": "Златото поевтинява на фона на протокола от заседанието на Фед"
   },
   {
-   "zaglavie": "US Stock Market Santa Rally Hopes Struggle Ahead Of Fed Minutes – Bitcoin Tracks First Gain In 5 Sessions, Oil Falls On High Inventory Build",
-   "vryzka": "https://stocktwits.com/news-articles/markets/equity/us-stock-market-santa-rally-hopes-struggle-ahead-of-fed-minutes-bitcoin-tracks-first-gain-in-5-sessions-oil-falls-on-high-inventory-build/cNdzd70RaQA?.tsrc=rss",
-   "izvor": "Yahoo Finance",
-   "chas": "2026-12-30T16:08:08Z",
-   "vazhnost": 3,
-   "za": "лихви",
-   "emisiya": "Yahoo злато",
-   "chas_ot_iztochnika": true,
-   "duma": "fed",
-   "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
-   "bg": "Протоколът от заседанието на Фед за лихвата (FOMC)"
-  },
-  {
-   "zaglavie": "Why Is SoFi Technologies (SOFI) Bringing Tokenized Dollars To Institutions?",
-   "vryzka": "https://finance.yahoo.com/markets/crypto/articles/why-sofi-technologies-sofi-bringing-160622734.html?.tsrc=rss",
-   "izvor": "Yahoo Finance",
-   "chas": "2026-12-30T16:06:22Z",
-   "vazhnost": 2,
-   "za": "долар",
-   "emisiya": "Yahoo долар",
-   "chas_ot_iztochnika": true,
-   "duma": "dollar",
-   "zashto": "Златото се мери в долари: по-силен долар обикновено значи по-евтино злато.",
-   "bg": null
-  },
-  {
    "zaglavie": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
    "vryzka": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm",
    "izvor": "Fed",
@@ -2635,6 +2639,6 @@
    "bg": "Съобщение на Фед — централната банка на САЩ"
   }
  ],
- "s_bg_red": 128,
+ "s_bg_red": 127,
  "mahnati_ezik": 0
 }
