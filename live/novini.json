@@ -1,43 +1,78 @@
 {
- "kogato": "2026-12-31T15:30:07Z",
- "sekundi": 0.54,
+ "kogato": "2026-12-31T15:40:11Z",
+ "sekundi": 0.62,
  "broi": 200,
- "novi_tozi_pyt": 1,
+ "novi_tozi_pyt": 5,
  "iztochnici_ok": [
   "Fed всички",
   "Fed политика",
-  "Investing",
-  "MarketWatch",
   "Fed речи",
+  "MarketWatch",
+  "Investing",
   "Yahoo долар",
   "Yahoo злато",
   "Mining.com",
   "FT пазари",
+  "Google злато",
   "CNBC",
-  "Google злато"
+  "Google Fed"
  ],
- "iztochnici_padnali": [
-  {
-   "ime": "Google Fed",
-   "greshka": "HTTPError: HTTP Error 429: Too Many Requests"
-  }
- ],
+ "iztochnici_padnali": [],
  "belezhki": [
-  "новини · CNBC · 30 бр. за 0.31с",
-  "новини · FT пазари · 25 бр. за 0.28с",
-  "новини · Fed всички · 13 бр. за 0.07с",
-  "новини · Fed политика · 15 бр. за 0.09с",
-  "новини · Fed речи · 15 бр. за 0.14с",
-  "новини · Google Fed · ПАДНА: HTTPError: HTTP Error 429: Too Many Requests",
-  "новини · Google злато · 40 бр. за 0.49с",
-  "новини · Investing · 10 бр. за 0.11с",
+  "новини · CNBC · 30 бр. за 0.48с",
+  "новини · FT пазари · 25 бр. за 0.36с",
+  "новини · Fed всички · 13 бр. за 0.11с",
+  "новини · Fed политика · 15 бр. за 0.11с",
+  "новини · Fed речи · 15 бр. за 0.11с",
+  "новини · Google Fed · 40 бр. за 0.45с",
+  "новини · Google злато · 40 бр. за 0.47с",
+  "новини · Investing · 10 бр. за 0.13с",
   "новини · MarketWatch · 10 бр. за 0.13с",
-  "новини · Mining.com · 36 бр. за 0.27с",
-  "новини · Yahoo долар · 16 бр. за 0.23с",
-  "новини · Yahoo злато · 19 бр. за 0.23с",
+  "новини · Mining.com · 36 бр. за 0.3с",
+  "новини · Yahoo долар · 16 бр. за 0.2с",
+  "новини · Yahoo злато · 19 бр. за 0.21с",
   "новини · български ред: 104 от 200 · махнати по език: 0"
  ],
  "novini": [
+  {
+   "zaglavie": "U.S. layoffs fell in 2026 to a 57-year low by one measure. There’s good news and bad news.",
+   "vryzka": "https://www.marketwatch.com/story/u-s-layoffs-fell-in-2026-to-a-57-year-low-by-one-measure-theres-good-news-and-bad-news-d9f50c34?mod=mw_rss_topstories",
+   "izvor": "MarketWatch",
+   "chas": "2026-12-31T15:37:00Z",
+   "vazhnost": 1,
+   "za": "общо",
+   "emisiya": "MarketWatch",
+   "chas_ot_iztochnika": true,
+   "duma": null,
+   "zashto": null,
+   "bg": null
+  },
+  {
+   "zaglavie": "Gucci parent CEO’s leaked remarks about ‘crazy’ consumers show the luxury industry is losing its way",
+   "vryzka": "https://www.marketwatch.com/story/kering-ceos-remarks-about-crazy-consumers-show-the-luxury-industry-is-losing-its-way-2a858124?mod=mw_rss_topstories",
+   "izvor": "MarketWatch",
+   "chas": "2026-12-31T15:32:00Z",
+   "vazhnost": 1,
+   "za": "общо",
+   "emisiya": "MarketWatch",
+   "chas_ot_iztochnika": true,
+   "duma": null,
+   "zashto": null,
+   "bg": null
+  },
+  {
+   "zaglavie": "Gold price dip spurs buying in India and China",
+   "vryzka": "https://news.google.com/rss/articles/CBMif0FVX3lxTE15SXhEWW5xSmVNOGlYY21EQU5PMnQ1bnNFYzlNZjMwamhqWU1PcWZXNzV3aXJuTzh2cF9jNFA2a3pZdzY1YS1RT3ZGTUxFVXI5X2ZKLS1FSVN3aHdveTVsMU1vNzdMLUtvRjRKSHRJdHgyUElBUDMwWVBnMnpTY3c?oc=5",
+   "izvor": "Mining.com",
+   "chas": "2026-12-31T15:26:46Z",
+   "vazhnost": 2,
+   "za": "злато",
+   "emisiya": "Google злато",
+   "chas_ot_iztochnika": true,
+   "duma": "gold",
+   "zashto": "Пряко за златото.",
+   "bg": "Златото поевтинява"
+  },
   {
    "zaglavie": "Oil Prices Jump 6% After Trump Weighs Restarting Iran Attacks",
    "vryzka": "https://finance.yahoo.com/markets/commodities/articles/oil-prices-jump-6-trump-151206295.html?.tsrc=rss",
@@ -663,6 +698,19 @@
    "bg": null
   },
   {
+   "zaglavie": "Gold Price Canada Today | Live Gold Price in CAD",
+   "vryzka": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBVMHM0YXN3UkRUdlVZXzdrUjJmSHh5eFZ6Q0pSOVhYV1pLU0VzSXNhWGRVREpJbm9uX3pvSkZsMDNVRmg4a3JPYXlTY2N3OEF5Wm00MA?oc=5",
+   "izvor": "Kitco",
+   "chas": "2026-12-31T12:46:43Z",
+   "vazhnost": 2,
+   "za": "злато",
+   "emisiya": "Google злато",
+   "chas_ot_iztochnika": true,
+   "duma": "gold",
+   "zashto": "Пряко за златото.",
+   "bg": null
+  },
+  {
    "zaglavie": "Fed tightening sets gold for worst year since 2013",
    "vryzka": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaEI0Tk9iTHJVeGZyYlF6UUVmMkMyTWV0cWxDM1BGOHNiajQ2ZDVCbkdCenBya3dJME54Wkx1T2VkQzQzSk43UEJGbEY5XzFaLXlNWEwxNHloOC0tNDFrTDRrY1pZMkF0T1FEb19tSk13S201TTh1T1VlcmdUYzloYnNqUGxwMGZvOWtzVmdzLVFmUy1SWlBuT3FWOWJxLUFhaEJDcFpFSHJFTzNsVnc?oc=5",
    "izvor": "Reuters",
@@ -764,6 +812,19 @@
    "chas_ot_iztochnika": true,
    "duma": "dollar",
    "zashto": "Златото се мери в долари: по-силен долар обикновено значи по-евтино злато.",
+   "bg": null
+  },
+  {
+   "zaglavie": "Sandvik to invest €80 million in Tampere factory expansion",
+   "vryzka": "https://www.mining.com/sandvik-to-invest-e80-million-in-tampere-factory-expansion/",
+   "izvor": "Mining.com",
+   "chas": "2026-12-31T12:24:32Z",
+   "vazhnost": 1,
+   "za": "злато",
+   "emisiya": "Mining.com",
+   "chas_ot_iztochnika": true,
+   "duma": null,
+   "zashto": null,
    "bg": null
   },
   {
@@ -1248,19 +1309,6 @@
    "bg": "Медта поскъпва на фона на митата"
   },
   {
-   "zaglavie": "Gold Price Canada Today | Live Gold Price in CAD",
-   "vryzka": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBVMHM0YXN3UkRUdlVZXzdrUjJmSHh5eFZ6Q0pSOVhYV1pLU0VzSXNhWGRVREpJbm9uX3pvSkZsMDNVRmg4a3JPYXlTY2N3OEF5Wm00MA?oc=5",
-   "izvor": "Kitco",
-   "chas": "2026-12-31T09:47:43Z",
-   "vazhnost": 2,
-   "za": "злато",
-   "emisiya": "Google злато",
-   "chas_ot_iztochnika": true,
-   "duma": "gold",
-   "zashto": "Пряко за златото.",
-   "bg": null
-  },
-  {
    "zaglavie": "Copper Price Forecast: Trump’s Tariff Sparks a Rally Above $6.30",
    "vryzka": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOektFRVlNVVkzQ090bjhub0hkTWx4WnFDMXJ1LVRsX1dRdGMwczNSZ3ladlQ2dFpQaUE2LUZkUTJFRnBVMjVhd1F1RU40OTI1TW02OFNhcnQwMUpMZktTZDNrQkQ5TEpFSVBsV2pnWXp3dTB4LWJqTkQyeTdXaDNJNzFJZFZKSkdZRzVQNUp5NllTSVlDUEgtOE5panRuS3JKSlFoT01BWU8zRkhta1JNd2N3?oc=5",
    "izvor": "FXEmpire",
@@ -1645,6 +1693,19 @@
    "vazhnost": 3,
    "za": "злато",
    "emisiya": "Google злато",
+   "chas_ot_iztochnika": true,
+   "duma": "tariff",
+   "zashto": "Митата вдигат цените и карат страните да търсят убежище — и двете стигат до златото.",
+   "bg": "Медта поскъпва на фона на митата"
+  },
+  {
+   "zaglavie": "Copper price soars in New York as Trump imposes tariff on refined metal",
+   "vryzka": "https://www.mining.com/copper-price-soars-17-in-new-york-as-trump-imposes-tariff-on-refined-metal/",
+   "izvor": "Mining.com",
+   "chas": "2026-12-31T06:18:25Z",
+   "vazhnost": 3,
+   "za": "злато",
+   "emisiya": "Mining.com",
    "chas_ot_iztochnika": true,
    "duma": "tariff",
    "zashto": "Митата вдигат цените и карат страните да търсят убежище — и двете стигат до златото.",
@@ -2119,19 +2180,6 @@
    "bg": "Анализ и прогноза за златото"
   },
   {
-   "zaglavie": "Fed Officials Said Progress on Taming Inflation Had ‘Stalled’",
-   "vryzka": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNdF9PSE56OWd3YWJFZzFWWUdrQXpKX3pvd1JzTFRqVnFfTGJ6c0RIZXhFYXJFeVdvMkVDWkU2bVhqNVk1eU9uMXFPSHF2QkV2dEkxaHFHaERYT0labV94bmMtbUUwUHg5TWRTdk8tWHBMTTRiOGlfX19pMTF3cFptU2VR?oc=5",
-   "izvor": "The New York Times",
-   "chas": "2026-12-31T03:30:48Z",
-   "vazhnost": 3,
-   "za": "лихви",
-   "emisiya": "Google Fed",
-   "chas_ot_iztochnika": true,
-   "duma": "fed",
-   "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
-   "bg": "Изказвания на членове на Фед за инфлацията"
-  },
-  {
    "zaglavie": "Gold Rate Today in Kathua, 31 Dec 2026 - Live 18K, 22K & 24K Gold Prices",
    "vryzka": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1TSVV2azFTRGg3bE5oQkJTVWV2ekZNMlNtSXd1bDViSG5vYU9UVVRtUDFiZ0QtSnVTQVRSVGNMcFl4YzBVNGlRcnNKRHZXZ3l5VzdjNW52VFQyUW5NLW1PbG5rMlktZEUzQlVJUkJ3Yw?oc=5",
    "izvor": "Kotak Neo",
@@ -2480,58 +2528,6 @@
    "chas_ot_iztochnika": true,
    "duma": "war",
    "zashto": "Война значи страх, а страхът гони парите към златото.",
-   "bg": null
-  },
-  {
-   "zaglavie": "The Fed is gearing up for a fight and is far from done with rates",
-   "vryzka": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUWdCZjk0WEZ5cFVQZDBZX3Zfb05GOXh6ejltcHljOE9mb2V0NE1iaDdmbm5NNHI5cFVUUm9EZ0RLWi1NOUZIRVhmVXNORDU2VnFoUzlER3p6QmNPZlhiTE9IR25kdF90cVhoOTB6UGhJb0VaRmpNN1pmZHZVV3lTUzJRT0k1Zk9LV2M0TUhFN0ZHYTJRS19zeWVwM0dGMnFocHg2V3Jva3M1ajZfZ2xnd0h3cw?oc=5",
-   "izvor": "AFR",
-   "chas": "2026-12-31T00:32:00Z",
-   "vazhnost": 3,
-   "za": "лихви",
-   "emisiya": "Google Fed",
-   "chas_ot_iztochnika": true,
-   "duma": "fed",
-   "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
-   "bg": "За лихвата на Фед"
-  },
-  {
-   "zaglavie": "Sadif Investment Analytics Adjusts Zhongjin Gold's Price Target to 24.952 Yuan",
-   "vryzka": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZWxwSktsaHloWnhUTjhvaXZxb1Rwb2N4aTF1Zy1lSnhBV0d4YTBwLU1McUZQZXF5LVFRSkJGakdGdy1OQnBQaEJfcmdpSWM5U1N0MXlhTFh4bFNrNllIeHNiOVFyU2k0Y1JIeVdRSUFqNHJ3UGtDWkRVQ1NtNDBPd1NMRHdlaVdxOHdDLTJDa3dKSk5hZHJjNUxuRG1COGtSdW9UeHl1WUhHYWdLbjUtT05MdHg0TGV3TVZabU1mZE1zR3BaQnFuWWRJYw?oc=5",
-   "izvor": "www.marketscreener.com",
-   "chas": "2026-12-31T00:30:09Z",
-   "vazhnost": 2,
-   "za": "злато",
-   "emisiya": "Google злато",
-   "chas_ot_iztochnika": true,
-   "duma": "gold",
-   "zashto": "Пряко за златото.",
-   "bg": null
-  },
-  {
-   "zaglavie": "Kering CEO’s remarks about ‘crazy’ consumers show the luxury industry is losing its way",
-   "vryzka": "https://www.marketwatch.com/story/kering-ceos-remarks-about-crazy-consumers-show-the-luxury-industry-is-losing-its-way-2a858124?mod=mw_rss_topstories",
-   "izvor": "MarketWatch",
-   "chas": "2026-12-31T00:22:00Z",
-   "vazhnost": 1,
-   "za": "общо",
-   "emisiya": "MarketWatch",
-   "chas_ot_iztochnika": true,
-   "duma": null,
-   "zashto": null,
-   "bg": null
-  },
-  {
-   "zaglavie": "Top nickel producer Indonesia facing ‘difficult’ choice over output curbs",
-   "vryzka": "https://www.ft.com/content/74505bc9-c973-489b-803c-5b6fa9fcb57a?syn-25a6b1a6=1",
-   "izvor": "Financial Times",
-   "chas": "2026-12-31T00:09:21Z",
-   "vazhnost": 1,
-   "za": "лихви",
-   "emisiya": "FT пазари",
-   "chas_ot_iztochnika": true,
-   "duma": null,
-   "zashto": null,
    "bg": null
   },
   {
