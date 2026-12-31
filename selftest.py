@@ -45,6 +45,11 @@ lb.МОЗЪК_НЕ_СИГНАЛ = 0
 # Старата батерия (П189/П190 с тях) е писана за свободно място на цел 2 и пази
 # него (лост 0). Живият път се пази от П192, който слага 1 и го връща.
 lb.ДЪРЖИ_СЛЕД_ЦЕЛ2 = 0
+# 🔴 31.12 · НОВИНИ_ИЗТОЧНИК · живото е "ff" (Forex Factory, Nasdaq резерва). Старата батерия е писана за
+# Nasdaq и подменя `_nasdaq_fetch` — с "ff" main() щеше да тегли FF от мрежата. Тя пази пътя назад
+# (NEWS_SOURCE=nasdaq). Живият път (`_ff_fetch`, резервата, имената) се пази от П268 в края.
+_FF_ИСТИНСКИ268 = lb._ff_fetch
+lb.НОВИНИ_ИЗТОЧНИК = "nasdaq"
 # 🔴 25.09 · v18.91 · ЧИСТ_КАНАЛ · живото е 1 (картите без вътрешностите на
 # машината), НОВИНИ_КАНАЛ 0, ПОВТОР_ИЗХОД 0. Старата батерия П1…П196 пази
 # картите на v18.90 дума по дума — тоест ПЪТЯ НАЗАД (CLEAN_CHANNEL=0 ·
@@ -10021,7 +10026,8 @@ ck("П156 и тя минава през `_env`, значи празната пр
 #   2 · датата е ИЗМЕСТЕНА С ЕДИН ДЕН (заявка за X връща събитията на X−1)
 #   3 · едно събитие идва в ШЕСТ реда (CPI, Core CPI, CPI Index n.s.a. …)
 # Мрежата НЕ се пипа в тестове — само устройството.
-ck("П151 източникът по подразбиране е ЖИВИЯТ", lb.НОВИНИ_ИЗТОЧНИК == "nasdaq")
+ck("П151 източникът по подразбиране е ЖИВИЯТ (31.12: Forex Factory, Nasdaq резерва)",
+   '_env("НОВИНИ_ИЗТОЧНИК", "ff")' in _ИЗХОД)
 ck("П151 и има път назад към стария", '_env("НОВИНИ_ИЗТОЧНИК"' in _ИЗХОД)
 ck("П151 датата се пита с ЕДИН ДЕН НАПРЕД (иначе всичко е с ден назад)",
    "(_д + _тд(days=1)).isoformat()" in _ИЗХОД)
@@ -20595,6 +20601,7 @@ def _свеж198(сурово=False):
         _м.ФАНТОМ_СТОП_ПОТВЪРДИ = 0   # 16.11 · v19.49 · П258 съди новото
         _м.ИЗХОД_БЕЗ_PAXG = 0   # 18.11 · v19.51 · П261 съди новото
         _м.ДЕН_ВЧЕРА_ОТ_ЧАСОВЕ = 0   # 17.11 · v19.49 · П259 съди новото
+        _м.НОВИНИ_ИЗТОЧНИК = "nasdaq"   # 31.12 · стендовете са писани за Nasdaq (П268 съди Forex Factory)
     return _м
 
 
@@ -28447,6 +28454,7 @@ try:
     lb.БЕЗ_РАННО_ЗАТВАРЯНЕ = 0   # 02.12 · старата батерия пази v19.60 (П267 съди новото)
     lb.ФАНТОМ_СТОП_СЕНКИ = 0   # 20.11 · v19.59 · П264 съди новото
     lb.ПЪТ_ДНЕВНИК = 0   # 20.11 · v19.58 · П263 съди новото
+    lb.НОВИНИ_ИЗТОЧНИК = "nasdaq"   # 31.12 · П268 съди новото (Forex Factory)
     # 🔴 07.10 · v19.02 · подразбирането стана «сянка» (П210). П208 съди ПОЛОЖЕНИЕ 1 (решава по опашката) в
     # света на v19.01: лостът 1, СПАЛ_МИН 45 и ВХОД_ПРИ 40 (заковните отпечатъци са от v19.01).
     _сур208 = lb.ЖИВИ_СВЕЩИ
@@ -29566,6 +29574,7 @@ try:
     lb.БЕЗ_РАННО_ЗАТВАРЯНЕ = 0   # 02.12 · старата батерия пази v19.60 (П267 съди новото)
     lb.ФАНТОМ_СТОП_СЕНКИ = 0   # 20.11 · v19.59 · П264 съди новото
     lb.ПЪТ_ДНЕВНИК = 0   # 20.11 · v19.58 · П263 съди новото
+    lb.НОВИНИ_ИЗТОЧНИК = "nasdaq"   # 31.12 · П268 съди новото (Forex Factory)
     ck("П210 А · ЖИВИ_СВЕЩИ · подразбирането е «сянка» — в извора (ЕДИН ред, до него «НАЗАД: LIVE_BARS=0») и в "
        "суровия модул",
        _ИЗХ210.count('ЖИВИ_СВЕЩИ = _живи_режим(_env("ЖИВИ_СВЕЩИ", "сянка"))') == 1 and lb.ЖИВИ_СВЕЩИ == "сянка"
@@ -31260,6 +31269,7 @@ _м227.ОБЕМЕН_ПРОФИЛ = 0   # 23.10 · v19.29 · П239 съди но�
 _м227.БЕЗ_РАННО_ЗАТВАРЯНЕ = 0   # 02.12 · старата батерия пази v19.60 (П267 съди новото)
 _м227.ФАНТОМ_СТОП_СЕНКИ = 0   # 20.11 · v19.59 · П264 съди новото
 _м227.ПЪТ_ДНЕВНИК = 0   # 20.11 · v19.58 · П263 съди новото
+_м227.НОВИНИ_ИЗТОЧНИК = "nasdaq"   # 31.12 · П268 съди новото (Forex Factory)
 ck("П227 суровият модул (подразбирането): ПАУЗА_2ТП3 1 · 5 $ · 240 мин · законът ТП1·ТП2·ТП3",
    _м227.ПАУЗА_2ТП3 == 1 and _м227.ПАУЗА_2ТП3_ВРЪЩАНЕ == 5.0 and _м227.ПАУЗА_2ТП3_ТАВАН_МИН == 240
    and _м227._тп123_вкл() is True)
@@ -31593,6 +31603,7 @@ _м228.ОБЕМЕН_ПРОФИЛ = 0   # 23.10 · v19.29 · П239 съди но�
 _м228.БЕЗ_РАННО_ЗАТВАРЯНЕ = 0   # 02.12 · старата батерия пази v19.60 (П267 съди новото)
 _м228.ФАНТОМ_СТОП_СЕНКИ = 0   # 20.11 · v19.59 · П264 съди новото
 _м228.ПЪТ_ДНЕВНИК = 0   # 20.11 · v19.58 · П263 съди новото
+_м228.НОВИНИ_ИЗТОЧНИК = "nasdaq"   # 31.12 · П268 съди новото (Forex Factory)
 _ПОДР228 = _м228.ПРОБЕН_РЕД          # v19.19 · подразбирането на извора (суровият модул)
 _дд228 = []
 ck("П228 изворът (21.10 · v19.19): ПРОБЕН_РЕД 0 по подразбиране (спрян) · 07:00 София · вързан в yml "
@@ -31828,6 +31839,7 @@ _м229.ОБЕМЕН_ПРОФИЛ = 0   # 23.10 · v19.29 · П239 съди но�
 _м229.БЕЗ_РАННО_ЗАТВАРЯНЕ = 0   # 02.12 · старата батерия пази v19.60 (П267 съди новото)
 _м229.ФАНТОМ_СТОП_СЕНКИ = 0   # 20.11 · v19.59 · П264 съди новото
 _м229.ПЪТ_ДНЕВНИК = 0   # 20.11 · v19.58 · П263 съди новото
+_м229.НОВИНИ_ИЗТОЧНИК = "nasdaq"   # 31.12 · П268 съди новото (Forex Factory)
 ck("П229 суровият модул (подразбирането): ПАУЗА_СЛЕД_СТОП 30 · БЕЗ_1МИН_СРЕЩУ 1 · законът ТП1·ТП2·ТП3",
    _м229.ПАУЗА_СЛЕД_СТОП == 30 and _м229.БЕЗ_1МИН_СРЕЩУ == 1 and _м229._тп123_вкл() is True)
 ck("П229 причината е на човешки език, без вътрешна кухня: «НЕ — след стоп — изчаквам»",
@@ -32176,6 +32188,7 @@ _м231.ОБЕМЕН_ПРОФИЛ = 0   # 23.10 · v19.29 · П239 съди но�
 _м231.БЕЗ_РАННО_ЗАТВАРЯНЕ = 0   # 02.12 · старата батерия пази v19.60 (П267 съди новото)
 _м231.ФАНТОМ_СТОП_СЕНКИ = 0   # 20.11 · v19.59 · П264 съди новото
 _м231.ПЪТ_ДНЕВНИК = 0   # 20.11 · v19.58 · П263 съди новото
+_м231.НОВИНИ_ИЗТОЧНИК = "nasdaq"   # 31.12 · П268 съди новото (Forex Factory)
 ck("П231 суровият модул (подразбирането): ПАУЗА_ТП3 1 · 13 $ (130 пипса) · 240 мин · БЪРЗ_БЕЗ_ВХОД 1 · причините са "
    "без кухня и без числа («пазарът е твърде бърз — изчаквам»)",
    _м231.ПАУЗА_ТП3 == 1 and _м231.ПАУЗА_ТП3_ВРЪЩАНЕ == 13.0 and _м231.ПАУЗА_ТП3_ТАВАН_МИН == 240
@@ -32353,6 +32366,7 @@ _м232.ОБЕМЕН_ПРОФИЛ = 0   # 23.10 · v19.29 · П239 съди но�
 _м232.БЕЗ_РАННО_ЗАТВАРЯНЕ = 0   # 02.12 · старата батерия пази v19.60 (П267 съди новото)
 _м232.ФАНТОМ_СТОП_СЕНКИ = 0   # 20.11 · v19.59 · П264 съди новото
 _м232.ПЪТ_ДНЕВНИК = 0   # 20.11 · v19.58 · П263 съди новото
+_м232.НОВИНИ_ИЗТОЧНИК = "nasdaq"   # 31.12 · П268 съди новото (Forex Factory)
 ck("П232 суровият модул (подразбирането): ПАУЗА_СЛЕД_НУЛА 30 · причината без кухня и без числа",
    _м232.ПАУЗА_СЛЕД_НУЛА == 30 and _м232.ПАУЗА_НУЛА_ЗАЩО == "НЕ — след стоп на входа — изчаквам"
    and not [_w for _w in _м232.ВЪТРЕШНИ_ДУМИ if _re232.search(_w, _м232.ПАУЗА_НУЛА_ЗАЩО, _re232.I)]
@@ -33170,6 +33184,7 @@ try:
     _м239.БЕЗ_РАННО_ЗАТВАРЯНЕ = 0   # 02.12 · старата батерия пази v19.60 (П267 съди новото)
     _м239.ФАНТОМ_СТОП_СЕНКИ = 0   # 20.11 · v19.59 · П264 съди новото
     _м239.ПЪТ_ДНЕВНИК = 0   # 20.11 · v19.58 · П263 съди новото
+    _м239.НОВИНИ_ИЗТОЧНИК = "nasdaq"   # 31.12 · П268 съди новото (Forex Factory)
     _н239б = _м239._обем_сянка_вход(_д239, _тр239, {"prozorci": {"1h": _пр239п}})
     ck("П239 сянката при входа: един ред с id «long|4029.89|2026-10-22T22:19» и мястото на 1ч (в зоната) · лост 0 → нищо",
        _н239 == 1 and len(_ред239) == 1 and _ред239[0]["id"] == "long|4029.89|2026-10-22T22:19"
@@ -35231,6 +35246,276 @@ ck("П267 main(): спирачката е след ТЕЖЪК_ДЕН и пред
    and "advice_txt = РАННО_ЗАТВАРЯНЕ_ЗАЩО" in _бл267 and 'notes.append("⛔ " + advice_txt)' in _бл267
    and "_спрян = (РАННО_ЗАТВАРЯНЕ_ПРИЧИНА, \"\")" in _бл267)
 # ── П267 · КРАЙ ──
+# ══ П268 · 31.12 · НОВИНИТЕ ОТ FOREX FACTORY (НОВИНИ_ИЗТОЧНИК=ff · Nasdaq резерва) ══
+# Мрежата е подменена на ниво urlopen; FF-примерът е по формата на живия отговор от 31.12
+# (title · country · date с отместване · impact · forecast · previous, БЕЗ actual).
+import json as _j268, urllib.request as _ur268, urllib.error as _ue268
+
+
+class _Отг268:
+    def __init__(s, т): s._т = т
+    def __enter__(s): return s
+    def __exit__(s, *а): return False
+    def read(s): return s._т
+
+
+_ТАЗИ268 = [
+    {"title": "Goods Trade Balance", "country": "USD", "date": "2026-12-29T08:30:00-05:00", "impact": "Medium",
+     "forecast": "", "previous": "-149.7B"},                                   # преди днес → не
+    {"title": "German Prelim CPI m/m", "country": "EUR", "date": "2026-12-30T08:00:00-05:00", "impact": "High",
+     "forecast": "0.1%", "previous": "-0.2%"},                                 # не е USD → не
+    {"title": "Chicago PMI", "country": "USD", "date": "2026-12-30T09:45:00-05:00", "impact": "Medium",
+     "forecast": "40.0", "previous": "36.3"},                                  # не е в списъците → не
+    {"title": "Crude Oil Inventories", "country": "USD", "date": "2026-12-30T11:00:00-05:00", "impact": "Low",
+     "forecast": "", "previous": "-2.4M"},                                     # прескок → не
+    {"title": "FOMC Member Bowman Speaks", "country": "USD", "date": "2026-12-31T00:00:00-05:00",
+     "impact": "Medium", "forecast": "", "previous": ""},                       # 00:00 = цял ден → не
+    {"title": "Unemployment Claims", "country": "USD", "date": "2026-12-31T08:30:00-05:00", "impact": "High",
+     "forecast": "218K", "previous": "214K"},
+    {"title": "Bank Holiday", "country": "USD", "date": "2027-01-01T03:00:00-05:00", "impact": "Holiday",
+     "forecast": "", "previous": ""},                                          # Holiday → не
+]
+_СЛЕДВ268 = [
+    {"title": "ISM Manufacturing PMI", "country": "USD", "date": "2027-01-04T10:00:00-05:00", "impact": "High",
+     "forecast": "48.3", "previous": "48.2"},
+    {"title": "FOMC Meeting Minutes", "country": "USD", "date": "2027-01-06T14:00:00-05:00", "impact": "High",
+     "forecast": "", "previous": ""},
+    {"title": "Average Hourly Earnings m/m", "country": "USD", "date": "2027-01-08T08:30:00-05:00",
+     "impact": "High", "forecast": "0.3%", "previous": "0.4%"},
+    {"title": "Non-Farm Employment Change", "country": "USD", "date": "2027-01-08T08:30:00-05:00",
+     "impact": "High", "forecast": "60K", "previous": "64K"},
+    {"title": "Unemployment Rate", "country": "USD", "date": "2027-01-08T08:30:00-05:00", "impact": "High",
+     "forecast": "4.5%", "previous": "4.6%"},
+    {"title": "Philly Fed Manufacturing Index", "country": "USD", "date": "2027-01-14T08:30:00-05:00",
+     "impact": "Medium", "forecast": "-2.0", "previous": "-10.2"},
+]
+
+
+def _ff_мрежа268(тази, следв):
+    """urlopen по адрес: thisweek / nextweek → байтове или изключение."""
+    _пит = []
+
+    def _f(req, timeout=None):
+        _u = req.full_url if hasattr(req, "full_url") else str(req)
+        _пит.append(_u)
+        _о = тази if "thisweek" in _u else следв
+        if isinstance(_о, BaseException):
+            raise _о
+        return _Отг268(_о)
+    return _f, _пит
+
+
+def _ff_пусни268(тази, следв, сега="2026-12-30T12:00"):
+    _f, _пит = _ff_мрежа268(тази, следв)
+    _оу = _ur268.urlopen
+    _ur268.urlopen = _f
+    try:
+        return _FF_ИСТИНСКИ268(сега), _пит
+    finally:
+        _ur268.urlopen = _оу
+
+
+_ст268 = (lb.ФАКТ_НОВИНА, lb.НОВИНИ_ИЗТОЧНИК, lb._ff_fetch, lb._nasdaq_fetch, lb.КАЛЕНДАР_PMI)
+try:
+    lb.ФАКТ_НОВИНА = 1
+    _р268, _п268 = _ff_пусни268(_j268.dumps(_ТАЗИ268).encode(), _j268.dumps(_СЛЕДВ268).encode())
+    ck("П268 1 · FF → същата схема: 5 събития, само USD, без минали/Holiday/00:00/прескок/непознати, dt UTC със Z",
+       [(_е["name"], _е["dt"], _е["impact"]) for _е in (_р268 or [])] == [
+           ("Unemployment Claims", "2026-12-31T13:30:00Z", "high"),
+           ("ISM Manufacturing PMI", "2027-01-04T15:00:00Z", "high"),
+           ("FOMC Meeting Minutes", "2027-01-06T19:00:00Z", "critical"),
+           ("Nonfarm Payrolls", "2027-01-08T13:30:00Z", "critical"),
+           ("Philadelphia Fed Manufacturing Index", "2027-01-14T13:30:00Z", "high")])
+    ck("П268 1 · \"по\": forexfactory · ff_impact с малки букви · прогнозата = consensus (ФАКТ_НОВИНА) · без actual",
+       all(_е["по"] == "forexfactory" for _е in _р268)
+       and _р268[0]["ff_impact"] == "high" and _р268[-1]["ff_impact"] == "medium"
+       and _р268[0].get("consensus") == "218K" and _р268[0].get("previous") == "214K"
+       and not any("actual" in _е for _е in _р268))
+    ck("П268 1 · две заявки: тази и следващата седмица (нищо друго не се пита)",
+       len(_п268) == 2 and "thisweek" in _п268[0] and "nextweek" in _п268[1])
+    lb.ФАКТ_НОВИНА = 0
+    _р268б, _ = _ff_пусни268(_j268.dumps(_ТАЗИ268).encode(), _j268.dumps(_СЛЕДВ268).encode())
+    ck("П268 1 · ФАКТ_НОВИНА 0 → без consensus/previous (както Nasdaq)",
+       _р268б and not any(("consensus" in _е or "previous" in _е) for _е in _р268б))
+    lb.ФАКТ_НОВИНА = 1
+    _р268в, _ = _ff_пусни268(_j268.dumps(_ТАЗИ268).encode(),
+                             _ue268.HTTPError("u", 404, "Not Found", {}, None))
+    ck("П268 2 · следващата седмица 404 → тази седмица стига (1 събитие)",
+       [(_е["name"]) for _е in (_р268в or [])] == ["Unemployment Claims"])
+    _р268г, _ = _ff_пусни268(b"<!DOCTYPE html><html><head><title>Just a moment...</title></head></html>",
+                             _j268.dumps(_СЛЕДВ268).encode())
+    ck("П268 2 · HTML-блок вместо JSON → None (резерва), не гърми", _р268г is None)
+    _р268д, _ = _ff_пусни268(OSError("мрежата умря"), _j268.dumps(_СЛЕДВ268).encode())
+    ck("П268 2 · мрежата умря → None", _р268д is None)
+    _р268е, _ = _ff_пусни268(_j268.dumps({"error": "x"}).encode(), b"[]")
+    ck("П268 2 · JSON, но не списък → None", _р268е is None)
+
+    # 3 · изборът на източника и резервата
+    _вик268 = []
+    _нзд268 = [{"name": "Initial Jobless Claims", "dt": "2026-12-31T13:30:00Z", "impact": "high", "по": "nasdaq"}]
+    _ff268 = [{"name": "Unemployment Claims", "dt": "2026-12-31T13:30:00Z", "impact": "high", "по": "forexfactory"}]
+
+    def _нз268(now, дни=None):
+        _вик268.append("nasdaq")
+        return [dict(_е) for _е in _нзд268]
+    lb._nasdaq_fetch = _нз268
+    lb.НОВИНИ_ИЗТОЧНИК = "ff"
+    for _име268, _ффф, _оч_изт in (("FF дава", lambda now, дни=None: [dict(_е) for _е in _ff268], "forexfactory"),
+                                     ("FF None", lambda now, дни=None: None, "nasdaq"),
+                                     ("FF празно", lambda now, дни=None: [], "nasdaq"),
+                                     ("FF гърми", lambda now, дни=None: 1 / 0, "nasdaq")):
+        _вик268.clear(); _бел268 = []
+        lb._ff_fetch = _ффф
+        _с268, _и268 = lb._календар_събития("2026-12-30T12:00", _бел268)
+        if _оч_изт == "forexfactory":
+            ck("П268 3 · %s → FF, Nasdaq НЕ се пита, без бележка" % _име268,
+               _и268 == "forexfactory" and _с268 == _ff268 and _вик268 == [] and _бел268 == [])
+        else:
+            ck("П268 3 · %s → резерва Nasdaq + бележка в дневника" % _име268,
+               _и268 == "nasdaq" and _с268 == _нзд268 and _вик268 == ["nasdaq"]
+               and any("Forex Factory" in _б for _б in _бел268))
+    _вик268.clear(); _бел268 = []
+    lb.НОВИНИ_ИЗТОЧНИК = "nasdaq"
+    lb._ff_fetch = lambda now, дни=None: _вик268.append("ff") or [dict(_е) for _е in _ff268]
+    _с268, _и268 = lb._календар_събития("2026-12-30T12:00", _бел268)
+    ck("П268 3 · път назад NEWS_SOURCE=nasdaq → само Nasdaq, FF не се пита",
+       _и268 == "nasdaq" and _вик268 == ["nasdaq"] and _бел268 == [])
+    _гл268 = _ИЗХОД[_ИЗХОД.index("def main("):]
+    ck("П268 3 · main(): календарът през `_календар_събития`, източникът се записва в cyberquant.json",
+       "_нзд, _източник_кал = _календар_събития(now_utc, notes)" in _гл268
+       and '_cqf["източник"] = "Forex Factory" if _източник_кал == "forexfactory" else _източник_кал' in _гл268
+       and 'if НОВИНИ_ИЗТОЧНИК != "cq"' in _гл268)
+    ck("П268 3 · FF се тегли само в дневния прозорец (cq_date, опит на 60 мин) → най-много 2 заявки на час",
+       _гл268.index('if meta.get("cq_date") != date:') < _гл268.index("_календар_събития(now_utc, notes)")
+       and "if _cm >= 60:" in _гл268 and len(lb.FF_АДРЕСИ) == 2)
+
+    # 4 · имената на FF се разпознават като тези на Nasdaq (иначе спирачките оглушават)
+    _пари268 = (("Unemployment Claims", "Initial Jobless Claims"),
+                ("Federal Funds Rate", "Fed Interest Rate Decision"),
+                ("FOMC Statement", "Fed Interest Rate Decision"),
+                ("Prelim UoM Consumer Sentiment", "Michigan Consumer Sentiment"),
+                ("Revised UoM Inflation Expectations", "Michigan 1-Year Inflation Expectations"),
+                ("CPI m/m", "CPI"), ("Core PCE Price Index m/m", "Core PCE Prices"),
+                ("Retail Sales m/m", "Retail Sales"), ("Advance GDP q/q", "GDP Growth Rate"),
+                ("JOLTS Job Openings", "JOLTS Job Openings"),
+                ("Empire State Manufacturing Index", "NY Empire State Manufacturing Index"),
+                (lb._FF_ИМЕНА["NON-FARM EMPLOYMENT CHANGE"], "Nonfarm Payrolls"),
+                (lb._FF_ИМЕНА["PHILLY FED MANUFACTURING INDEX"], "Philadelphia Fed Manufacturing Index"))
+    ck("П268 4 · `_макро_ли`: FF-името = Nasdaq-името (важно, критично) за %d двойки" % len(_пари268),
+       all(lb._макро_ли(_ф) == lb._макро_ли(_н) and lb._макро_ли(_ф)[0] for _ф, _н in _пари268))
+    ck("П268 4 · «Federal Funds Rate» е КРИТИЧНО · «Unemployment Claims» важно, не критично",
+       lb._макро_ли("Federal Funds Rate") == (True, True)
+       and lb._макро_ли("Unemployment Claims") == (True, False))
+    ck("П268 4 · «Philly Fed …» сурово пада в прескока — затова се преименува (а CAPEX на Nasdaq остава вън)",
+       lb._макро_ли("Philly Fed Manufacturing Index") == (False, False)
+       and lb._макро_ли("Philly Fed CAPEX Index") == (False, False))
+    lb.КАЛЕНДАР_PMI = 1
+    _pmi268 = all(lb._макро_ли(_ф) == lb._макро_ли("S&P Global Manufacturing PMI") == (True, False)
+                  for _ф in ("Flash Manufacturing PMI", "Flash Services PMI", "Final Manufacturing PMI",
+                             "Final Services PMI"))
+    lb.КАЛЕНДАР_PMI = 0
+    ck("П268 4 · PMI на S&P Global при FF (флаш/окончателен) = Nasdaq при КАЛЕНДАР_PMI 1; при 0 — и двете вън",
+       _pmi268 and lb._макро_ли("Flash Manufacturing PMI") == lb._макро_ли("S&P Global Manufacturing PMI")
+       == (False, False))
+    ck("П268 4 · календарният пазач: claims 08:30 · Federal Funds / FOMC Statement / Projections → fomc · "
+       "Press Conference → пресконференция · UoM 10:00 · Minutes → не се сверява",
+       lb._календар_вид("Unemployment Claims") == lb._календар_вид("Initial Jobless Claims") == "08:30"
+       and lb._календар_вид("Federal Funds Rate") == "fomc" and lb._календар_вид("FOMC Statement") == "fomc"
+       and lb._календар_вид("FOMC Economic Projections") == "fomc"
+       and lb._календар_вид("FOMC Press Conference") == "пресконференция"
+       and lb._календар_вид("Prelim UoM Consumer Sentiment") == "10:00"
+       and lb._календар_вид("FOMC Meeting Minutes") is None
+       and lb._календар_вид("Nonfarm Payrolls") == "08:30")
+    ck("П268 4 · котвата на часа: claims 08:30 · Federal Funds 14:00 (както Nasdaq-имената)",
+       lb._канон_час_ny("Unemployment Claims") == lb._канон_час_ny("Initial Jobless Claims") == (8, 30)
+       and lb._канон_час_ny("Federal Funds Rate") == lb._канон_час_ny("Fed Interest Rate Decision") == (14, 0))
+    ck("П268 4 · прозорецът: «Federal Funds Rate» = дългият на FOMC",
+       lb._новина_прозорец("Federal Funds Rate") == lb._новина_прозорец("Fed Interest Rate Decision"))
+    ck("П268 4 · сутрешната карта: «Federal Funds Rate» е голяма и се казва FOMC; NFP/CPI на FF — също",
+       lb._ден_голяма("Federal Funds Rate") and lb._ден_име("Federal Funds Rate") == "FOMC"
+       and lb._ден_голяма("Nonfarm Payrolls") and lb._ден_голяма("CPI m/m")
+       and not lb._ден_голяма("Unemployment Claims") and not lb._ден_голяма("Initial Jobless Claims"))
+    _бг268 = {"Unemployment Claims": "молби за помощ при безработица",
+              "Federal Funds Rate": "решението на Фед за лихвите (FOMC)",
+              "FOMC Statement": "решението на Фед за лихвите (FOMC)",
+              "FOMC Economic Projections": "прогнозите на Фед за лихвите",
+              "Prelim UoM Consumer Sentiment": "настроение на потребителите (Мичиган)",
+              "Philadelphia Fed Manufacturing Index": "производство във Филаделфия",
+              "Nonfarm Payrolls": "заплати в САЩ (NFP)",
+              "CPI m/m": "инфлация в САЩ (CPI)", "Core CPI m/m": "инфлация в САЩ без храни и горива (CPI)",
+              "Core PCE Price Index m/m": "инфлация PCE без храни и горива",
+              "Flash Manufacturing PMI": "бизнес активност в САЩ (PMI)",
+              "ADP Non-Farm Employment Change": "заетост в частния сектор (ADP)"}
+    _нбг268 = lb.НОВИНА_ИМЕ_БГ
+    lb.НОВИНА_ИМЕ_БГ = 1
+    _бгок268 = all(lb._новина_бг(_к) == _в for _к, _в in _бг268.items())
+    lb.НОВИНА_ИМЕ_БГ = _нбг268
+    ck("П268 4 · имената на FF на български (картите и платформата)", _бгок268)
+
+    # 5 · ФАКТ_НОВИНА: събитие от FF получава факта от Nasdaq по часа — тройката от един ред
+    lb.ФАКТ_НОВИНА = 1
+    lb._nasdaq_fetch = lambda now, дни=None: [{"name": "Initial Jobless Claims", "dt": "2026-12-31T13:30:00Z",
+                                               "impact": "high", "по": "nasdaq", "actual": "221K",
+                                               "consensus": "220K", "previous": "214K"}]
+    _cq268 = {"events": [{"name": "Unemployment Claims", "dt": "2026-12-31T13:30:00Z", "impact": "high",
+                          "по": "forexfactory", "consensus": "218K", "previous": "214K"}]}
+    _б268 = []
+    _ок268 = lb._факт_новини(_cq268, "2026-12-31T13:40", {}, _б268)
+    ck("П268 5 · FF-събитие + Nasdaq отговаря → actual/consensus/previous от реда на Nasdaq",
+       _ок268 is True and _cq268["events"][0].get("actual") == "221K"
+       and _cq268["events"][0].get("consensus") == "220K" and _cq268["events"][0]["по"] == "forexfactory")
+    lb._nasdaq_fetch = lambda now, дни=None: [{"name": "Initial Jobless Claims", "dt": "2026-12-31T13:30:00Z",
+                                               "impact": "high", "по": "nasdaq", "actual": "4.6%"}]
+    _cq268б = {"events": [{"name": "Unemployment Claims", "dt": "2026-12-31T13:30:00Z", "impact": "high",
+                           "по": "forexfactory", "consensus": "218K", "previous": "214K"}]}
+    lb._факт_новини(_cq268б, "2026-12-31T13:40", {}, [])
+    ck("П268 5 · редът на Nasdaq без очакване → прогнозата на FF НЕ остава до чужд факт (без смесени м/м и г/г)",
+       _cq268б["events"][0].get("actual") == "4.6%" and "consensus" not in _cq268б["events"][0])
+    lb._nasdaq_fetch = lambda now, дни=None: []
+    _cq268в = {"events": [dict(_cq268б["events"][0], actual=None)]}
+    _cq268в["events"][0].pop("actual")
+    ck("П268 5 · Nasdaq мълчи → FF-събитието остава непокътнато, не гърми",
+       lb._факт_новини(_cq268в, "2026-12-31T13:40", {}, []) is False and "actual" not in _cq268в["events"][0])
+
+    # 6 · проверката 31.12: лятно време, ADP, UoM, чужд факт в същия час
+    lb.ФАКТ_НОВИНА = 1
+    _лято268 = [
+        {"title": "Non-Farm Employment Change", "country": "USD", "date": "2027-06-04T08:30:00-04:00",
+         "impact": "High", "forecast": "", "previous": ""},
+        {"title": "ADP Non-Farm Employment Change", "country": "USD", "date": "2027-06-02T08:15:00-04:00",
+         "impact": "High", "forecast": "", "previous": "110K"},
+        {"title": "Prelim UoM Consumer Sentiment", "country": "USD", "date": "2027-06-11T10:00:00-04:00",
+         "impact": "High", "forecast": "52.0", "previous": "51.1"}]
+    _р268л, _ = _ff_пусни268(_j268.dumps(_лято268).encode(), b"[]", сега="2027-06-01T12:00")
+    ck("П268 6 · лятно време (-04:00): NFP 08:30 Ню Йорк = 12:30Z · ADP 08:15 = 12:15Z · празна прогноза → без consensus",
+       [(_е["name"], _е["dt"]) for _е in (_р268л or [])] == [
+           ("ADP Employment Change", "2027-06-02T12:15:00Z"), ("Nonfarm Payrolls", "2027-06-04T12:30:00Z"),
+           ("Prelim Michigan Consumer Sentiment", "2027-06-11T14:00:00Z")]
+       and "consensus" not in _р268л[1] and _р268л[0].get("previous") == "110K")
+    ck("П268 6 · ADP от FF = ADP от Nasdaq: важно, НЕ критично, без котва 08:30, сутрешната карта не го казва NFP",
+       _р268л[0]["impact"] == "high" and lb._макро_ли(_р268л[0]["name"]) == lb._макро_ли("ADP Employment Change")
+       == (True, False) and lb._канон_час_ny(_р268л[0]["name"]) is None and not lb._ден_голяма(_р268л[0]["name"])
+       and lb._cq_evt_dt(_р268л[0]) == lb.pd.Timestamp("2027-06-02 12:15"))
+    ck("П268 6 · UoM → Michigan: важно · пазачът 10:00 · платформата го превежда (Мичиган)",
+       lb._макро_ли(_р268л[2]["name"]) == (True, False) and lb._календар_вид(_р268л[2]["name"]) == "10:00"
+       and "michigan" in _р268л[2]["name"].lower())
+    ck("П268 6 · `_ff_същата`: claims = jobless claims · CPI m/m = CPI · GDP ≠ claims · непознато = само еднакво име",
+       lb._ff_същата("Unemployment Claims", "Initial Jobless Claims") and lb._ff_същата("CPI m/m", "CPI")
+       and not lb._ff_същата("Advance GDP q/q", "Initial Jobless Claims")
+       and lb._ff_същата("Foo Index", "foo  index") and not lb._ff_същата("Foo Index", "Bar Index"))
+    lb._nasdaq_fetch = lambda now, дни=None: [{"name": "Initial Jobless Claims", "dt": "2026-12-31T13:30:00Z",
+                                               "impact": "high", "по": "nasdaq", "actual": "221K"}]
+    _cq268г = {"events": [{"name": "Advance GDP q/q", "dt": "2026-12-31T13:30:00Z", "impact": "high",
+                           "по": "forexfactory", "consensus": "1.9%"}]}
+    ck("П268 6 · в същия час Nasdaq пази ДРУГА публикация → фактът ѝ НЕ се лепи на FF-събитието",
+       lb._факт_новини(_cq268г, "2026-12-31T13:40", {}, []) is False
+       and "actual" not in _cq268г["events"][0] and _cq268г["events"][0].get("consensus") == "1.9%")
+finally:
+    (lb.ФАКТ_НОВИНА, lb.НОВИНИ_ИЗТОЧНИК, lb._ff_fetch, lb._nasdaq_fetch, lb.КАЛЕНДАР_PMI) = _ст268
+ck("П268 изворът: подразбирането е \"ff\" · пътят назад е NEWS_SOURCE=nasdaq · FF е първият адрес (тази седмица)",
+   '_env("НОВИНИ_ИЗТОЧНИК", "ff")' in _ИЗХОД and "vars.NEWS_SOURCE = nasdaq" in _ИЗХОД
+   and lb.FF_АДРЕСИ[0].endswith("ff_calendar_thisweek.json") and lb.НОВИНИ_ИЗТОЧНИК == "nasdaq")
+# ── П268 · КРАЙ ──
 
 if FAILS:
     print("SELFTEST FAIL:", len(FAILS), "от", _RAN[0], "→", FAILS); sys.exit(1)

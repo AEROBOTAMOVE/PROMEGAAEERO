@@ -12704,7 +12704,9 @@ def _cq_zone(score):
 # Това съвпада с котвата `_cq_evt_dt` — двете не си противоречат.
 #
 # ПЪТ НАЗАД: `vars.NEWS_SOURCE = cq` връща само стария източник.
-НОВИНИ_ИЗТОЧНИК = _env("НОВИНИ_ИЗТОЧНИК", "nasdaq")
+# 🔴 31.12 · подразбирането е "ff" (Forex Factory първи, Nasdaq резерва) — виж `_ff_fetch`.
+# ПЪТ НАЗАД: `vars.NEWS_SOURCE = nasdaq` → само Nasdaq, дословно преди 31.12.
+НОВИНИ_ИЗТОЧНИК = _env("НОВИНИ_ИЗТОЧНИК", "ff")
 NASDAQ_ДНИ = int(_env("NASDAQ_ДНИ", "16"))
 # таван за ЦЯЛОТО дърпане в секунди (виж бележката в `_nasdaq_fetch`)
 NASDAQ_БЮДЖЕТ_С = float(_env("NASDAQ_БЮДЖЕТ_С", "45"))
@@ -12748,7 +12750,10 @@ def _time_ns_mono():
     # ВАЖНИ
     "PPI,RETAIL SALES,INITIAL JOBLESS CLAIMS,ISM,GDP,MICHIGAN,JOLTS,"
     "DURABLE GOODS,CONSUMER CONFIDENCE,PHILADELPHIA FED MANUFACTURING,"
-    "EMPIRE STATE,ADP EMPLOYMENT,TRADE BALANCE,INDUSTRIAL PRODUCTION"
+    "EMPIRE STATE,ADP EMPLOYMENT,TRADE BALANCE,INDUSTRIAL PRODUCTION,"
+    # 31.12 · синоними на Forex Factory: «Unemployment Claims» = Initial Jobless Claims,
+    # «Federal Funds Rate» = Fed Interest Rate Decision, «UoM …» = Michigan
+    "UNEMPLOYMENT CLAIMS,FEDERAL FUNDS RATE,UOM CONSUMER SENTIMENT,UOM INFLATION EXPECTATIONS"
 ).split(",") if x.strip())
 
 МАКРО_ИМЕНА_ПРЕСКОК = tuple(x.strip().upper() for x in _env(
@@ -12765,7 +12770,9 @@ def _time_ns_mono():
     "CPI,PCE,NONFARM,NON-FARM,PAYROLL,UNEMPLOYMENT RATE,"
     # 05.09 · и БЪЛГАРСКИТЕ на стария източник — П153 хвана, че «NFP —
     # Доклад за заетостта» минаваше като ВАЖНО, но не като КРИТИЧНО.
-    "NFP,ЗАЕТОСТ,БЕЗРАБОТ,ИНФЛАЦ,ЛИХВ,ФРС"
+    "NFP,ЗАЕТОСТ,БЕЗРАБОТ,ИНФЛАЦ,ЛИХВ,ФРС,"
+    # 31.12 · Forex Factory нарича решението на Фед «Federal Funds Rate»
+    "FEDERAL FUNDS RATE"
 ).split(",") if x.strip())
 
 
@@ -12795,7 +12802,9 @@ def _има_име(парче, текст):
 # МАКРО_ИМЕНА_EN не ги хваща. ISM, JOLTS, Мичиган и CB Consumer Confidence вече ги има (проверено на Nasdaq 23.10).
 # Отделен списък (не в МАКРО_ИМЕНА_EN), за да не зависи от vars.MACRO_NAMES_EN. НАЗАД: CALENDAR_PMI=0.
 КАЛЕНДАР_PMI = int(_env("КАЛЕНДАР_PMI", "0"))
-МАКРО_ИМЕНА_PMI = ("S&P GLOBAL MANUFACTURING PMI", "S&P GLOBAL SERVICES PMI", "S&P GLOBAL COMPOSITE PMI")
+МАКРО_ИМЕНА_PMI = ("S&P GLOBAL MANUFACTURING PMI", "S&P GLOBAL SERVICES PMI", "S&P GLOBAL COMPOSITE PMI",
+                   # 31.12 · същите PMI на S&P Global при Forex Factory (флаш и окончателен)
+                   "FLASH MANUFACTURING PMI", "FLASH SERVICES PMI", "FINAL MANUFACTURING PMI", "FINAL SERVICES PMI")
 
 
 def _макро_ли(име):
@@ -12863,7 +12872,8 @@ def _факт_новини(cq, now_utc, meta, notes):
         _с = _с.tz_convert(None) if _с.tzinfo is not None else _с
         _чакат = []
         for _е in (cq.get("events") or []):
-            if not isinstance(_е, dict) or _е.get("actual") or str(_е.get("по", "")) != "nasdaq":
+            # 31.12 · и от Forex Factory (FF няма actual) — фактът идва от Nasdaq, ако отговаря
+            if not isinstance(_е, dict) or _е.get("actual") or str(_е.get("по", "")) not in ("nasdaq", "forexfactory"):
                 continue
             _т = pd.Timestamp(str(_е.get("dt", "")).replace("Z", ""))
             _мин = (_с - _т).total_seconds() / 60.0
@@ -12888,6 +12898,12 @@ def _факт_новини(cq, now_utc, meta, notes):
                 continue
             _н = _по_час.get(str(_е.get("dt")))
             if _н and _н.get("actual"):
+                if str(_е.get("по", "")) == "forexfactory":
+                    if not _ff_същата(_е.get("name"), _н.get("name")):
+                        continue    # 31.12 · в същия час Nasdaq е запазил ДРУГА публикация — фактът не е неин
+                    # 31.12 · тройката от един ред: прогнозата на FF може да е м/м, а редът на Nasdaq — г/г
+                    for _к in _ФАКТ_ПОЛЕТА:
+                        _е.pop(_к, None)
                 for _к in _ФАКТ_ПОЛЕТА:
                     if _н.get(_к):
                         _е[_к] = _н[_к]
@@ -12901,6 +12917,23 @@ def _факт_новини(cq, now_utc, meta, notes):
             notes.append("фактът на новината се спъна (%s)" % type(_ф).__name__)
         except Exception:
             pass
+        return False
+
+
+def _ff_същата(ff_име, нзд_име):
+    """31.12 · FF-събитието и редът на Nasdaq в същия час ли са ЕДНА публикация? По първия смисъл от `_НОВИНА_БГ`
+    («Unemployment Claims» = «Initial Jobless Claims», «CPI m/m» = «CPI»); без смисъл — еднакво име. Никога не гърми."""
+    try:
+        def _см(и):
+            for _н, (_р, _б) in enumerate(_НОВИНА_БГ):
+                if _р.search(str(и or "")):
+                    return _н
+            return None
+        _а, _б = _см(ff_име), _см(нзд_име)
+        if _а is None and _б is None:
+            return " ".join(str(ff_име or "").upper().split()) == " ".join(str(нзд_име or "").upper().split())
+        return _а == _б
+    except Exception:
         return False
 
 
@@ -13019,6 +13052,132 @@ def _nasdaq_fetch(now_utc, дни=None):
             _по_час[_к] = _е
     events = sorted(_по_час.values(), key=lambda e: e["dt"])
     return events
+
+
+# 🔴🔴🔴 31.12 · ИЗТОЧНИКЪТ НА НОВИНИТЕ = FOREX FACTORY (решение на собственика 31.12: FF е първият и най-точният).
+# Мерено 31.12 ~16:00: api.nasdaq.com не отговаря (curl 000, 19 s); live/cyberquant.json — 11 събития, последното
+# 28.12 (три дни без нови). Forex Factory: nfs.faireconomy.media/ff_calendar_thisweek.json → HTTP 200, 38 събития.
+# Полета: title · country («USD») · date (Ню Йорк с отместване, «2026-12-28T08:30:00-05:00») · impact
+# (High/Medium/Low/Holiday) · forecast · previous. БЕЗ actual. Investing.com и FXStreet нямат отворен поток.
+# Изходът е СЪЩАТА схема като на `_nasdaq_fetch`: само USD (Nasdaq — само United States), същият филтър
+# `_макро_ли` (critical/high), едно събитие на час, dt в UTC със Z, "по": "forexfactory"; "ff_impact" = оценката на
+# FF с малки букви (само за показване). Holiday и 00:00 Ню Йорк (цял ден / неуточнен час) се пропускат — нямат
+# момент, точно като «All Day» на Nasdaq. ФАКТ_НОВИНА → forecast = consensus, previous = previous.
+# Честота: тегли се само в дневния прозорец на календара (cq_date; при провал — опит на 60 мин), значи най-много
+# 2 заявки на 60 мин; кешът е live/cyberquant.json. FF връща HTML (блок) при често теглене → None → резерва Nasdaq.
+# ПЪТ НАЗАД: vars.NEWS_SOURCE = nasdaq (само Nasdaq) · = cq (само стария).
+FF_АДРЕСИ = ("https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+             "https://nfs.faireconomy.media/ff_calendar_nextweek.json")
+# FF → име, което списъците горе познават. Само където FF-името би сменило смисъла:
+#   «Philly Fed …» — «PHILLY FED» е в МАКРО_ИМЕНА_ПРЕСКОК (подкомпонентите на Nasdaq), FF дава само главния индекс;
+#   «Non-Farm Employment Change» — в един час с «Unemployment Rate» сливането пази по-късото име, а картата
+#   трябва да каже NFP (Nasdaq: «Nonfarm Payrolls»).
+#   «ADP Non-Farm Employment Change» — парчето «NON-FARM» го правеше КРИТИЧНО, котвеше го в 08:30 (ADP е 08:15) и
+#   сутрешната карта го казваше «NFP»; при Nasdaq «ADP Employment Change» е важно, без котва (проверката 31.12).
+#   «UoM …» → «Michigan …» (виж `_ff_fetch`) — платформата (intel.js · prevedi) превежда само «michigan».
+_FF_ИМЕНА = {"PHILLY FED MANUFACTURING INDEX": "Philadelphia Fed Manufacturing Index",
+             "NON-FARM EMPLOYMENT CHANGE": "Nonfarm Payrolls",
+             "ADP NON-FARM EMPLOYMENT CHANGE": "ADP Employment Change"}
+
+
+def _ff_fetch(now_utc, дни=None):
+    """Календарът на Forex Factory → списък събития като на `_nasdaq_fetch`.
+
+    None = FF не даде JSON за седмицата (мрежа, HTML-блок, друг формат) → викащият пада на Nasdaq.
+    Следващата седмица е по желание (404 в началото на седмицата не е грешка). Никога не гърми.
+    """
+    from datetime import timedelta as _тд
+    import re as _re_ff
+    дни = NASDAQ_ДНИ if дни is None else int(дни)
+    try:
+        _нача = datetime.fromisoformat(str(now_utc)).date()
+    except Exception:
+        _нача = datetime.now(timezone.utc).date()
+    _UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+           "(KHTML, like Gecko) Chrome/120.0 Safari/537.36")
+    _редове = []
+    for _н, _u in enumerate(FF_АДРЕСИ):
+        try:
+            _r = urllib.request.Request(_u, headers={"User-Agent": _UA, "Accept": "application/json"})
+            with urllib.request.urlopen(_r, timeout=10) as _f:
+                _j = json.loads(_f.read().decode("utf-8", "replace"))
+            if not isinstance(_j, list):
+                raise ValueError("FF: не е списък")
+            _редове.extend(_j)
+        except Exception:
+            if _н == 0:
+                return None              # седмицата я няма (или е HTML-блок) → резерва
+            continue
+    try:
+        _ню_з = _tz("America/New_York")
+    except Exception:
+        return None
+    events = []
+    for _ред in _редове:
+        try:
+            if not isinstance(_ред, dict) or str(_ред.get("country", "")).strip().upper() != "USD":
+                continue
+            _имп = str(_ред.get("impact", "")).strip().lower()
+            if _имп == "holiday":
+                continue
+            _сур = " ".join(str(_ред.get("title", "")).split())
+            _име = _FF_ИМЕНА.get(_сур.upper(), _сур)
+            _име = _re_ff.sub(r"\bUoM\b", "Michigan", _име)     # «Prelim UoM Consumer Sentiment» → Michigan
+            _важно, _крит = _макро_ли(_име)
+            if not _важно:
+                continue
+            _т = datetime.fromisoformat(str(_ред.get("date", "")).strip())
+            if _т.tzinfo is None:
+                continue
+            _ню = _т.astimezone(_ню_з)
+            if _ню.hour == 0 and _ню.minute == 0:     # цял ден / неуточнен час — няма момент
+                continue
+            if not (_нача <= _ню.date() < _нача + _тд(days=дни)):
+                continue
+            _utc = _т.astimezone(timezone.utc).replace(tzinfo=None)
+            _сб = {"name": _име[:60],
+                   "dt": _utc.isoformat(timespec="seconds") + "Z",
+                   "impact": "critical" if _крит else "high",
+                   "по": "forexfactory",
+                   "ff_impact": _имп[:8]}
+            if ФАКТ_НОВИНА:
+                _сб.update(_нзд_числа({"consensus": _ред.get("forecast"),
+                                       "previous": _ред.get("previous")}))
+            events.append(_сб)
+        except Exception:
+            continue
+    # едно събитие на час — същото правило като в `_nasdaq_fetch` (критичното, после по-късото име)
+    _по_час = {}
+    for _е in events:
+        _к = _е["dt"]
+        _стар = _по_час.get(_к)
+        if (_стар is None
+                or (_е["impact"] == "critical" and _стар["impact"] != "critical")
+                or (_е["impact"] == _стар["impact"]
+                    and len(_е["name"]) < len(_стар["name"]))):
+            _по_час[_к] = _е
+    return sorted(_по_час.values(), key=lambda e: e["dt"])
+
+
+def _календар_събития(now_utc, notes):
+    """31.12 · (събития, източник) по НОВИНИ_ИЗТОЧНИК: "ff" → Forex Factory, празно/None → резерва Nasdaq;
+    друго → само Nasdaq (дословно преди 31.12). Никога не гърми."""
+    if НОВИНИ_ИЗТОЧНИК == "ff":
+        try:
+            _ff = _ff_fetch(now_utc)
+        except Exception as _еff:
+            _ff = None
+            notes.append("Forex Factory календарът се спъна (%s)" % type(_еff).__name__)
+        if _ff:
+            return _ff, "forexfactory"
+        notes.append("Forex Factory не даде календар (%s) — резерва Nasdaq"
+                     % ("празен" if _ff == [] else "няма JSON"))
+    try:
+        _нзд = _nasdaq_fetch(now_utc)
+    except Exception as _енз:
+        _нзд = []
+        notes.append("Nasdaq календарът се спъна (%s)" % type(_енз).__name__)
+    return _нзд, "nasdaq"
 
 
 def _cq_fetch(now_utc):
@@ -13148,6 +13307,8 @@ def _fng_live(timeout=8):
     ("PCE", (8, 30)), ("RETAIL", (8, 30)), ("ПРОДАЖБИ", (8, 30)),
     ("GDP", (8, 30)), ("БВП", (8, 30)), ("JOBLESS", (8, 30)),
     ("ISM", (10, 0)), ("JOLTS", (10, 0)),
+    # 31.12 · имената на Forex Factory
+    ("UNEMPLOYMENT CLAIMS", (8, 30)), ("FEDERAL FUNDS", (14, 0)),
 )
 
 
@@ -13219,7 +13380,7 @@ def _cq_macro_block(cq, now_utc):
 import re as _re_новина
 _НОВИНА_ДЪЛГА = _re_новина.compile(
     r"FOMC|Powell|Пауъл|Fed Chair|Press Conference|пресконференци|"
-    r"Interest Rate Decision|Решение за лихвите", _re_новина.I)
+    r"Interest Rate Decision|Решение за лихвите|Federal Funds", _re_новина.I)   # 31.12 · + FF «Federal Funds Rate»
 
 
 def _новина_прозорец(име):
@@ -13287,8 +13448,8 @@ _НОВИНА_БГ = tuple((_re_новина.compile(_р, _re_новина.I), _
     (r"press conference", "пресконференцията на Фед (Пауъл)"),
     (r"powell|fed chair", "председателят на Фед (Пауъл) говори"),
     (r"(fomc|\bfed\b).*minutes|minutes.*(fomc|\bfed\b)", "протоколът от заседанието на Фед (FOMC)"),
-    (r"interest rate projection", "прогнозите на Фед за лихвите"),
-    (r"fomc|interest rate decision|fed funds|rate decision", "решението на Фед за лихвите (FOMC)"),
+    (r"interest rate projection|economic projections", "прогнозите на Фед за лихвите"),   # 31.12 · + FF
+    (r"fomc|interest rate decision|fed(?:eral)? funds|rate decision", "решението на Фед за лихвите (FOMC)"),
     (r"\badp\b", "заетост в частния сектор (ADP)"),
     (r"non-?farm payrolls|\bnfp\b", "заплати в САЩ (NFP)"),
     (r"core cpi", "инфлация в САЩ без храни и горива (CPI)"),
@@ -13302,7 +13463,7 @@ _НОВИНА_БГ = tuple((_re_новина.compile(_р, _re_новина.I), _
     (r"philadelphia|philly", "производство във Филаделфия"),
     (r"industrial production", "промишлено производство в САЩ"),
     (r"durable goods", "поръчки за дълготрайни стоки в САЩ"),
-    (r"michigan", "настроение на потребителите (Мичиган)"),
+    (r"michigan|\buom\b", "настроение на потребителите (Мичиган)"),     # 31.12 · FF: «UoM Consumer Sentiment»
     (r"consumer confidence", "доверие на потребителите в САЩ"),
     (r"jolts", "свободни работни места в САЩ (JOLTS)"),
     (r"dallas fed pce", "инфлация PCE по сметката на Фед в Далас"),
@@ -13378,6 +13539,7 @@ _КАЛ_830 = ("NONFARM", "NFP", "PAYROLL*", "EMPLOYMENT SITUATION", "UNEMPLOYME
             "AVERAGE HOURLY EARNINGS", "CPI", "CONSUMER PRICE", "PPI", "PRODUCER PRICE",
             "RETAIL SALES", "GDP", "GROSS DOMESTIC", "PCE", "PERSONAL CONSUMPTION",
             "PERSONAL INCOME", "PERSONAL SPENDING", "JOBLESS", "DURABLE GOODS",
+            "UNEMPLOYMENT CLAIMS",                                    # 31.12 · FF = Initial Jobless Claims
             "ЗАЕТОСТ*", "БЕЗРАБОТ*", "ИНФЛАЦ*", "БВП", "ПРОДАЖБИ НА ДРЕБНО")
 
 
@@ -14562,7 +14724,7 @@ import re as _re_ден
 _ДЕН_ГОЛЯМА = _re_ден.compile(
     r"CPI|Consumer Price|NFP|Non-?farm|Payroll|Unemployment Rate|FOMC|Powell|"
     r"Пауъл|Fed Chair|Press Conference|пресконференци|Interest Rate Decision|"
-    r"Interest Rate Projection|Решение за лихв|ФРС|ИНФЛАЦ|ЗАЕТОСТ", _re_ден.I)
+    r"Interest Rate Projection|Решение за лихв|ФРС|ИНФЛАЦ|ЗАЕТОСТ|Federal Funds", _re_ден.I)   # 31.12 · + FF
 
 
 def _ден_голяма(име):
@@ -14606,7 +14768,7 @@ def _ден_име(име):
         return _реч_име(_и)     # v18.87 · РЕЧ_НЕ_FOMC · не «FOMC»
     for _рег, _кр in ((r"Powell|Пауъл|Fed Chair", "Пауъл"),
                       (r"Press Conference|пресконференци", "пресконференцията на ФРС"),
-                      (r"FOMC|Interest Rate|Решение за лихв|ФРС", "FOMC"),
+                      (r"FOMC|Interest Rate|Решение за лихв|ФРС|Federal Funds", "FOMC"),
                       (r"CPI|Consumer Price|ИНФЛАЦ", "CPI"),
                       (r"NFP|Non-?farm|Payroll|Unemployment Rate|ЗАЕТОСТ", "NFP")):
         if _re_ден.search(_рег, _и, _re_ден.I):
@@ -21796,11 +21958,8 @@ def main():
             # новото не изхвърля стария — само запълва дупката, която той
             # оставя от седмици.
             if НОВИНИ_ИЗТОЧНИК != "cq":
-                try:
-                    _нзд = _nasdaq_fetch(now_utc)
-                except Exception as _енз:
-                    _нзд = []
-                    notes.append("Nasdaq календарът се спъна (%s)" % type(_енз).__name__)
+                # 31.12 · Forex Factory първи, Nasdaq резерва (`_календар_събития`); "nasdaq" → само Nasdaq
+                _нзд, _източник_кал = _календар_събития(now_utc, notes)
                 # 🔴🔴🔴 05.09 · КАНАРЧЕ. Смени ли Nasdaq формата си или блокира
                 # подписа, `_nasdaq_fetch` връща ПРАЗЕН списък — и ботът тихо
                 # пада на стария кеш, точно както правеше 200 дни със мъртвия
@@ -21828,9 +21987,11 @@ def main():
                     _cqf["events"] = _нзд
                     _cqf.setdefault("zone", (cq or {}).get("zone"))
                     _cqf.setdefault("score", (cq or {}).get("score"))
-                    _cqf["източник"] = "nasdaq"
-                    notes.append("📅 календарът е от Nasdaq: %d събития "
-                                 "(старият даде %d)" % (len(_нзд), _стари))
+                    # 31.12 · платформата показва източника с главна буква (intel.js · kalendar → «календарът (…)»)
+                    _cqf["източник"] = "Forex Factory" if _източник_кал == "forexfactory" else _източник_кал
+                    notes.append("📅 календарът е от %s: %d събития "
+                                 "(старият даде %d)" % ("Forex Factory" if _източник_кал == "forexfactory"
+                                                        else "Nasdaq", len(_нзд), _стари))
             if _cqf:
                 cq = _cqf
                 # Двоен колан: дори да мине празен календар, не бива да изяде добър.
