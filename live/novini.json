@@ -1,39 +1,69 @@
 {
- "kogato": "2026-12-31T04:51:50Z",
- "sekundi": 0.55,
+ "kogato": "2026-12-31T05:01:50Z",
+ "sekundi": 0.42,
  "broi": 200,
- "novi_tozi_pyt": 4,
+ "novi_tozi_pyt": 2,
  "iztochnici_ok": [
-  "Fed политика",
-  "Fed всички",
   "MarketWatch",
-  "Fed речи",
-  "Investing",
-  "Yahoo долар",
-  "Yahoo злато",
-  "Mining.com",
-  "CNBC",
-  "FT пазари",
   "Google злато",
-  "Google Fed"
+  "Fed речи",
+  "Fed всички",
+  "Fed политика",
+  "Investing",
+  "Mining.com",
+  "Yahoo злато",
+  "Yahoo долар",
+  "CNBC",
+  "FT пазари"
  ],
- "iztochnici_padnali": [],
+ "iztochnici_padnali": [
+  {
+   "ime": "Google Fed",
+   "greshka": "HTTPError: HTTP Error 429: Too Many Requests"
+  }
+ ],
  "belezhki": [
-  "новини · CNBC · 30 бр. за 0.31с",
-  "новини · FT пазари · 25 бр. за 0.37с",
-  "новини · Fed всички · 13 бр. за 0.1с",
-  "новини · Fed политика · 15 бр. за 0.09с",
-  "новини · Fed речи · 15 бр. за 0.13с",
-  "новини · Google Fed · 40 бр. за 0.42с",
-  "новини · Google злато · 40 бр. за 0.46с",
-  "новини · Investing · 10 бр. за 0.12с",
-  "новини · MarketWatch · 10 бр. за 0.1с",
-  "новини · Mining.com · 36 бр. за 0.28с",
-  "новини · Yahoo долар · 17 бр. за 0.22с",
-  "новини · Yahoo злато · 19 бр. за 0.22с",
-  "новини · български ред: 127 от 200 · махнати по език: 0"
+  "новини · CNBC · 30 бр. за 0.34с",
+  "новини · FT пазари · 25 бр. за 0.35с",
+  "новини · Fed всички · 13 бр. за 0.09с",
+  "новини · Fed политика · 15 бр. за 0.1с",
+  "новини · Fed речи · 15 бр. за 0.08с",
+  "новини · Google Fed · ПАДНА: HTTPError: HTTP Error 429: Too Many Requests",
+  "новини · Google злато · 40 бр. за 0.07с",
+  "новини · Investing · 10 бр. за 0.18с",
+  "новини · MarketWatch · 10 бр. за 0.04с",
+  "новини · Mining.com · 36 бр. за 0.2с",
+  "новини · Yahoo долар · 17 бр. за 0.21с",
+  "новини · Yahoo злато · 19 бр. за 0.21с",
+  "новини · български ред: 128 от 200 · махнати по език: 0"
  ],
  "novini": [
+  {
+   "zaglavie": "Gold rebounds from one-month low as USD rally pauses",
+   "vryzka": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVnAwMDVfbXBaR3F2Z1hJeU5lS3FXM1lRdzF0QWRTbUxlUDdfM2l6ZDZqeXNBY0hNa1NIMmpHd0c0OTMyRHo1bTNyLVYwUFVkZ1Q1RUtadExPN2RvcHoyV2d6ODVZZmUtSmpfakhwcXV5WTRHWjFzYTg4N1lpQXYyaThHaVpKOFNPc2NxemhlRTJqeUJIa0ExMVVXZTc4cF9YbjBEb1BFRy1SMXVMcHAzbUpGYXpxSnluLXhvV0VQdW85dw?oc=5",
+   "izvor": "FXStreet",
+   "chas": "2026-12-31T04:44:18Z",
+   "vazhnost": 2,
+   "za": "злато",
+   "emisiya": "Google злато",
+   "chas_ot_iztochnika": true,
+   "duma": "gold",
+   "zashto": "Пряко за златото.",
+   "bg": "Златото се връща нагоре на фона на движението на долара"
+  },
+  {
+   "zaglavie": "Gold Price Outlook Weakens as Fed Minutes Point to More Rate Hikes",
+   "vryzka": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdVZmRTR4MU5sQ2FnU3RDSzJKOGs4WFlXd1pwMlFvVF95U2lzOVlydUFmVnI5ZHN2RnVoOWd6S2JLRWpHcE9IUTBQWFRhR0hvSnliQl9TWE1VYVNYNUxBa1dIY2JvN0g5YU1lQlRMMlVaWEpmTEhmRDlxckdOeDJfeTMzblBicHhwcGhKc2t4ZWNSdzZCWnllRXFHOUtyT2Ro?oc=5",
+   "izvor": "CEOWORLD magazine",
+   "chas": "2026-12-31T04:41:07Z",
+   "vazhnost": 3,
+   "za": "злато",
+   "emisiya": "Google злато",
+   "chas_ot_iztochnika": true,
+   "duma": "fed",
+   "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
+   "bg": "Анализ и прогноза за златото"
+  },
   {
    "zaglavie": "Gold price in India: Rates on December 31",
    "vryzka": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVWZ0cFlxbUpuUkdyZEJudGNlZERrSm1VbmM3clFqYURFRlRvRVJJamJ1aUxUcXU5cW5BWjlHYVlvRVlvbFBoRHJSUW9vakF6R2w3aF9NTjBLbkJ6MC1SUXdSRWNMNUlzYV9fY09HRXMzUmFjUmpiTFh6bE1iQ0MxXzRKdnowejJMNzV0dWlQNGlxM3AyOUFjV1liNmVBenJjM1NoZjN3?oc=5",
@@ -673,12 +703,12 @@
   },
   {
    "zaglavie": "A Mechanic Bought One Gold Coin With His Tax Refund Every April From 2005 to 2015. Now 70, He Has 11 Coins That Cost About $11,700 and Are Worth About $40,000",
-   "vryzka": "https://247wallst.com/personal-finance/2026/12/30/a-mechanic-bought-one-gold-coin-with-his-tax-refund-every-april-from-2005-to-2015-now-70-he-has-11-coins-that-cost-about-11700-and-are-worth-about-40000/?.tsrc=rss",
-   "izvor": "Yahoo Finance",
+   "vryzka": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxQeUx3dGdjZ1lJU3NFNjBaaUQ1ZDBiOXZDaU1WUVhrdDJDcVhfWlJ2cFl4ejVnaHpvMjBZQ0NDal9FQWYxN0c0Y3VWYU9kU3VlUVE1TWM3bG1nLTVDejVtYkxEeTdMejF5YnZqdDItNVd6bk9UZlJqaUlLYVdUS2dGc0dybU03NmNGQ1RHdkhBbE5RcGpwNklyUUpRajBVdFIyWnBMUnhYb012S0JrSksxcWtsWjNfWWEyZ1p3NjhkX1dVQ1RiZ1VpYXZFemF3bGo1V3g4bTB4RG4zOTJEQjlSZE1XOWJVN2p0Umt0RWcwVWhFR0Y4S0h2SVpsRnlEaWJUZzMyR3NYNGJtZUZzMzFwUkozeFkyM0E2dXQ2ODh5YUtuTHJZQUdEek1SOA?oc=5",
+   "izvor": "24/7 Wall St.",
    "chas": "2026-12-30T23:52:00Z",
    "vazhnost": 2,
    "za": "злато",
-   "emisiya": "Yahoo злато",
+   "emisiya": "Google злато",
    "chas_ot_iztochnika": true,
    "duma": "gold",
    "zashto": "Пряко за златото.",
@@ -1224,7 +1254,7 @@
    "chas": "2026-12-30T20:15:16Z",
    "vazhnost": 3,
    "za": "злато",
-   "emisiya": "Yahoo долар",
+   "emisiya": "Yahoo злато",
    "chas_ot_iztochnika": true,
    "duma": "fed",
    "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
@@ -1939,10 +1969,10 @@
    "chas": "2026-12-30T19:00:00Z",
    "vazhnost": 3,
    "za": "лихви",
-   "emisiya": "Fed политика",
+   "emisiya": "Fed всички",
    "chas_ot_iztochnika": true,
    "duma": "fed",
-   "zashto": "Решение или изявление на Фед за паричната политика — най-силният лост върху златото.",
+   "zashto": "Съобщение на Фед — лихвите и парите в САЩ стигат до златото.",
    "bg": "Протоколът от заседанието на Фед за лихвата (FOMC)"
   },
   {
@@ -1991,7 +2021,7 @@
    "chas": "2026-12-30T18:24:46Z",
    "vazhnost": 3,
    "za": "долар",
-   "emisiya": "Yahoo долар",
+   "emisiya": "Yahoo злато",
    "chas_ot_iztochnika": true,
    "duma": "rate",
    "zashto": "Лихвите са прекият съперник на златото: то не носи доход и поевтинява, когато другаде плащат повече.",
@@ -2518,32 +2548,6 @@
    "bg": null
   },
   {
-   "zaglavie": "Oil shocks, AI jitters and a crypto crash — 2026 in charts",
-   "vryzka": "https://www.ft.com/content/55277b24-a341-446d-aaf7-90c57b4c020e?syn-25a6b1a6=1",
-   "izvor": "Financial Times",
-   "chas": "2026-12-30T15:27:47Z",
-   "vazhnost": 3,
-   "za": "злато",
-   "emisiya": "FT пазари",
-   "chas_ot_iztochnika": true,
-   "duma": "war",
-   "zashto": "Война значи страх, а страхът гони парите към златото.",
-   "bg": null
-  },
-  {
-   "zaglavie": "Gold price forecast: Rebound faces resistance at $3,570",
-   "vryzka": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMlJIOUFJWHZHSTB5cE40UUMtUC13T3kyelF5R0U5bm1GcWFBc3dyUnJlcDhaYnNGQm5TaGdTbXpQRnJzQVE2Y0FVZkU0R3VtemZHVThOcjhnLWVNZW1PMzUyOWVsRjZXclhyMThUd01INmljYTI4NnZiRWs2am83MmNMd2RYNVVYdVdBZlpxNy0yOGdqWE9GZWVIeFFrbjBkUFE?oc=5",
-   "izvor": "Traders Union",
-   "chas": "2026-12-30T15:21:51Z",
-   "vazhnost": 2,
-   "za": "злато",
-   "emisiya": "Google злато",
-   "chas_ot_iztochnika": true,
-   "duma": "gold",
-   "zashto": "Пряко за златото.",
-   "bg": "Анализ и прогноза за златото"
-  },
-  {
    "zaglavie": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
    "vryzka": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm",
    "izvor": "Fed",
@@ -2635,6 +2639,6 @@
    "bg": "Съобщение на Фед — централната банка на САЩ"
   }
  ],
- "s_bg_red": 127,
+ "s_bg_red": 128,
  "mahnati_ezik": 0
 }
