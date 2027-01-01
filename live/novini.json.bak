@@ -1,37 +1,44 @@
 {
- "kogato": "2027-01-01T04:26:46Z",
- "sekundi": 0.54,
+ "kogato": "2027-01-01T04:36:56Z",
+ "sekundi": 9.89,
  "broi": 200,
  "novi_tozi_pyt": 0,
  "iztochnici_ok": [
-  "Fed речи",
   "Fed всички",
-  "Fed политика",
-  "Investing",
+  "Fed речи",
   "MarketWatch",
-  "Mining.com",
   "Yahoo злато",
   "Yahoo долар",
+  "Investing",
+  "Fed политика",
+  "Mining.com",
   "CNBC",
-  "FT пазари",
-  "Google злато",
-  "Google Fed"
+  "FT пазари"
  ],
- "iztochnici_padnali": [],
+ "iztochnici_padnali": [
+  {
+   "ime": "Google злато",
+   "greshka": "HTTPError: HTTP Error 503: Service Unavailable"
+  },
+  {
+   "ime": "Google Fed",
+   "greshka": "HTTPError: HTTP Error 503: Service Unavailable"
+  }
+ ],
  "belezhki": [
-  "новини · CNBC · 30 бр. за 0.18с",
-  "новини · FT пазари · 25 бр. за 0.21с",
-  "новини · Fed всички · 13 бр. за 0.08с",
-  "новини · Fed политика · 15 бр. за 0.08с",
-  "новини · Fed речи · 15 бр. за 0.08с",
-  "новини · Google Fed · 40 бр. за 0.41с",
-  "новини · Google злато · 40 бр. за 0.45с",
-  "новини · Investing · 10 бр. за 0.11с",
-  "новини · MarketWatch · 10 бр. за 0.13с",
-  "новини · Mining.com · 36 бр. за 0.14с",
-  "новини · Yahoo долар · 17 бр. за 0.18с",
-  "новини · Yahoo злато · 19 бр. за 0.17с",
-  "новини · български ред: 108 от 200 · махнати по език: 2"
+  "новини · CNBC · 30 бр. за 0.22с",
+  "новини · FT пазари · 25 бр. за 0.28с",
+  "новини · Fed всички · 13 бр. за 0.05с",
+  "новини · Fed политика · 15 бр. за 0.13с",
+  "новини · Fed речи · 15 бр. за 0.04с",
+  "новини · Google Fed · ПАДНА: HTTPError: HTTP Error 503: Service Unavailable",
+  "новини · Google злато · ПАДНА: HTTPError: HTTP Error 503: Service Unavailable",
+  "новини · Investing · 10 бр. за 0.12с",
+  "новини · MarketWatch · 10 бр. за 0.05с",
+  "новини · Mining.com · 36 бр. за 0.21с",
+  "новини · Yahoo долар · 17 бр. за 0.1с",
+  "новини · Yahoo злато · 19 бр. за 0.08с",
+  "новини · български ред: 108 от 200 · махнати по език: 0"
  ],
  "novini": [
   {
@@ -254,19 +261,6 @@
    "duma": "rate",
    "zashto": "Лихвите са прекият съперник на златото: то не носи доход и поевтинява, когато другаде плащат повече.",
    "bg": "Цената на златото днес"
-  },
-  {
-   "zaglavie": "Copper price soars in New York as Trump imposes tariff on refined metal",
-   "vryzka": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSjA2Q1QwaGtRVS1Gb21OVnRKOEJvVkJvYldCX0tGdVVZbFMwd2RiSGZtV1VHRHI3VVAxaDdQa092SVNHd3FLVGJQQjlhRE40UEZZZWZyelFvUmdvMGZJSml0b3F4RW1vYS1HazNOUmgtUW5UQjZXczc0NGdUaHdYcGNUMkprY0VuaDAySmVQMWwzNTBvMXR4eWNHM0M2SXc?oc=5",
-   "izvor": "Mining.com",
-   "chas": "2027-01-01T00:52:33Z",
-   "vazhnost": 3,
-   "za": "злато",
-   "emisiya": "Google злато",
-   "chas_ot_iztochnika": true,
-   "duma": "tariff",
-   "zashto": "Митата вдигат цените и карат страните да търсят убежище — и двете стигат до златото.",
-   "bg": "Медта поскъпва на фона на митата"
   },
   {
    "zaglavie": "Gold price dip spurs buying in India and China",
@@ -1829,6 +1823,19 @@
    "bg": "Очакванията за лихвата на Фед"
   },
   {
+   "zaglavie": "Copper price soars in New York as Trump imposes tariff on refined metal",
+   "vryzka": "https://www.mining.com/copper-price-soars-17-in-new-york-as-trump-imposes-tariff-on-refined-metal/",
+   "izvor": "Mining.com",
+   "chas": "2026-12-31T15:18:25Z",
+   "vazhnost": 3,
+   "za": "злато",
+   "emisiya": "Mining.com",
+   "chas_ot_iztochnika": true,
+   "duma": "tariff",
+   "zashto": "Митата вдигат цените и карат страните да търсят убежище — и двете стигат до златото.",
+   "bg": "Медта поскъпва на фона на митата"
+  },
+  {
    "zaglavie": "Oil Prices Jump 6% After Trump Weighs Restarting Iran Attacks",
    "vryzka": "https://finance.yahoo.com/markets/commodities/articles/oil-prices-jump-6-trump-151206295.html?.tsrc=rss",
    "izvor": "Yahoo Finance",
@@ -2636,5 +2643,5 @@
   }
  ],
  "s_bg_red": 108,
- "mahnati_ezik": 2
+ "mahnati_ezik": 0
 }
