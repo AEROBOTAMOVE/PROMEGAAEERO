@@ -1,36 +1,40 @@
 {
- "kogato": "2027-01-01T14:20:46Z",
- "sekundi": 0.55,
+ "kogato": "2027-01-01T14:31:39Z",
+ "sekundi": 0.45,
  "broi": 200,
- "novi_tozi_pyt": 2,
+ "novi_tozi_pyt": 1,
  "iztochnici_ok": [
-  "Fed речи",
-  "Fed всички",
   "MarketWatch",
+  "Fed всички",
+  "Fed политика",
   "Yahoo долар",
   "Yahoo злато",
-  "Fed политика",
   "Investing",
+  "Fed речи",
+  "Mining.com",
   "CNBC",
   "FT пазари",
-  "Mining.com",
-  "Google злато",
   "Google Fed"
  ],
- "iztochnici_padnali": [],
+ "iztochnici_padnali": [
+  {
+   "ime": "Google злато",
+   "greshka": "HTTPError: HTTP Error 429: Too Many Requests"
+  }
+ ],
  "belezhki": [
-  "новини · CNBC · 30 бр. за 0.3с",
-  "новини · FT пазари · 25 бр. за 0.34с",
-  "новини · Fed всички · 13 бр. за 0.08с",
-  "новини · Fed политика · 15 бр. за 0.15с",
-  "новини · Fed речи · 15 бр. за 0.06с",
-  "новини · Google Fed · 40 бр. за 0.42с",
-  "новини · Google злато · 40 бр. за 0.44с",
-  "новини · Investing · 10 бр. за 0.16с",
-  "новини · MarketWatch · 10 бр. за 0.13с",
-  "новини · Mining.com · 36 бр. за 0.36с",
-  "новини · Yahoo долар · 16 бр. за 0.15с",
-  "новини · Yahoo злато · 19 бр. за 0.15с",
+  "новини · CNBC · 30 бр. за 0.2с",
+  "новини · FT пазари · 25 бр. за 0.29с",
+  "новини · Fed всички · 13 бр. за 0.05с",
+  "новини · Fed политика · 15 бр. за 0.05с",
+  "новини · Fed речи · 15 бр. за 0.13с",
+  "новини · Google Fed · 40 бр. за 0.37с",
+  "новини · Google злато · ПАДНА: HTTPError: HTTP Error 429: Too Many Requests",
+  "новини · Investing · 10 бр. за 0.11с",
+  "новини · MarketWatch · 10 бр. за 0.04с",
+  "новини · Mining.com · 36 бр. за 0.18с",
+  "новини · Yahoo долар · 16 бр. за 0.1с",
+  "новини · Yahoo злато · 19 бр. за 0.11с",
   "новини · български ред: 110 от 200 · махнати по език: 1"
  ],
  "novini": [
@@ -1588,7 +1592,7 @@
    "chas": "2026-12-31T23:07:22Z",
    "vazhnost": 3,
    "za": "злато",
-   "emisiya": "Google злато",
+   "emisiya": "Google Fed",
    "chas_ot_iztochnika": true,
    "duma": "fed",
    "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
@@ -2008,6 +2012,19 @@
    "chas_ot_iztochnika": true,
    "duma": "gold",
    "zashto": "Пряко за златото.",
+   "bg": null
+  },
+  {
+   "zaglavie": "Dollar posts best year in a decade",
+   "vryzka": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVVcxNm9Cc2tHOWJpYXFlaEszZDFXTkFxeEp2akl3WmRvVnBRRGU1NC04OW9sb3R6X2ZyS0NmT2tkWUdHS3V6Sk5IOTlRNUxfcUZVSkNkRnJ2VG40YlR2ZkV4YmpNRUxSWjZ4N3hBaUVKUTMwSGZzYmUwQmhzYzdocDJsVUdyVFJaRjVYV0h4aWROcS1FeExWb29raTRYQQ?oc=5",
+   "izvor": "Yahoo Finance",
+   "chas": "2026-12-31T19:52:05Z",
+   "vazhnost": 2,
+   "za": "долар",
+   "emisiya": "Google Fed",
+   "chas_ot_iztochnika": true,
+   "duma": "dollar",
+   "zashto": "Златото се мери в долари: по-силен долар обикновено значи по-евтино злато.",
    "bg": null
   },
   {
@@ -2529,19 +2546,6 @@
    "duma": "inflation",
    "zashto": "Инфлацията е основната причина да се държи злато — то пази стойност, когато парите я губят.",
    "bg": "Златото, Фед и данните за инфлацията в САЩ"
-  },
-  {
-   "zaglavie": "The U.S. Dollar Is Heading for Its Biggest Annual Gain in Over a Decade. That’s a Big Problem for Corporate Profits.",
-   "vryzka": "https://247wallst.com/investing/2026/12/31/the-u-s-dollar-is-heading-for-its-biggest-annual-gain-in-over-a-decade-thats-a-big-problem-for-corporate-profits/?.tsrc=rss",
-   "izvor": "Yahoo Finance",
-   "chas": "2026-12-31T17:08:51Z",
-   "vazhnost": 2,
-   "za": "долар",
-   "emisiya": "Yahoo долар",
-   "chas_ot_iztochnika": true,
-   "duma": "dollar",
-   "zashto": "Златото се мери в долари: по-силен долар обикновено значи по-евтино злато.",
-   "bg": null
   },
   {
    "zaglavie": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
