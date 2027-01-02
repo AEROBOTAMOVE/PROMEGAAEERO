@@ -1,39 +1,56 @@
 {
- "kogato": "2027-01-02T02:16:07Z",
- "sekundi": 0.51,
+ "kogato": "2027-01-02T02:31:41Z",
+ "sekundi": 0.39,
  "broi": 200,
- "novi_tozi_pyt": 4,
+ "novi_tozi_pyt": 1,
  "iztochnici_ok": [
-  "Fed речи",
   "Fed политика",
+  "Fed речи",
   "Fed всички",
-  "MarketWatch",
   "Investing",
+  "Google Fed",
   "Yahoo злато",
   "Yahoo долар",
+  "MarketWatch",
   "CNBC",
   "Mining.com",
-  "FT пазари",
-  "Google злато",
-  "Google Fed"
+  "FT пазари"
  ],
- "iztochnici_padnali": [],
+ "iztochnici_padnali": [
+  {
+   "ime": "Google злато",
+   "greshka": "HTTPError: HTTP Error 429: Too Many Requests"
+  }
+ ],
  "belezhki": [
-  "новини · CNBC · 30 бр. за 0.19с",
-  "новини · FT пазари · 25 бр. за 0.22с",
-  "новини · Fed всички · 13 бр. за 0.06с",
-  "новини · Fed политика · 15 бр. за 0.06с",
-  "новини · Fed речи · 15 бр. за 0.05с",
-  "новини · Google Fed · 40 бр. за 0.4с",
-  "новини · Google злато · 40 бр. за 0.38с",
-  "новини · Investing · 10 бр. за 0.1с",
-  "новини · MarketWatch · 10 бр. за 0.1с",
-  "новини · Mining.com · 36 бр. за 0.2с",
+  "новини · CNBC · 30 бр. за 0.13с",
+  "новини · FT пазари · 25 бр. за 0.24с",
+  "новини · Fed всички · 13 бр. за 0.05с",
+  "новини · Fed политика · 15 бр. за 0.04с",
+  "новини · Fed речи · 15 бр. за 0.04с",
+  "новини · Google Fed · 40 бр. за 0.03с",
+  "новини · Google злато · ПАДНА: HTTPError: HTTP Error 429: Too Many Requests",
+  "новини · Investing · 10 бр. за 0.05с",
+  "новини · MarketWatch · 10 бр. за 0.13с",
+  "новини · Mining.com · 36 бр. за 0.15с",
   "новини · Yahoo долар · 18 бр. за 0.13с",
   "новини · Yahoo злато · 19 бр. за 0.12с",
   "новини · български ред: 120 от 200 · махнати по език: 0"
  ],
  "novini": [
+  {
+   "zaglavie": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
+   "vryzka": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
+   "izvor": "MarketWatch",
+   "chas": "2027-01-02T02:26:00Z",
+   "vazhnost": 1,
+   "za": "общо",
+   "emisiya": "MarketWatch",
+   "chas_ot_iztochnika": true,
+   "duma": null,
+   "zashto": null,
+   "bg": "Петролът поскъпва на фона на напрежението в Близкия изток"
+  },
   {
    "zaglavie": "Gold Rates Today: Coin vs Bar vs Jewellery Prices In Bengaluru, Chennai, Mumbai, Pune, Delhi, Hyderabad, Kochi",
    "vryzka": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNQUhsT0UzZW8zTzh5YW8tX0ItTXd6R2J6bjN3NWNESk5aVXhsSEQweVNJendtNUc3ZTlhbk5iTWg4RjB0LUQwMzZ1WGd5Yy1UYTVhLWIwaDdTWmMyblM1NHprT2FhQVhDaUgyRnZFTnJQTlpTNTZDZFdsbEJYTkZneXFqZWlVaXlSLTdvTjJFSk8zdnFzMVFvanZTYjhrQV93Nk1KWVh1dWZ5dDIyUFU3OHVzaUZvX0VRM1RWeDZmLVMzSXlSSlAyWVVVbHFoSjg3b3lhejBZYjlBRkFYdk0zd01IRzVsWW9XNnNvV1o5bDU1R254eWdjb2930gGCAkFVX3lxTE5KbmNjU1daODd6bFlpM2lpZTRGRllvNElFNy1aYmstc3pKTUZvb3kwSDh3VkFneFVOLWt1NVJfS1BpNjdNdzJ5TWpVX0pMcnhZVVd5UDlvYlVnWW4tUi1EbVhlblNQaUZpUUpXSTcxTnpnRjcwQUdycWhDR1c5U0tCR0tDOXhxWENZZmtFRTd3aG80bTlJQlk4SHRIMWxqRFJwU2l",
@@ -67,7 +84,7 @@
    "chas": "2027-01-02T01:34:55Z",
    "vazhnost": 3,
    "za": "злато",
-   "emisiya": "Google злато",
+   "emisiya": "Google Fed",
    "chas_ot_iztochnika": true,
    "duma": "rates",
    "zashto": "Лихвите са прекият съперник на златото: то не носи доход и поевтинява, когато другаде плащат повече.",
@@ -386,6 +403,19 @@
    "bg": "Цената на златото днес"
   },
   {
+   "zaglavie": "Fed Forecasts Two Hikes for 2027, Cuts Thereafter",
+   "vryzka": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSHNEVktmcVJSTm5VdUZOeW9HZXBjcExISk9wOFZFQ1dodUFwSkwtLUJRY0xUOE4zb3lZMTNEZUo4eFdIaW42cU5nUHM4WE93UDBMZDFydnBORzgtaTJkczFQZTdrNGZTZHRiNndLem10bEVaTGg0UGtiWWRRZkZBeEhwSjR1anUwNUQtcDZkMzFFMmdfZnpXaEhKMA?oc=5",
+   "izvor": "Forex.com",
+   "chas": "2027-01-01T20:50:52Z",
+   "vazhnost": 3,
+   "za": "долар",
+   "emisiya": "Google Fed",
+   "chas_ot_iztochnika": true,
+   "duma": "fed",
+   "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
+   "bg": "Очаквания за по-висока лихва от Фед"
+  },
+  {
    "zaglavie": "Gold Just Had Its Worst Year Since 2013. Last Time, It Kept Falling for 2 More Years",
    "vryzka": "https://www.fool.com/investing/2027/01/01/gold-just-had-its-worst-year-since-2013-last-time-it-kept-falling-for-2-more-years/?.tsrc=rss",
    "izvor": "Yahoo Finance",
@@ -475,19 +505,6 @@
    "duma": "rate",
    "zashto": "Лихвите са прекият съперник на златото: то не носи доход и поевтинява, когато другаде плащат повече.",
    "bg": null
-  },
-  {
-   "zaglavie": "Fed Forecasts Two Hikes for 2027, Cuts Thereafter",
-   "vryzka": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTmpGcnA1WFZOYUJZRmJqU1Rsa3hTb0x2Zmp0WU00Uzc2RFFNTTV1anVtSlJmM1ZxNkgwX1NmSjFONC1uTWk2dE9pempFOE56TjBaLWR2VVRtMnV6RUtXTUp5aFVvUVRvZVZHWE54YXAzSWlhVTlZZ1ZSbURSdE9GcGk5OUlNWkM0Q1JWaHQwaXlPeWtzMDhrcHdFMA?oc=5",
-   "izvor": "Forex.com",
-   "chas": "2027-01-01T19:06:18Z",
-   "vazhnost": 3,
-   "za": "долар",
-   "emisiya": "Google Fed",
-   "chas_ot_iztochnika": true,
-   "duma": "fed",
-   "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
-   "bg": "Очаквания за по-висока лихва от Фед"
   },
   {
    "zaglavie": "Gold Price Canada Today | Live Gold Price in CAD",
@@ -1023,19 +1040,6 @@
    "bg": "Цената на златото днес"
   },
   {
-   "zaglavie": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
-   "vryzka": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
-   "izvor": "MarketWatch",
-   "chas": "2027-01-01T16:00:00Z",
-   "vazhnost": 1,
-   "za": "общо",
-   "emisiya": "MarketWatch",
-   "chas_ot_iztochnika": true,
-   "duma": null,
-   "zashto": null,
-   "bg": null
-  },
-  {
    "zaglavie": "A trader just placed a $11K bet on a June 2027 Fed rate hike",
    "vryzka": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQenhkb2xuMldPTE9raFBhbHY2cTIzZXVaV0NVcTBldzAzZ09RNExFTlRCUmc1N0kyQ1JONmF5Zk03N0R5OVF1Wm9Oa0Jrc1dYeEp3LVJJeXNmRUVVUWJhM0RHcTRZZEpEU1RNb04tVlZKM2Rzb180UjRPLVk5SjFkZUJKcXI1ekJVSFczSWFzc2x1cEgza3RnX29kcw?oc=5",
    "izvor": "Quiver Quantitative",
@@ -1047,6 +1051,19 @@
    "duma": "fed",
    "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
    "bg": "Очаквания за по-висока лихва от Фед"
+  },
+  {
+   "zaglavie": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+   "vryzka": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
+   "izvor": "MarketWatch",
+   "chas": "2027-01-01T16:00:00Z",
+   "vazhnost": 1,
+   "za": "общо",
+   "emisiya": "MarketWatch",
+   "chas_ot_iztochnika": true,
+   "duma": null,
+   "zashto": null,
+   "bg": null
   },
   {
    "zaglavie": "Gold Rate Today in Anantnag (01 Jan 2027)",
@@ -1426,19 +1443,6 @@
    "bg": null
   },
   {
-   "zaglavie": "Gold's $7,000 Dream: Revisiting VRIC Predictions",
-   "vryzka": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBNbHM4Wk1ZRGtNV21sN3Fnc05SUHZUZGNrMnBwS01JS3dFa2dsMXJ4UUdiNm5NR2FKV0llNEFjTGpNTzdBRE1XN3JQN29TanZCdlZhZDNybXhrS1Rh?oc=5",
-   "izvor": "Investing News Network",
-   "chas": "2027-01-01T14:00:00Z",
-   "vazhnost": 2,
-   "za": "злато",
-   "emisiya": "Google злато",
-   "chas_ot_iztochnika": true,
-   "duma": "gold",
-   "zashto": "Пряко за златото.",
-   "bg": null
-  },
-  {
    "zaglavie": "Why Does the US Yield Curve Steepen Even When the Fed Holds Rates Steady?",
    "vryzka": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4zSkk2MlJCSnlqdDdmbVBxSXJyQlN2MW1WbkVLUUUtY0p0OEdyb3hMd1Qta01hdFVBY3U3MHJSVDFwTF93Ty1JU0ZSM2xKcWlYVVZSV0xnd2V1bVl3NElFbXB5MThoQTdSVi1Ta1N0R0l1UVhfUnBhVC1B?oc=5",
    "izvor": "Around Prague",
@@ -1450,6 +1454,19 @@
    "duma": "fed",
    "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
    "bg": "За лихвата на Фед"
+  },
+  {
+   "zaglavie": "Gold's $7,000 Dream: Revisiting VRIC Predictions",
+   "vryzka": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBNbHM4Wk1ZRGtNV21sN3Fnc05SUHZUZGNrMnBwS01JS3dFa2dsMXJ4UUdiNm5NR2FKV0llNEFjTGpNTzdBRE1XN3JQN29TanZCdlZhZDNybXhrS1Rh?oc=5",
+   "izvor": "Investing News Network",
+   "chas": "2027-01-01T14:00:00Z",
+   "vazhnost": 2,
+   "za": "злато",
+   "emisiya": "Google злато",
+   "chas_ot_iztochnika": true,
+   "duma": "gold",
+   "zashto": "Пряко за златото.",
+   "bg": null
   },
   {
    "zaglavie": "Gold Rate Today in Parbhani (01 Jan 2027)",
@@ -2542,19 +2559,6 @@
    "duma": "fed",
    "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
    "bg": "За лихвата на Фед"
-  },
-  {
-   "zaglavie": "Fed rate hikes likely in early 2027 as oil surge fuels inflation concerns",
-   "vryzka": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQd2RZSDBwQVU5bUlEMU9MNG15a1FnTExTZ3M2eXNoZGxYM3hNYVRsMmtudUVXWExsMTlVVW0xMzcwRUsyM2ViWmlQR3NIYkRKajRsaWY2VTBGUlBnM3NvM1N0b2duamVDM1k2eVNwa3MtV2dndS1jeE1pM2w4NmNzS1g0Ml9nX0VMU1pxcGNaVUh4VUY3Vkt6M1Nsek51QmptRmgxaVZSd2lIR2xmWXpCRE9XdGhfcEliNkhGdkQtUmxlbzdSOUhFODdUWnZrOW5Ha2tzOU9weTlhaWpjUktkZ3U3cno?oc=5",
-   "izvor": "The Economic Times",
-   "chas": "2027-01-01T06:05:36Z",
-   "vazhnost": 3,
-   "za": "лихви",
-   "emisiya": "Google Fed",
-   "chas_ot_iztochnika": true,
-   "duma": "fed",
-   "zashto": "Fed решава каква да е лихвата в САЩ. По-евтини пари обикновено вдигат златото.",
-   "bg": "Очаквания за по-висока лихва от Фед"
   },
   {
    "zaglavie": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
