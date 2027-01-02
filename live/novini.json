@@ -1,37 +1,44 @@
 {
- "kogato": "2027-01-02T06:14:37Z",
- "sekundi": 0.45,
+ "kogato": "2027-01-02T06:31:08Z",
+ "sekundi": 0.66,
  "broi": 200,
- "novi_tozi_pyt": 1,
+ "novi_tozi_pyt": 0,
  "iztochnici_ok": [
-  "MarketWatch",
-  "Google злато",
-  "Fed речи",
-  "Fed политика",
   "Fed всички",
+  "Fed речи",
+  "MarketWatch",
+  "Fed политика",
   "Investing",
-  "Yahoo злато",
-  "Mining.com",
   "Yahoo долар",
-  "FT пазари",
+  "Yahoo злато",
   "CNBC",
-  "Google Fed"
+  "FT пазари",
+  "Mining.com"
  ],
- "iztochnici_padnali": [],
+ "iztochnici_padnali": [
+  {
+   "ime": "Google злато",
+   "greshka": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "ime": "Google Fed",
+   "greshka": "HTTPError: HTTP Error 429: Too Many Requests"
+  }
+ ],
  "belezhki": [
-  "новини · CNBC · 30 бр. за 0.29с",
-  "новини · FT пазари · 25 бр. за 0.25с",
-  "новини · Fed всички · 13 бр. за 0.06с",
-  "новини · Fed политика · 15 бр. за 0.05с",
-  "новини · Fed речи · 15 бр. за 0.05с",
-  "новини · Google Fed · 40 бр. за 0.36с",
-  "новини · Google злато · 40 бр. за 0.04с",
-  "новини · Investing · 10 бр. за 0.08с",
-  "новини · MarketWatch · 10 бр. за 0.04с",
-  "новини · Mining.com · 36 бр. за 0.18с",
-  "новини · Yahoo долар · 18 бр. за 0.22с",
-  "новини · Yahoo злато · 19 бр. за 0.15с",
-  "новини · български ред: 133 от 200 · махнати по език: 1"
+  "новини · CNBC · 30 бр. за 0.21с",
+  "новини · FT пазари · 25 бр. за 0.28с",
+  "новини · Fed всички · 13 бр. за 0.07с",
+  "новини · Fed политика · 15 бр. за 0.11с",
+  "новини · Fed речи · 15 бр. за 0.08с",
+  "новини · Google Fed · ПАДНА: HTTPError: HTTP Error 429: Too Many Requests",
+  "новини · Google злато · ПАДНА: HTTPError: HTTP Error 429: Too Many Requests",
+  "новини · Investing · 10 бр. за 0.15с",
+  "новини · MarketWatch · 10 бр. за 0.08с",
+  "новини · Mining.com · 36 бр. за 0.31с",
+  "новини · Yahoo долар · 18 бр. за 0.18с",
+  "новини · Yahoo злато · 19 бр. за 0.2с",
+  "новини · български ред: 133 от 200 · махнати по език: 0"
  ],
  "novini": [
   {
@@ -283,12 +290,12 @@
   },
   {
    "zaglavie": "Her Late Mother Kept 24 Gold Coins in a Box of Christmas Ornaments After Paying About $7,595 for Them in 2002. Her 66-Year-Old Daughter Found Them Worth $87,282, and the IRS Counts Her Cost as $80,124",
-   "vryzka": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5qX3l3MmNub0NYNW1jT2Zybk52VTNpT016b2RJOEZ0QTI2emZyTVdYV2hJVXlOWU5Na2p5MXg1eUFKdi1PajR5MjdJNUZVS0t6bmhXdmNrTEg0RWhNZHpJcU9tTDlaV0hXb3c0RXpCS0cxYnJSQnc?oc=5",
-   "izvor": "AOL.com",
+   "vryzka": "https://247wallst.com/personal-finance/2027/01/01/her-late-mother-kept-24-gold-coins-in-a-box-of-christmas-ornaments-after-paying-about-7595-for-them-in-2002-her-66-year-old-daughter-found-them-worth-87282-and-the-irs-counts-her-cost-as-80124/?.tsrc=rss",
+   "izvor": "Yahoo Finance",
    "chas": "2027-01-02T04:19:00Z",
    "vazhnost": 2,
    "za": "злато",
-   "emisiya": "Google злато",
+   "emisiya": "Yahoo злато",
    "chas_ot_iztochnika": true,
    "duma": "gold",
    "zashto": "Пряко за златото.",
@@ -880,13 +887,13 @@
    "bg": "Цената на златото днес"
   },
   {
-   "zaglavie": "Her Late Brother Paid About $34,000 for a Kilo Gold Bar in 2010 and Kept It in a Bank Box. His 68-Year-Old Sister Now Owns It, It's Worth About $116,900, and the Gain From His Lifetime Will Never Be Taxed",
-   "vryzka": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxQck1KZ3NZZmpjZXotZ2hJUENiejlsU2lBN1h0VEJvWnVnNkNQYUQtR2xiWjZiVzVkTWNuOWVEZ2Z6YXVQY2tLaTI1czVBV0t4RVp4NzNjNFlIZGs3SkdoUzQtWkExQURiSmVFdHRCMGhVSWJBaC1mZ1h3SWlVUUVVRTI0N1lkSkJ6NTJVUm53bllRTFF0RE9ERlRaakt1RWxHZmNjblB1c3p3UWwxMTE2UEQ4REc1c0k2b3VoY2RFNU1CSDFtVUwzR0hPNTB2SVR6QmVGcnYyUUc1UW0tZkswNVBYaFRUVGtWZzFKYmMtdWVBWVRKSzJzSTFGampYa3NRMHcydlRHSTY3R3k0Y24wXzlLU3NnUW5leTdvNC1lTFVETFJRTXplYkJMaVpRVVZOSXBfbzdlT1BQNjV4WTVVUzRBN0ozSmRuN1JOMUQ1QmFMQmdKZUFETDdQU3Y1UQ?oc=5",
-   "izvor": "24/7 Wall St.",
+   "zaglavie": "Her Late Brother Paid About $34,000 for a Kilo Gold Bar in 2010 and Kept It in a Bank Box. His 68-Year-Old Sister Now Owns It, It’s Worth About $116,900, and the Gain From His Lifetime Will Never Be Taxed",
+   "vryzka": "https://247wallst.com/personal-finance/2027/01/01/her-late-brother-paid-about-34000-for-a-kilo-gold-bar-in-2010-and-kept-it-in-a-bank-box-his-68-year-old-sister-now-owns-it-its-worth-about-116900-and-the-gain-from-his-lifetime-will-never-be/?.tsrc=rss",
+   "izvor": "Yahoo Finance",
    "chas": "2027-01-01T23:47:00Z",
    "vazhnost": 2,
    "za": "злато",
-   "emisiya": "Google злато",
+   "emisiya": "Yahoo злато",
    "chas_ot_iztochnika": true,
    "duma": "gold",
    "zashto": "Пряко за златото.",
@@ -1219,12 +1226,12 @@
   },
   {
    "zaglavie": "Gold Had a Terrible 2026. Can It Rebound in the New Year?",
-   "vryzka": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZkJCN3c1cjF2YU4wMFJVdVBXaHY2em1XaTNoM1JyeXNscHZWQVVLRXVlQW1ZcVF5ZUNscW1HWkFhMU9ac2pwOVEtYUdGS2xjX3FPYm1YemNlMXVSOW1yU2VoMjloWE1mMzdKS2FDTm0tMDRWWnBodDNRYTV2U1EtSmp1M210eFNtd3M3ZEFmN1pRMTMtMWRTSkw0Q3BSZVVuUGc?oc=5",
+   "vryzka": "https://www.fool.com/investing/2027/01/01/gold-had-a-terrible-2026-can-it-rebound-in-the-new-year/?.tsrc=rss",
    "izvor": "Yahoo Finance",
    "chas": "2027-01-01T19:35:02Z",
    "vazhnost": 2,
    "za": "злато",
-   "emisiya": "Google злато",
+   "emisiya": "Yahoo злато",
    "chas_ot_iztochnika": true,
    "duma": "gold",
    "zashto": "Пряко за златото.",
@@ -2545,12 +2552,12 @@
   },
   {
    "zaglavie": "UBS Maintains $5,000 Gold Price Target for End-2027 and Forecasts Silver at $90 as Precious Metals Recovery Expected",
-   "vryzka": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQ2poaVFIUENQaGEzNHdoVkpSRV9NQTBxcndFbkIxa1dEdmhqd0Q1aURUcDdCdTkwMjJyUWhjRk51aUlyMm1Ibm40Vm0yMXdtUl91Y1RFc3ZpQUdJTlZUbGVJdnlZUG5ZUGdRQXJWUms5MWw5b3JhZmFQVHcyRHg2RkNpZFdDdWVPbEhZMHE5NVl2MHljTk50UklR?oc=5",
+   "vryzka": "https://investorshub.advfn.com/market-news/article/42246/ubs-maintains-5000-gold-price-target-for-end-2027-and-forecasts-silver-at-90-as-precious-metals-recovery-expected?.tsrc=rss",
    "izvor": "Yahoo Finance",
    "chas": "2027-01-01T11:02:32Z",
    "vazhnost": 2,
    "za": "злато",
-   "emisiya": "Google злато",
+   "emisiya": "Yahoo злато",
    "chas_ot_iztochnika": true,
    "duma": "gold",
    "zashto": "Пряко за златото.",
@@ -2563,10 +2570,10 @@
    "chas": "2026-12-30T19:00:00Z",
    "vazhnost": 3,
    "za": "лихви",
-   "emisiya": "Fed политика",
+   "emisiya": "Fed всички",
    "chas_ot_iztochnika": true,
    "duma": "fed",
-   "zashto": "Решение или изявление на Фед за паричната политика — най-силният лост върху златото.",
+   "zashto": "Съобщение на Фед — лихвите и парите в САЩ стигат до златото.",
    "bg": "Протоколът от заседанието на Фед за лихвата (FOMC)"
   },
   {
@@ -2636,5 +2643,5 @@
   }
  ],
  "s_bg_red": 133,
- "mahnati_ezik": 1
+ "mahnati_ezik": 0
 }
